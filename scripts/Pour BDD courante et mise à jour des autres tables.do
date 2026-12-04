@@ -56,6 +56,7 @@ foreach file in classification_partner_orthographic classification_partner_simpl
 		capture	replace `variable'  =usubinstr(`variable',"…","...",.)
 		capture replace `variable'  =usubinstr(`variable',"u","œ",.) 
 		capture replace `variable'  =usubinstr(`variable'," "," ",.)/*Pour espace insécable*/
+		capture replace `variable'  =usubinstr(`variable',uchar(8239)," ",.)/*Pour espace fine insécable U+202F*/
 		capture replace `variable'  =usubinstr(`variable',"’","'",.)
 		capture	replace `variable'  =ustrtrim(`variable')
 	}
@@ -81,6 +82,7 @@ if "`c(username)'"=="guillaumedaudin" | "`c(username)'"=="Tirindelli" {
 			capture	replace `variable'  =usubinstr(`variable',"…","...",.)
 			capture replace `variable'  =usubinstr(`variable',"u","œ",.) 
 			capture replace `variable'  =usubinstr(`variable'," "," ",.)/*Pour espace insécable*/
+			capture replace `variable'  =usubinstr(`variable',uchar(8239)," ",.)/*Pour espace fine insécable U+202F*/
 			capture replace `variable'  =usubinstr(`variable',"’","'",.)
 			capture	replace `variable'  =ustrtrim(`variable')
 		}
@@ -174,6 +176,7 @@ foreach variable of var product partner quantity_unit  {
 	replace `variable'  =usubinstr(`variable',"…","...",.)
 	replace `variable'  =usubinstr(`variable',"u","œ",.)
 	replace `variable'  =usubinstr(`variable'," "," ",.)/*Pour espace insécable*/
+	replace `variable'  =usubinstr(`variable',uchar(8239)," ",.)/*Pour espace fine insécable U+202F*/
 	replace `variable'  =usubinstr(`variable',"’","'",.)
 	replace `variable'  =ustrtrim(`variable')
 }
@@ -186,6 +189,7 @@ foreach variable of var quantity value value_per_unit value_minus_unit_val_x_qty
 	replace `variable'  =usubinstr(`variable',",",".",.)
 	replace `variable'  =usubinstr(`variable'," ","",.)
 	replace `variable'  =usubinstr(`variable'," ","",.)
+	replace `variable'  =usubinstr(`variable',uchar(8239),"",.)/*Pour espace fine insécable U+202F*/
 	replace `variable'  =usubinstr(`variable',"’","'",.)
 	replace `variable'  =usubinstr(`variable',"u","œ",.)
 	capture replace `variable'  =usubinstr(`variable'," "," ",.)/*Pour espace insécable*/
