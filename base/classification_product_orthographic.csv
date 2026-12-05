@@ -354,7 +354,7 @@ source,nb_occurence_BdCFR,nbr_occurences_source,orthographic,note,obsolete,nbr_o
 "2///Matières première///Brai, goudron et résine",16,16,matières premières brai goudron et résines,,non,25
 2///Matières première///Charbons,5,5,matières premières charbon,,non,27
 2///Matières première///Cires jaune et blanche,13,13,matières premières cire jaune et blanche,,non,22
-2///Matières première///Cuirs appretés,16,16,matières premières cuirs apprêtés,,non,16
+2///Matières première///Cuirs appretés,16,16,matières premières cuirs apprêtés,,non,41
 2///Matières première///Graines de jardin,7,7,matières premières graine de jardin,,non,15
 2///Matières première///Graines de trèfle,8,8,matières premières graine de trèfle,,non,11
 2///Matières première///Graines diverses,11,11,matières premières graine diverse,,non,18
@@ -379,8 +379,8 @@ source,nb_occurence_BdCFR,nbr_occurences_source,orthographic,note,obsolete,nbr_o
 2///Matières premières///Cires blanches et jaunes,5,5,matières premières cire blanche et jaune,,non,20
 2///Matières premières///Cires jaune et blanche,9,9,matières premières cire jaune et blanche,,non,22
 2///Matières premières///Cires jaune et blanche fondue et en bougies,7,7,matières premières cire jaune et blanche fondue et en bougie,,non,7
-2///Matières premières///Cuirs appretés,11,11,matières premières cuirs apprêtés,,non,11
-2///Matières premières///Cuirs apprétés,14,14,matières premières cuirs apprêtés,,non,14
+2///Matières premières///Cuirs appretés,11,11,matières premières cuirs apprêtés,,non,41
+2///Matières premières///Cuirs apprétés,14,14,matières premières cuirs apprêtés,,non,41
 2///Matières premières///Cuirs en poil,44,44,matières premières cuirs en poil,,non,44
 2///Matières premières///Dents d'éléphant,1,1,matières premières dents d'éléphant,,non,1
 "2///Matières premières///Goudron ,poix et résine",6,6,matières premières goudron poix et résines,,non,6
@@ -1468,8 +1468,8 @@ Argenterie ; vieille,1,1,argenterie vieille,,non,12
 Argenterie ; vielle,1,1,argenterie vieille,,non,12
 Argenterie et bijouterie,16,16,argenterie et bijouterie,,non,16
 Argenterie et orfévrerie,112,112,argenterie et orfévrerie,,non,112
-Argenterie et orfévrerie en vermeil,19,19,argenterie et orfèvrerie en vermeil,,non,19
-Argenterie et orfèvrerie en vermeil,18,18,argenterie et orfèvrerie en vermeil,,non,18
+Argenterie et orfévrerie en vermeil,19,19,argenterie et orfèvrerie en vermeil,,non,37
+Argenterie et orfèvrerie en vermeil,18,18,argenterie et orfèvrerie en vermeil,,non,37
 Argenterie neuve,3,3,argenterie neuve,,non,4
 Argenterie vieille,9,9,argenterie vieille,,non,12
 Argenterie vieille en couverts,1,1,argenterie vieille en couverts,,non,1
@@ -4052,10 +4052,10 @@ Bled ; mahy,15,15,blé maïs,,non,61
 Bled ; mais,1,1,blé maïs,,non,61
 Bled ; maïs,6,6,blé maïs,,non,61
 Bled ; matry,2,2,blé maïs,,non,61
-Bled ; métal,1,1,blé méteil,,non,33
-Bled ; meteil,13,13,blé méteil,,non,33
-Bled ; méteil,8,8,blé méteil,,non,33
-Bled ; metril,1,1,blé méteil,,non,33
+Bled ; métal,1,1,blé méteil,,non,34
+Bled ; meteil,13,13,blé méteil,,non,34
+Bled ; méteil,8,8,blé méteil,,non,34
+Bled ; metril,1,1,blé méteil,,non,34
 Bled ; millet,1,1,blé millet,,non,5
 Bled ; millon,1,1,blé millet,,non,5
 Bled ; millot,1,1,blé millet,,non,5
@@ -4108,9 +4108,9 @@ Bled mahy,9,9,blé maïs,,non,61
 Bled mais,2,2,blé maïs,,non,61
 Bled maïs,4,4,blé maïs,,non,61
 Bled mercit,1,1,blé mercit,,non,1
-Bled meteil,4,4,blé méteil,,non,33
-Bled Méteil,3,3,blé méteil,,non,33
-Bled méteil,1,1,blé méteil,,non,33
+Bled meteil,4,4,blé méteil,,non,34
+Bled Méteil,3,3,blé méteil,,non,34
+Bled méteil,1,1,blé méteil,,non,34
 Bled meture,0,0,blé méture,,oui,1
 bled meture,0,1,blé méture,,non,1
 Bled millot,2,2,blé millet,,non,5
@@ -4128,7 +4128,7 @@ Bled seigle,226,226,blé seigle,,non,502
 Bled seigle avarié,1,1,blé seigle avarié,,non,1
 Bled; d'inde,2,2,blé d'Inde,,non,134
 Bled; froment,15,15,blé froment,,non,3020
-Bled; meteil,1,1,blé méteil,,non,1
+Bled; meteil,1,1,blé méteil,,non,34
 Bled; sarazin,1,1,blé sarrasin,,non,33
 Bled; seigle,6,6,blé seigle,,non,502
 Bledinde,2,2,blé d'Inde,,non,134
@@ -4143,7 +4143,7 @@ Blés,184,184,blé,,non,3338
 blés,0,1,blé,,non,3338
 Bles ; froment,51,51,blé froment,,non,3020
 Bles ; mahy,5,5,blé maïs,,non,61
-Bles ; meteil,2,2,blé méteil,,non,33
+Bles ; meteil,2,2,blé méteil,,non,34
 Bles ; sarazin,2,2,blé sarrasin,,non,33
 Bles ; seigle,12,12,blé seigle,,non,502
 Blés et grains,1,1,blé et grains,,non,1
@@ -4383,7 +4383,7 @@ Bois ; a basses,1,1,bois à basse,,non,1
 Bois ; a batir,1,1,bois à bâtir,,non,70
 Bois ; à batir,27,27,bois à bâtir,,non,70
 Bois ; à bâtir,18,18,bois à bâtir,,non,70
-Bois ; à bats,3,3,bois à bâts,,non,3
+Bois ; à bats,3,3,bois à bâts,,non,4
 Bois ; à battir,3,3,bois à bâtir,,non,70
 Bois ; A bruler,12,12,bois à brûler,,non,1212
 Bois ; a Bruler,3,3,bois à brûler,,non,1212
@@ -4825,7 +4825,7 @@ Bois ; de gandal ; moulu,1,1,bois de santal moulu,,non,132
 Bois ; de Gayac,26,26,bois de gaïac,,non,360
 Bois ; de gayac,142,142,bois de gaïac,,non,360
 Bois ; de gayac ; en buche,1,1,bois de gaïac en bûches,,non,4
-Bois ; de gayac ; rapé,1,1,bois de gaïac râpé,,non,1
+Bois ; de gayac ; rapé,1,1,bois de gaïac râpé,,non,2
 Bois ; de Gayac en bûches,1,1,bois de gaïac en bûches,,non,4
 Bois ; de gayac en bûches,1,1,bois de gaïac en bûches,,non,4
 Bois ; de gayac en madriers,1,1,bois de gaïac en madriers,,non,1
@@ -5100,7 +5100,7 @@ Bois ; en lattes ; à couvrir,1,1,bois en lattes à couvrir,,non,1
 Bois ; en madrier,1,1,bois en madriers,,non,1
 Bois ; en madrier ; de chêne,1,1,bois en madriers de chêne,,non,1
 Bois ; en manches ; de gaffes,5,5,bois en manches de gaffes,,non,11
-Bois ; en materiaux,0,0,bois en matériaux,,oui,0
+Bois ; en materiaux,0,0,bois en matériaux,,oui,9
 Bois ; en mats,5,5,bois en mâts,,non,7
 Bois ; en mature,4,4,bois en mâtures,,non,5
 Bois ; en matures,1,1,bois en mâtures,,non,5
@@ -5199,7 +5199,7 @@ Bois ; mairin a barique en douelles,1,1,bois merrains à barriques en douelles,,
 Bois ; mairin a Barrique,1,1,bois merrains à barriques,,non,149
 Bois ; mairin de 5 pieds,1,1,bois merrains de 5 pieds,,non,1
 Bois ; mairin en douelles,1,1,bois merrains en douelles,,non,117
-Bois ; marbré,8,8,bois marbré,,non,26
+Bois ; marbré,8,8,bois marbré,,non,29
 Bois ; marrain,7,7,bois merrains,,non,676
 Bois ; marrain en douelles,5,5,bois merrains en douelles,,non,117
 Bois ; matraux,1,1,bois mâtereaux,,non,1
@@ -6058,7 +6058,7 @@ Bois de gaillard,0,1,bois de gaillard,,non,1
 Bois de Gayac,43,45,bois de gaïac,,non,360
 Bois de gayac,121,121,bois de gaïac,,non,360
 Bois de Gayac en bûches,1,1,bois de gaïac en bûches,,non,4
-Bois de gayac rapé,1,1,bois de gaïac râpé,,non,1
+Bois de gayac rapé,1,1,bois de gaïac râpé,,non,2
 Bois de gayas,1,1,bois de gaïac,,non,360
 Bois de gays,1,1,bois de gays,,non,1
 Bois de Geroffle,3,3,bois de girofle,,non,45
@@ -6442,10 +6442,10 @@ Bois jeanne,2,2,bois jaune,,non,273
 Bois jeaune,7,7,bois jaune,,non,273
 Bois lourd,0,359,bois lourd,,non,359
 Bois mairrain,1,1,bois merrains,,non,676
-Bois Marbre,2,2,bois marbré,,non,3
-Bois marbre,1,1,bois marbré,,non,3
-Bois Marbré,2,2,bois marbré,,non,26
-Bois marbré,13,13,bois marbré,,non,26
+Bois Marbre,2,2,bois marbré,,non,29
+Bois marbre,1,1,bois marbré,,non,29
+Bois Marbré,2,2,bois marbré,,non,29
+Bois marbré,13,13,bois marbré,,non,29
 Bois marbré de 6 pieds,0,0,bois marbré de 6 pieds,,oui,0
 Bois marbré de bûches de 6 pieds,1,1,bois marbré de bûches de 6 pieds,,non,1
 Bois Marbre en bûches,1,1,bois marbré en bûches,,non,3
@@ -6706,7 +6706,7 @@ Bois Violet en colonnes,1,1,bois violet en colonnes,,non,1
 Bois Violet en madrier,1,1,bois violet en madriers,,non,1
 "Bois, pierre",0,0,"bois, pierre",,oui,0
 Bois; à bâtir,2,2,bois à bâtir,,non,70
-Bois; à bats,1,1,bois à bâts,,non,1
+Bois; à bats,1,1,bois à bâts,,non,4
 Bois; à bruler,10,10,bois à brûler,,non,1212
 Bois; à faire boëtes,1,1,bois à faire boîtes,,non,3
 Bois; à faire sommiers,1,1,bois à faire sommiers,,non,5
@@ -6769,7 +6769,7 @@ Bois; espars,5,5,bois espars,,non,89
 Bois; fagots,1,1,bois fagots,,non,17
 Bois; fustet,6,6,bois de fustet,,non,45
 Bois; jaune,4,4,bois jaune,,non,273
-Bois; marbré,3,3,bois marbré,,non,26
+Bois; marbré,3,3,bois marbré,,non,29
 Bois; merrain,1,1,bois merrains,,non,676
 Bois; merrain; à bariques,9,9,bois merrains à barriques,,non,149
 Bois; merrain; à bottes,1,1,bois merrains à bottes,,non,7
@@ -15603,7 +15603,7 @@ Critaux,1,1,cristal,,non,167
 Croc de fert a morues,1,1,croc de fer à morue,,non,1
 Crochets ; de fer,1,1,crochets de fer,,non,1
 Crochets de bois,2,2,crochets de bois,,non,2
-Crockvisch,0,2,stockfish,,non,538
+Crockvisch,0,2,stockfish,,non,539
 Crocs,1,1,croc,,non,1
 Crocus,0,2,crocus,,non,2
 Croisé ; noir,1,1,croisé noir,,non,1
@@ -16611,8 +16611,8 @@ Cuivre ; langout,1,1,cuivre tangoul,x,non,418
 Cuivre ; monnaies,1,1,cuivre monnaies,,non,2
 Cuivre ; monnoye,1,1,cuivre monnaies,,non,2
 Cuivre ; non ouvré ; en rosette ou plaque,11,11,cuivre non ouvré en rosette ou plaques,,non,11
-Cuivre ; Ouvré,25,25,cuivre ouvré,,non,1207
-Cuivre ; ouvré,515,515,cuivre ouvré,,non,1207
+Cuivre ; Ouvré,25,25,cuivre ouvré,,non,1210
+Cuivre ; ouvré,515,515,cuivre ouvré,,non,1210
 Cuivre ; ouvré (autrement qu'il n'est ci-dessus),4,4,cuivre ouvré (autrement qu'il n'est ci-dessus),,non,4
 Cuivre ; poil et salés,2,2,cuirs poil et salés,,non,2
 Cuivre ; potier,1,1,cuivre potier,,non,1
@@ -16856,11 +16856,11 @@ Cuivre neuf en planches,1,1,cuivre neuf en planches,,non,1
 Cuivre neufs,1,1,cuivre neuf,,non,41
 Cuivre non ouvré,1,1,cuivre non ouvré,,non,1
 Cuivre ordinaire,1,1,cuivre ordinaire,,non,1
-Cuivre Ouvre,28,28,cuivre ouvré,,non,1207
-Cuivre ouvre,5,5,cuivre ouvré,,non,1207
-Cuivre Ouvré,1,1,cuivre ouvré,,non,1207
-Cuivre ouvré,605,612,cuivre ouvré,,non,1207
-Cuivré ouvré,2,2,cuivre ouvré,,non,1207
+Cuivre Ouvre,28,28,cuivre ouvré,,non,1210
+Cuivre ouvre,5,5,cuivre ouvré,,non,1210
+Cuivre Ouvré,1,1,cuivre ouvré,,non,1210
+Cuivre ouvré,605,612,cuivre ouvré,,non,1210
+Cuivré ouvré,2,2,cuivre ouvré,,non,1210
 Cuivre ouvré bouilloires,1,1,cuivre ouvré bouilloires,,non,1
 Cuivre ouvré caffetières,1,1,cuivre ouvré cafetière,,non,1
 Cuivre ouvré en baignoire,3,3,cuivre ouvré en baignoires,,non,3
@@ -16868,7 +16868,7 @@ Cuivre Ouvre en Basin,1,1,cuivre ouvré en bassin,x,non,2
 Cuivre ouvré en bassin,1,1,cuivre ouvré en bassin,,non,2
 Cuivre ouvré en baterie,1,1,cuivre ouvré en batterie,,non,1
 Cuivre ouvré réchaux,1,1,cuivre ouvré réchaud,,non,1
-Cuivre ouvrée,3,3,cuivre ouvré,,non,3
+Cuivre ouvrée,3,3,cuivre ouvré,,non,1210
 Cuivre peigné,1,1,cuivre peigné,,non,1
 Cuivre potin en chaudières,2,2,cuivre potin en chaudière,x,non,2
 Cuivre potin gris,2,2,cuivre potin gris,,non,6
@@ -16935,15 +16935,15 @@ Cuivre; en rosette; et mitraille,1,1,cuivre en rosette et mitraille,,non,1
 Cuivre; Fonds,1,1,cuivre fonds,,non,1
 Cuivre; Jaune,1,1,cuivre jaune,,non,104
 Cuivre; jeaune,1,1,cuivre jaune,,non,104
-Cuivre; Ouvré,1,1,cuivre ouvré,,non,1207
-Cuivre; ouvré,1,1,cuivre ouvré,,non,1207
+Cuivre; Ouvré,1,1,cuivre ouvré,,non,1210
+Cuivre; ouvré,1,1,cuivre ouvré,,non,1210
 Cuivre; pur ; battu ou laminé,3,3,cuivre pur battu ou laminé,,non,7
 Cuivre; vieux,1,1,cuivre vieux,,non,528
 Cuivre;battu,1,1,cuivre battu,,non,3
 Cuivre;brun,1,1,cuivre brun,,non,19
-Cuivre;ouvré,1,1,cuivre ouvré,,non,1207
+Cuivre;ouvré,1,1,cuivre ouvré,,non,1210
 Cuivre;vieux,1,1,cuivre vieux,,non,528
-Cuivree ouvré,1,1,cuivre ouvré,,non,1207
+Cuivree ouvré,1,1,cuivre ouvré,,non,1210
 Cuivrerie,33,33,cuivrerie,,non,35
 Cuivres,17,17,cuivre,,non,1110
 Cuivres ; A monnoye,2,2,cuivre à monnaies,,non,2
@@ -16956,7 +16956,7 @@ Cuivres ; En neptune,1,1,cuivre en neptune,x,non,2
 Cuivres ; En planches,13,13,cuivre en planches,,non,437
 Cuivres ; Jaune et rouge,3,3,cuivre jaune et rouge,,non,9
 Cuivres ; Laminé,1,1,cuivre laminé,,non,1
-Cuivres ; Ouvrés,7,7,cuivre ouvré,,non,1207
+Cuivres ; Ouvrés,7,7,cuivre ouvré,,non,1210
 Cuivres ; rouge Brun,1,1,cuivre rouge brun,,non,8
 Cuivres ; rouge Ouvre,2,2,cuivre rouge ouvré,,non,145
 Cuivres : Vieux et en mitraille,4,4,cuivre vieux et en mitraille,,non,10
@@ -16975,9 +16975,9 @@ Cuivres en planches,8,8,cuivre en planches,,non,437
 Cuivres en Rouleaux,1,1,cuivre en rouleau,,non,2
 Cuivres jaune en fourures,1,1,cuivre jaune en fourrure,,non,1
 Cuivres mitraille,4,4,cuivre mitraille,,non,7
-Cuivres Ouvre,1,1,cuivre ouvré,,non,1207
-Cuivres Ouvré,1,1,cuivre ouvré,,non,1207
-Cuivres ouvré,6,6,cuivre ouvré,,non,1207
+Cuivres Ouvre,1,1,cuivre ouvré,,non,1210
+Cuivres Ouvré,1,1,cuivre ouvré,,non,1210
+Cuivres ouvré,6,6,cuivre ouvré,,non,1210
 Cuivres potin,1,1,cuivre potin,,non,2
 Cuivres Rouges en planches,1,1,cuivre rouge en planches,,non,25
 cuivres vieux,0,1,cuivre vieux,,non,528
@@ -17759,10 +17759,10 @@ Derle ou terre de porcelaine,2,2,derle ou terre à porcelaine,,non,5
 Des a jouer,2,2,dés à jouer,,non,13
 Des à joüer,1,1,dés à jouer,,non,13
 Des ci-devant Provinces d'Alsace,0,0,??? des ci-devant provinces d'Alsace,,oui,0
-Des de cuivre,1,1,dés de cuivre,,non,1
-Des de fer,1,1,dés de fer,,non,1
-Des de Leton,1,1,dés de laiton,,non,1
-Des de leton,1,1,dés de laiton,,non,9
+Des de cuivre,1,1,dés de cuivre,,non,34
+Des de fer,1,1,dés de fer,,non,28
+Des de Leton,1,1,dés de laiton,,non,10
+Des de leton,1,1,dés de laiton,,non,10
 Des filets,0,0,filets,,oui,132
 Desci-devant Provinces ; de Bourgogne,1,1,??? des ci-devant provinces de Bourgogne,,non,1
 Desci-devant Provinces ; de Languedoc,1,1,??? des ci-devant provinces du Languedoc,,non,1
@@ -17786,13 +17786,13 @@ Dez ; à coudre,8,8,dés à coudre,,non,43
 Dez ; à coudre ; de cuivre et fer,1,1,dés à coudre de cuivre et fer,,non,1
 Dez ; à joüer,1,1,dés à jouer,,non,13
 Dez ; d'acier,3,3,dés d'acier,,non,6
-Dez ; de Cuivre,1,1,dés de cuivre,,non,33
-Dez ; de cuivre,17,17,dés de cuivre,,non,33
+Dez ; de Cuivre,1,1,dés de cuivre,,non,34
+Dez ; de cuivre,17,17,dés de cuivre,,non,34
 Dez ; de cuivre ; a coudre,1,1,dés de cuivre à coudre,,non,4
 Dez ; de cuivre ; à coudre,2,2,dés de cuivre à coudre,,non,4
-Dez ; de fer,13,13,dés de fer,,non,27
+Dez ; de fer,13,13,dés de fer,,non,28
 Dez ; de fer ; a coudre,1,1,dés de fer à coudre,,non,3
-Dez ; de leton,3,3,dés de laiton,,non,9
+Dez ; de leton,3,3,dés de laiton,,non,10
 Dez ; en cuivre,1,1,dés en cuivre,,non,1
 Dez a coudre,18,18,dés à coudre,,non,43
 Dez à coudre,12,12,dés à coudre,,non,43
@@ -17804,13 +17804,13 @@ Dez a jouer,8,8,dés à jouer,,non,13
 Dez à joüer,1,1,dés à jouer,,non,13
 Dez d'Acier,1,1,dés d'acier,,non,6
 Dez d'acier,2,2,dés d'acier,,non,6
-Dez de cuivre,15,15,dés de cuivre,,non,33
+Dez de cuivre,15,15,dés de cuivre,,non,34
 Dez de cuivre a coudre,1,1,dés de cuivre à coudre,,non,4
-Dez de fer,14,14,dés de fer,,non,27
+Dez de fer,14,14,dés de fer,,non,28
 Dez de fer a coudre,2,2,dés de fer à coudre,,non,3
-Dez de laton,1,1,dés de laiton,,non,9
-Dez de latton,1,1,dés de laiton,,non,9
-Dez de leton,3,3,dés de laiton,,non,9
+Dez de laton,1,1,dés de laiton,,non,10
+Dez de latton,1,1,dés de laiton,,non,10
+Dez de leton,3,3,dés de laiton,,non,10
 Dezelande,1,1,???,,non,3235
 Diactamy ; en fleurs,1,1,diactamy en fleurs,x,non,1
 Diagrede,1,1,diagrede,,non,1
@@ -21168,11 +21168,11 @@ Eau ; ferrée,2,2,eau ferrée,,non,2
 Eau ; forte,168,168,eau-forte,,non,504
 Eau ; fortes,5,5,eau-forte,,non,504
 Eau ; genievre,1,1,eau genièvre,,non,1
-Eau ; medecinale,5,5,eau médicinale,,non,83
-Eau ; médécinale,1,1,eau médicinale,,non,83
-Eau ; medecinalle,13,13,eau médicinale,,non,83
-Eau ; medécinalle,2,2,eau médicinale,,non,2
-Eau ; médecinalle,2,2,eau médicinale,,non,83
+Eau ; medecinale,5,5,eau médicinale,,non,85
+Eau ; médécinale,1,1,eau médicinale,,non,85
+Eau ; medecinalle,13,13,eau médicinale,,non,85
+Eau ; medécinalle,2,2,eau médicinale,,non,85
+Eau ; médecinalle,2,2,eau médicinale,,non,85
 Eau ; medecinalle ; cordiale,1,1,eau médicinale cordiale,,non,1
 Eau ; medecinalle ; d'arquebusan,1,1,eau médicinale d'arquebusade,,non,2
 Eau ; medecinalle ; d'arquelnisade,1,1,eau médicinale d'arquebusade,,non,2
@@ -21188,12 +21188,12 @@ Eau ; medecinalle ; des farmes,3,3,eau médicinale des farmes,x,non,3
 Eau ; medecinalle ; diverses,3,3,eau médicinale diverse,,non,7
 Eau ; medecinalle ; mineralle,1,1,eau médicinale minérale,,non,1
 Eau ; medecinalle ; vulneraire,2,2,eau médicinale vulnéraires,,non,2
-Eau ; médicinale,4,4,eau médicinale,,non,83
+Eau ; médicinale,4,4,eau médicinale,,non,85
 Eau ; médicinale ; composée,2,2,eau médicinale composée,,non,2
 Eau ; médicinale ; de chipre,1,1,eau médicinale de Chypre,,non,1
 Eau ; médicinale ; de marquettes,1,1,eau médicinale de marquette,,non,1
 Eau ; médicinale ; de melice,4,4,eau médicinale de mélisse,,non,10
-Eau ; medicinalle,4,4,eau médicinale,,non,83
+Eau ; medicinalle,4,4,eau médicinale,,non,85
 Eau ; minerale,6,6,eau minérale,,non,209
 Eau ; minérale,2,2,eau minérale,,non,209
 Eau ; minérale ; de Bristole,1,1,eau minérale de Bristol,x,non,1
@@ -21462,8 +21462,8 @@ Eau forte huille de vitriol le dania,1,1,eau-forte huile de vitriol le dania,x,n
 Eau hongrie,2,2,eau hongrie,,non,2
 Eau lavande,6,6,eau lavande,,non,6
 Eau magistrale,1,1,eau magistrale,,non,1
-Eau médecinale,1,1,eau médicinale,,non,83
-Eau medicinale,4,53,eau médicinale,,non,83
+Eau médecinale,1,1,eau médicinale,,non,85
+Eau medicinale,4,53,eau médicinale,,non,85
 Eau melice,1,1,eau mélisse,,non,3
 Eau mélice,1,1,eau mélisse,,non,3
 Eau melisse,1,1,eau mélisse,,non,3
@@ -22063,17 +22063,17 @@ Encoignures de bois vernissé,1,1,encoignures de bois vernissé,,non,1
 Encoigures,1,1,encoignures,,non,5
 Encre,38,38,encre,,non,38
 Encre ; à dessiner en tablettes,3,3,encre à dessiner en tablettes,,non,3
-Encre ; à écrire,7,7,encre à écrire,,non,44
+Encre ; à écrire,7,7,encre à écrire,,non,53
 Encre ; à imprimer,3,3,encre à imprimer,,non,3
 Encre ; d'imprimerie,7,7,encre d'imprimerie,,non,8
 Encre ; de la Chine,5,5,encre de la Chine,,non,60
 Encre ; de la chine,4,4,encre de la Chine,,non,60
 Encre ; liquide à écrire ou à imprimer,4,4,encre liquide à écrire ou à imprimer,,non,4
 Encre ; rouge,1,1,encre rouge,,non,4
-Encre a ecrire,5,5,encre à écrire,,non,9
-Encre a écrire,1,1,encre à écrire,,non,44
-Encre à ecrire,4,4,encre à écrire,,non,9
-Encre à écrire,36,36,encre à écrire,,non,44
+Encre a ecrire,5,5,encre à écrire,,non,53
+Encre a écrire,1,1,encre à écrire,,non,53
+Encre à ecrire,4,4,encre à écrire,,non,53
+Encre à écrire,36,36,encre à écrire,,non,53
 Encre à écrire et à imprimer,13,13,encre à écrire et à imprimer,,non,13
 Encre blassine,1,1,encre glassine,,non,1
 Encre commune,0,22,encre commune,,non,22
@@ -22398,21 +22398,21 @@ Eponges et tournesol,1,1,éponges et tournesol,,non,1
 Eponges fines,8,8,éponges fines,,non,67
 Eponges fines et communes,6,6,éponges fines et communes,,non,6
 Eponges grosses,1,1,éponges grosses,,non,1
-Eposterie,1,1,épousterie,x,non,44
-Epoupetterie,1,1,épousterie,x,non,44
-Epouse Terre,1,1,épousterie,x,non,44
-Epouseterie,6,6,épousterie,x,non,44
-Epousetetrie,1,1,épousterie,x,non,44
-Epousetrie,1,1,épousterie,x,non,44
-Epousetterie,2,2,épousterie,x,non,44
-Epousseterie,3,3,épousterie,x,non,44
-Epoussèteriez,1,1,épousterie,x,non,44
-Epoustaries,1,1,épousterie,x,non,44
-Epousterie,20,20,épousterie,x,non,44
-Épousterie,0,0,épousterie,x,oui,44
-épousterie,1,1,épousterie,,non,1
-Epousteries,5,5,épousterie,,non,44
-Epouterie,1,1,épousterie,x,non,44
+Eposterie,1,1,épousterie,x,non,45
+Epoupetterie,1,1,épousterie,x,non,45
+Epouse Terre,1,1,épousterie,x,non,45
+Epouseterie,6,6,épousterie,x,non,45
+Epousetetrie,1,1,épousterie,x,non,45
+Epousetrie,1,1,épousterie,x,non,45
+Epousetterie,2,2,épousterie,x,non,45
+Epousseterie,3,3,épousterie,x,non,45
+Epoussèteriez,1,1,épousterie,x,non,45
+Epoustaries,1,1,épousterie,x,non,45
+Epousterie,20,20,épousterie,x,non,45
+Épousterie,0,0,épousterie,x,oui,45
+épousterie,1,1,épousterie,,non,45
+Epousteries,5,5,épousterie,,non,45
+Epouterie,1,1,épousterie,x,non,45
 Eppars,1,1,espars,x,non,649
 Eprit de vitriol,1,1,esprit de vitriol,,non,58
 Eprouvette de Cuivre,1,1,éprouvette de cuivre,,non,1
@@ -22796,11 +22796,11 @@ Estères ; de jongs,1,1,estères de jonc,x,non,4
 Esteres de jongs,1,1,estères de jonc,x,non,4
 Esterres,1,1,estères,x,non,2
 Estette a faire gombessis,1,1,estette à faire gombessis,,non,1
-Estocfiches [stockfish],0,1,stockfish,,non,538
-Estocofit,1,1,stockfish,x,non,4
-Estocs de fer,1,1,estocs de fer,x,non,4
-Estoffe de soye,2,2,étoffe de soie,,non,2179
-Estoffes de soye,0,0,étoffe de soie,,oui,2179
+Estocfiches [stockfish],0,1,stockfish,,non,539
+Estocofit,1,1,stockfish,x,non,539
+Estocs de fer,1,1,estocs de fer,x,non,3
+Estoffe de soye,2,2,étoffe de soie,,non,2181
+Estoffes de soye,0,0,étoffe de soie,,oui,2181
 Estorax,1,1,storax,,non,196
 Estoupe,0,0,étoupes,,oui,229
 Estrace de soye,1,1,estrasse de soie,,non,69
@@ -23099,17 +23099,17 @@ Etiers,1,1,étriers,,non,8
 Etoaupe de chanvre,1,1,étoffe de chanvre,x,non,4
 Etocq,1,1,estocs,x,non,4
 Etocs,3,3,estocs,x,non,4
-Etocs De fer,1,1,estocs de fer,x,non,4
-Etocs de fer,1,1,estocs de fer,x,non,4
+Etocs De fer,1,1,estocs de fer,x,non,3
+Etocs de fer,1,1,estocs de fer,x,non,3
 Etofe ; de soye ; de crêpe,1,1,étoffe de soie de crêpe,,non,2
-Etofe de soye,5,5,étoffe de soie,,non,2179
+Etofe de soye,5,5,étoffe de soie,,non,2181
 Etofe or et argent,1,1,étoffe or et argent,,non,190
 Etofes a carreaux,1,1,étoffe à carreaux,,non,1
 Etofes argent et soye,1,1,étoffe d'argent et soie,,non,1
 Etofes de coton,1,1,étoffe de coton,,non,258
 Etofes de laine,1,1,étoffe de laine,,non,405
 Etofes de soie en fleurs,1,1,étoffe de soie en fleurs,,non,1
-Etofes de soye,1,1,étoffe de soie,,non,2179
+Etofes de soye,1,1,étoffe de soie,,non,2181
 Etofes diverses des Indes,5,5,étoffe diverses des Indes,,non,6
 Etofes diverses des indes,1,1,étoffe diverses des Indes,,non,6
 Etoffe,1,3,étoffe,,non,24
@@ -23225,7 +23225,7 @@ Etoffe ; de poil ; polini,2,2,étoffe de poil polimi,,non,10
 Etoffe ; de poil ; prunelle,16,16,étoffe de poil prunelle,,non,16
 Etoffe ; de poil ; tanillas,8,8,étoffe de poil lanillas,,non,20
 Etoffe ; de poile ; polimy,4,4,étoffe de poil polimi,,non,10
-Etoffe ; de soie,1,1,étoffe de soie,,non,2179
+Etoffe ; de soie,1,1,étoffe de soie,,non,2181
 Etoffe ; de soie ; basin ; brodé,1,1,étoffe de soie basin brodé,,non,1
 Etoffe ; de soie ; des indes,5,5,étoffe de soie des Indes,,non,45
 Etoffe ; de soie ; diverses,18,18,étoffe de soie diverse,,non,576
@@ -23234,7 +23234,7 @@ Etoffe ; de soie ; satin,3,3,étoffe de soie satin,,non,57
 Etoffe ; de soie ; tafta,1,1,étoffe de soie taffetas,,non,35
 Etoffe ; de soie ; velours,1,1,étoffe de soie velours,,non,153
 Etoffe ; de soie ; voile,1,1,étoffe de soie voile,,non,24
-Etoffe ; de soye,343,343,étoffe de soie,,non,2179
+Etoffe ; de soye,343,343,étoffe de soie,,non,2181
 Etoffe ; de soye ; au quart,1,1,étoffe de soie au quart,,non,8
 Etoffe ; de soye ; bours,16,16,étoffe de soie bours,,non,16
 Etoffe ; de soye ; brodée,1,1,étoffe de soie brodée,,non,5
@@ -23333,8 +23333,8 @@ Etoffe ; maroc ; de laine,2,2,étoffe Maroc de laine,,non,2
 Etoffe ; mélangée,1,1,étoffe mélangée,,non,1
 Etoffe ; mélangée ; de soye,7,7,étoffe mélangée de soie,,non,55
 Etoffe ; mélangée ; diverse,1,1,étoffe mélangée diverse,,non,6
-Etoffe ; melée ; à peu de soie,10,10,étoffe mêlée à peu de soie,,non,10
-Etoffe ; mêlée ; à peu de soye,12,12,étoffe mêlée à peu de soie,,non,28
+Etoffe ; melée ; à peu de soie,10,10,étoffe mêlée à peu de soie,,non,38
+Etoffe ; mêlée ; à peu de soye,12,12,étoffe mêlée à peu de soie,,non,38
 Etoffe ; melée ; au 1/4 de soie,14,14,étoffe melée au quart de soie,,non,14
 Etoffe ; mêlée ; au quart,10,10,étoffe mêlée au quart,,non,20
 Etoffe ; melée ; mi soie,9,9,étoffe mêlée mi soie,,non,40
@@ -23358,7 +23358,7 @@ Etoffe ; mêlée de soye ; panne,7,7,étoffe mêlée de soie panne,,non,80
 Etoffe ; mêlée de soye ; peluche,23,23,étoffe mêlée de soie peluches,,non,133
 Etoffe ; mêlée de soye ; ripe de velours,5,5,étoffe mêlée de soie tripe de velours,,non,56
 Etoffe ; mêlée de soye ; tripe de velour,5,5,étoffe mêlée de soie tripe de velours,,non,56
-Etoffe ; mêlées ; à peu de soïe,10,10,étoffe mêlée à peu de soie,,non,28
+Etoffe ; mêlées ; à peu de soïe,10,10,étoffe mêlée à peu de soie,,non,38
 Etoffe ; mêlées ; au fil de soïe,8,8,étoffe mêlée au fil de soie,,non,8
 Etoffe ; mêlées ; buraille,2,2,étoffe mêlée burail,,non,2
 Etoffe ; mêlées ; mi soïe,8,8,étoffe mêlée mi soie,,non,40
@@ -23398,7 +23398,7 @@ Etoffe ; meslée de soye ; velour d'Greek,1,1,étoffe mêlée de soie velours d'
 Etoffe ; meslée de soye ; velour d'otreck,2,2,étoffe mêlée de soie velours d'Utrecht,,non,22
 Etoffe ; meslée de soye ; velour d'Utrecht,2,2,étoffe mêlée de soie velours d'Utrecht,,non,22
 Etoffe ; meslée de soyes ; mi soye,10,10,étoffe mêlée de soie mi soie,,non,191
-Etoffe ; meslées ; a poc de soye,6,6,étoffe mêlée à peu de soie,,non,28
+Etoffe ; meslées ; a poc de soye,6,6,étoffe mêlée à peu de soie,,non,38
 Etoffe ; meslées ; au quart,10,10,étoffe mêlée au quart,,non,20
 Etoffe ; meslées ; mi soye,11,11,étoffe mêlée mi soie,,non,40
 Etoffe ; meslées de soye,1,1,étoffe mêlée de soie,,non,7
@@ -23627,10 +23627,10 @@ Etoffe de prises,1,1,étoffe des prises,,non,2
 Etoffe de sergette,2,2,étoffe de sergette,,non,3
 Etoffe de soi au 1/4,1,1,étoffe de soie au quart,,non,8
 Etoffe de soi au 1/4 de soye,1,1,étoffe de soie au quart de soie,,non,115
-Etoffe de Soie,1,1,étoffe de soie,,non,2179
-Etoffe de soie,48,48,étoffe de soie,,non,2179
-Étoffe de soie,0,0,étoffe de soie,,oui,2179
-étoffe de soie,1,1,étoffe de soie,,non,2179
+Etoffe de Soie,1,1,étoffe de soie,,non,2181
+Etoffe de soie,48,48,étoffe de soie,,non,2181
+Étoffe de soie,0,0,étoffe de soie,,oui,2181
+étoffe de soie,1,1,étoffe de soie,,non,2181
 Etoffe de soie 1/4 de soie,2,2,étoffe de soie au quart de soie,,non,115
 Etoffe de soie à peu de soie,3,3,étoffe de soie au peu de soie,,non,4
 Etoffe de soie au 1/4,4,4,étoffe de soie au quart,,non,8
@@ -23644,10 +23644,10 @@ Etoffe de soie or et argent,2,2,étoffe de soie or et argent,,non,26
 "Étoffe de soie, au 1/4 etc.",0,0,"étoffe de soie au quart, etc.",,oui,0
 "étoffe de soie, au 1/4 etc.",1,1,étoffe de soie au quart etc,,non,1
 "Etoffe de soie, au 1/4 pan de soie",1,1,étoffe de soie au quart peu de soie,,non,1
-Etoffe de soy,2,2,étoffe de soie,,non,2179
-Etoffe de Soye,27,27,étoffe de soie,,non,2179
-Etoffe de soye,808,808,étoffe de soie,,non,2179
-Étoffe de soye,14,14,étoffe de soie,,non,2179
+Etoffe de soy,2,2,étoffe de soie,,non,2181
+Etoffe de Soye,27,27,étoffe de soie,,non,2181
+Etoffe de soye,808,808,étoffe de soie,,non,2181
+Étoffe de soye,14,14,étoffe de soie,,non,2181
 "Etoffe de soye , or et argent",1,1,étoffe de soie or et argent,,non,26
 Etoffe de soye ; d'armoisin,1,1,étoffe de soie d'armoisin,,non,1
 Etoffe de soye ; des Indes,1,1,étoffe de soie des Indes,,non,45
@@ -23693,7 +23693,7 @@ Etoffe de soye satin,1,1,étoffe de soie satin,,non,57
 Etoffe de soye taffetas,2,2,étoffe de soie taffetas,,non,35
 Etoffe de soye velours,1,1,étoffe de soie velours,,non,153
 "Etoffe de soye, or et argent",1,1,étoffe de soie or et argent,,non,26
-Etoffe de soyes,1,1,étoffe de soie,,non,2179
+Etoffe de soyes,1,1,étoffe de soie,,non,2181
 Etoffe demi soye,1,1,étoffe demi soie,,non,6
 Etoffe demy soye,2,2,étoffe demi soie,,non,6
 Etoffe des Indes,6,6,étoffe des Indes,,non,7
@@ -23825,7 +23825,7 @@ Etoffe velours de soie,1,1,étoffe velours de soie,,non,2
 Etoffe velours de soye,1,1,étoffe velours de soie,,non,2
 Étoffe voile,2,2,étoffe voile,,non,5
 Etoffe voile noir dde laine,1,1,étoffe voile noir de laine,,non,1
-Etoffe; de soye,1,1,étoffe de soie,,non,2179
+Etoffe; de soye,1,1,étoffe de soie,,non,2181
 Etoffes,1,5,étoffe,,non,24
 Étoffes,0,16,étoffe,,non,24
 Etoffes ; a peu de soye,1,1,étoffe à peu de soie,,non,99
@@ -24043,15 +24043,15 @@ Etoffes ; de poil et laine,5,5,étoffe de poil et laine,,non,5
 Etoffes ; de poil et laine ; en ?,2,2,étoffe de poil et laine en ???,,non,2
 Etoffes ; de poil et laine ; en velours,2,2,étoffe de poil et laine en velours,,non,2
 Etoffes ; de poil et laine ; en velours ; d'Utreck,1,1,étoffe de poil et laine en velours d'Utrecht,,non,1
-Etoffes ; de soie,30,30,étoffe de soie,,non,2179
+Etoffes ; de soie,30,30,étoffe de soie,,non,2181
 Etoffes ; de soie ; diverses,4,4,étoffe de soie diverse,,non,576
 Etoffes ; de soie ; draps,1,1,étoffe de soie drap,,non,1
 Etoffes ; de soie ; satin,2,2,étoffe de soie satin,,non,57
 Etoffes ; de soie ; taffetas,2,2,étoffe de soie taffetas,,non,35
 Etoffes ; de soie ; velours,1,1,étoffe de soie velours,,non,153
 Etoffes ; de soie et dorure,8,8,étoffe de soie et dorure,,non,34
-Etoffes ; De soye,29,29,étoffe de soie,,non,2179
-Etoffes ; de soye,49,49,étoffe de soie,,non,2179
+Etoffes ; De soye,29,29,étoffe de soie,,non,2181
+Etoffes ; de soye,49,49,étoffe de soie,,non,2181
 Etoffes ; de soye ; bours du Levant,0,0,étoffe de soie bours du Levant,,oui,0
 Etoffes ; de soye ; brodées,1,1,étoffe de soie brodée,,non,5
 Etoffes ; de soye ; cru,1,1,étoffe de soie crue,,non,1
@@ -24395,7 +24395,7 @@ Etoffes de riches,1,1,étoffe de riche,,non,1
 Etoffes de Rouen,1,1,étoffe de Rouen,,non,1
 Etoffes de serge,2,2,étoffe de serge,,non,2
 Etoffes de sergette,1,1,étoffe de sergette,,non,3
-Etoffes de soie,321,321,étoffe de soie,,non,2179
+Etoffes de soie,321,321,étoffe de soie,,non,2181
 Étoffes de soie ; brochées ; d'or et d'argent ; faux,1,1,étoffe de soie brochée d'or et d'argent faux,,non,1
 Étoffes de soie ; brochées ; d'or et d'argent ; fin,1,1,étoffe de soie brochée d'or et d'argent fin,,non,1
 Étoffes de soie ; brochées ; de soie,2,2,étoffe de soie brochée de soie,,non,2
@@ -24418,10 +24418,10 @@ Etoffes de soie et mêlées de soie fleuret et laine,1,1,étoffe de soie et mêl
 Etoffes de soie et mêlées de soie mi-soie,1,1,étoffe de soie et mêlée de soie mi soie,,non,1
 Etoffes de soie et mêlées de soie prunelle en soie,1,1,étoffe de soie et mêlée de soie prunelle en soie,,non,1
 Étoffes de soie mêlées de coton ou de laine,1,1,étoffe de soie mêlée de coton ou de laine,,non,1
-Etoffes de soy,1,1,étoffe de soie,,non,2179
-Etoffes de Soye,5,5,étoffe de soie,,non,2179
-Etoffes de soye,170,170,étoffe de soie,,non,2179
-Étoffes de soye,0,314,étoffe de soie,,non,2179
+Etoffes de soy,1,1,étoffe de soie,,non,2181
+Etoffes de Soye,5,5,étoffe de soie,,non,2181
+Etoffes de soye,170,170,étoffe de soie,,non,2181
+Étoffes de soye,0,314,étoffe de soie,,non,2181
 Étoffes de soye / aune,0,19,étoffe de soie aune,,non,19
 Étoffes de soye / pièce,0,12,étoffe de soie pièce,,non,12
 Etoffes de soye brodée,1,1,étoffe de soie brodée,,non,5
@@ -24460,7 +24460,7 @@ Etoffes de soye. fil et cotton,0,1,étoffe de soie fil et coton,,non,4
 Etoffes de soye. fil et cotton / aune,0,1,étoffe de soie fil et coton aune,,non,1
 Etoffes de soye. laine et cotton,0,1,étoffe de soie laine et coton,,non,3
 Etoffes de soye. laine et cotton / aune,0,1,étoffe de soie laine et coton aune,,non,1
-Etoffes de soyes,2,2,étoffe de soie,,non,2179
+Etoffes de soyes,2,2,étoffe de soie,,non,2181
 Etoffes de toutes espèce,1,1,étoffe de toute espèce,,non,1
 Étoffes de toutes sortes,0,1,étoffe de toutes sortes,,non,1
 Etoffes de toutes sortes et lainages,1,1,étoffe de toutes sortes et lainages,,non,1
@@ -24600,7 +24600,7 @@ Etoffes velours de coton,1,1,étoffe velours de coton,,non,9
 Etoffes; De coton; velours; retour,1,1,étoffe de coton velours,,non,115
 Etoffes; De laine; camelot; panne,1,1,étoffe de laine camelot panne,,non,1
 Etoffes; De laine; diverse; retour,1,1,étoffe de laine diverse retour,,non,1
-Etoffes; De soye,1,1,étoffe de soie,,non,2179
+Etoffes; De soye,1,1,étoffe de soie,,non,2181
 Etoffes; De soye; brodée en dorure,1,1,étoffe de soie brodée en dorure,,non,1
 Etoffes; De soye; brodée en soye; retour,1,1,étoffe de soie brodée en soie retour,,non,1
 Etoffes; De soye; panne,1,1,étoffe de soie panne,,non,1
@@ -24659,10 +24659,10 @@ Ettofes de laine cadis,7,7,étoffe de laine cadis,,non,14
 Ettofes de laine camelot,2,2,étoffe de laine camelot,,non,22
 Ettofes de laine molton,1,1,étoffe de laine molleton,,non,16
 Ettofes de velours de soye,2,2,étoffe de velours de soie,,non,2
-Ettoffe de soye,2,2,étoffe de soie,,non,2
+Ettoffe de soye,2,2,étoffe de soie,,non,2181
 Ettoffe de soye et en argen,1,1,étoffe de soie et argent,,non,7
 Ettoffes de laine,1,1,étoffe de laine,,non,405
-Ettoffes de soye,1,1,étoffe de soie,,non,2179
+Ettoffes de soye,1,1,étoffe de soie,,non,2181
 Etui ; à lunettes,1,1,étuis à lunettes,,non,1
 Etui d'or garny en burgos,1,1,étui d'or garni en burgos,,non,1
 Etuids de Bergamotte,1,1,étuis de bergamote,,non,3
@@ -25297,16 +25297,16 @@ Fer ; en enclumes et etaux,1,1,fer en enclumes et étaux,,non,1
 Fer ; en encres,1,1,fer en ancres,,non,291
 Fer ; en ess?,1,1,fer en ess ???,,non,1
 Fer ; en essieux,30,30,fer en essieux,,non,42
-Fer ; en estocs,1,1,fer en estocs,x,non,12
+Fer ; en estocs,1,1,fer en estocs,x,non,23
 Fer ; en Etaux,4,4,fer en étaux,,non,26
 Fer ; en etaux,8,8,fer en étaux,,non,26
 Fer ; en étaux,3,3,fer en étaux,,non,26
-Fer ; en étoces,1,1,fer en estocs,,non,12
-Fer ; en etock,1,1,fer en estocs,,non,12
-Fer ; en étocks,5,5,fer en estocs,,non,12
-Fer ; en etocs,1,1,fer en estocs,,non,12
-Fer ; en étocs,2,2,fer en estocs,,non,12
-Fer ; en étoes,1,1,fer en estocs,,non,12
+Fer ; en étoces,1,1,fer en estocs,,non,23
+Fer ; en etock,1,1,fer en estocs,,non,23
+Fer ; en étocks,5,5,fer en estocs,,non,23
+Fer ; en etocs,1,1,fer en estocs,,non,23
+Fer ; en étocs,4,4,fer en estocs,,non,23
+Fer ; en étoes,1,1,fer en estocs,,non,23
 Fer ; en étrille,1,1,fer en étrilles,,non,16
 Fer ; en etrilles,2,2,fer en étrilles,,non,16
 Fer ; en étrilles,10,10,fer en étrilles,,non,16
@@ -25450,8 +25450,8 @@ Fer ; en rampes,2,2,fer en rampe,,non,2
 Fer ; en rateaux,1,1,fer en râteaux,,non,1
 Fer ; en rechaux,4,4,fer en réchaud,x,non,4
 Fer ; en saule,2,2,fer en saule,x,non,2
-Fer ; en scies,7,7,fer en scies,,non,17
-Fer ; en sçies,1,1,fer en scies,,non,1
+Fer ; en scies,7,7,fer en scies,,non,18
+Fer ; en sçies,1,1,fer en scies,,non,18
 Fer ; en serrares,1,1,fer en serrure,x,non,66
 Fer ; en serrure,10,10,fer en serrure,,non,66
 Fer ; en serrures,39,39,fer en serrure,,non,66
@@ -25801,17 +25801,17 @@ Fer en enclumes,18,18,fer en enclumes,,non,100
 Fer en enlumes,1,1,fer en enclumes,,non,100
 Fer en Essieu,1,1,fer en essieux,,non,42
 Fer en essieux,11,11,fer en essieux,,non,42
-Fer en estoc,1,1,fer en estocs,x,non,9
+Fer en estoc,1,1,fer en estocs,x,non,23
 Fer en Etaux,1,1,fer en étaux,,non,26
 Fer en etaux,4,4,fer en étaux,,non,26
 Fer en étaux,6,6,fer en étaux,,non,26
-Fer en etoc,1,1,fer en estocs,x,non,9
-Fer en etock,1,1,fer en estocs,,non,9
-Fer en Etocks,1,1,fer en estocs,,non,9
-Fer en étocks,1,1,fer en estocs,,non,9
-Fer en Etocs,2,2,fer en estocs,,non,9
-Fer en Etots,1,1,fer en estocs,,non,9
-Fer en etots,1,1,fer en estocs,,non,9
+Fer en etoc,1,1,fer en estocs,x,non,23
+Fer en etock,1,1,fer en estocs,,non,23
+Fer en Etocks,1,1,fer en estocs,,non,23
+Fer en étocks,1,1,fer en estocs,,non,23
+Fer en Etocs,2,2,fer en estocs,,non,23
+Fer en Etots,1,1,fer en estocs,,non,23
+Fer en etots,1,1,fer en estocs,,non,23
 Fer en étrilles,1,1,fer en étrilles,,non,16
 Fer en etuve,1,1,fer en étuve,,non,22
 Fer en etuves,3,3,fer en étuve,,non,22
@@ -25931,8 +25931,8 @@ Fer en Pottorie,1,1,fer en poterie,,non,30
 Fer en quincaille,1,1,fer en quincaille,,non,3
 Fer en quincailles,2,2,fer en quincaille,,non,3
 Fer en rames,1,1,fer en rames,,non,2
-Fer en Scies,1,1,fer en scies,,non,17
-Fer en scies,9,9,fer en scies,,non,17
+Fer en Scies,1,1,fer en scies,,non,18
+Fer en scies,9,9,fer en scies,,non,18
 Fer en serrure,3,3,fer en serrure,,non,66
 Fer en serrures,13,13,fer en serrure,,non,66
 Fer en sol,2,2,fer en sol,,non,2
@@ -28425,8 +28425,8 @@ Fruits ; crud ; pommes a poires,7,7,fruits crus pommes à poires,,non,7
 Fruits ; cruds,97,97,fruits crus,,non,516
 Fruits ; Cruds ; Chataignes et marrons,18,18,fruits crus châtaignes et marrons,,non,18
 Fruits ; cruds ; chateignes,1,1,fruits crus châtaignes,,non,4
-Fruits ; Cruds ; Citrons,20,20,fruits crus citron,,non,42
-Fruits ; cruds ; citrons,4,4,fruits crus citron,,non,42
+Fruits ; Cruds ; Citrons,20,20,fruits crus citron,,non,43
+Fruits ; cruds ; citrons,4,4,fruits crus citron,,non,43
 Fruits ; Cruds ; Divers,16,16,fruits crus divers,,non,92
 Fruits ; cruds ; en citrons,4,4,fruits crus en citron,,non,14
 Fruits ; cruds ; en marron,1,1,fruits crus en marrons,,non,1
@@ -28451,7 +28451,7 @@ Fruits ; crus,76,76,fruits crus,,non,516
 Fruits ; crus ; bigarades,0,0,fruits crus bigarade,x,oui,0
 Fruits ; crus ; cedras,0,0,fruits crus cédrat,,oui,0
 Fruits ; crus ; chataignes et marrons,0,0,fruits crus châtaignes et marrons,,oui,18
-Fruits ; crus ; citrons,1,1,fruits crus citron,,non,42
+Fruits ; crus ; citrons,1,1,fruits crus citron,,non,43
 Fruits ; crus ; divers,10,10,fruits crus divers,,non,92
 Fruits ; crus ; en citrons,1,1,fruits crus en citron,,non,14
 Fruits ; crus ; melons,0,0,fruits crus melon,,oui,0
@@ -28634,9 +28634,9 @@ Fruits cruds,34,34,fruits crus,,non,516
 Fruits cruds ;,3,3,fruits crus,,non,516
 Fruits cruds ; oranges,3,3,fruits crus orange,,non,28
 Fruits cruds (cerises),1,1,fruits crus cerise,,non,1
-Fruits cruds (citrons),7,7,fruits crus citron,,non,42
+Fruits cruds (citrons),7,7,fruits crus citron,,non,43
 Fruits cruds (poires et pommes),1,1,fruits crus poires et pommes,,non,29
-Fruits cruds citrons,5,5,fruits crus citron,,non,42
+Fruits cruds citrons,5,5,fruits crus citron,,non,43
 Fruits cruds citrons et oranges,1,1,fruits crus citron et orange,,non,1
 Fruits cruds divers,2,2,fruits crus divers,,non,92
 Fruits cruds en citrons,6,6,fruits crus en citron,,non,14
@@ -28651,7 +28651,7 @@ Fruits cruids divers,1,1,fruits crus divers,,non,92
 Fruits crus,108,108,fruits crus,,non,516
 Fruits crûs,0,52,fruits crus,,non,516
 Fruits crus ; chataignes,2,2,fruits crus châtaignes,,non,4
-Fruits crus ; citron,1,1,fruits crus citron,,non,1
+Fruits crus ; citron,1,1,fruits crus citron,,non,43
 Fruits crus ; oranges,1,1,fruits crus orange,,non,28
 Fruits crus ; poires,1,1,fruits crus poires,,non,4
 Fruits crus en pommes et poires,1,1,fruits crus en pommes et poires,,non,2
@@ -28828,7 +28828,7 @@ Fruits; Confits; Capres,1,1,fruits confits câpres,,non,2
 Fruits; Confits; Confiture,1,1,fruits confits confitures,,non,44
 Fruits; Confits; Confitures,1,1,fruits confits confitures,,non,44
 Fruits; Crus; Chateignes,1,1,fruits crus châtaignes,,non,4
-Fruits; Crus; Citron,5,5,fruits crus citron,,non,42
+Fruits; Crus; Citron,5,5,fruits crus citron,,non,43
 Fruits; Crus; Orange,1,1,fruits crus orange,,non,28
 Fruits; Crus; Oranges; Aigres,1,1,fruits crus orange aigre,,non,1
 Fruits; Crus; Oranges; Douces,3,3,fruits crus orange douce,,non,3
@@ -29422,8 +29422,8 @@ Gans ; lizéré de soye,1,1,gants lisérés de soie,,non,40
 Gans ; lizerés,9,9,gants lisérés,,non,20
 Gans ; lizeres de soye,9,9,gants lisérés de soie,,non,40
 Gans ; lizerés de soye,7,7,gants lisérés de soie,,non,40
-Gans ; lizières de soïe,6,6,gants lisières de soie,,non,8
-Gans ; lizieres de soye,2,2,gants lisières de soie,,non,8
+Gans ; lizières de soïe,6,6,gants lisières de soie,,non,10
+Gans ; lizieres de soye,2,2,gants lisières de soie,,non,10
 Gans ; tizerés de soye,3,3,gants lisérés de soie,,non,40
 Gans blanc,1,1,gants blancs,,non,1
 Gans brodés en or et soye,1,1,gants brodés en or et soie,,non,1
@@ -29478,7 +29478,7 @@ Gans liserés,3,3,gants lisérés,,non,20
 Gans liserés de soye,1,1,gants lisérés de soie,,non,40
 Gans liseret de soye,1,1,gants lisérés de soie,,non,40
 Gans liserez de soye,1,1,gants lisérés de soie,,non,40
-Gans lisieres de soye,2,2,gants lisières de soie,,non,2
+Gans lisieres de soye,2,2,gants lisières de soie,,non,10
 Gans melers,1,1,gants mêlés,,non,1
 Gans parfumés,1,1,gants parfumés,,non,1
 Gans pour homme,2,2,gants pour homme,,non,2
@@ -29620,15 +29620,15 @@ Garde robe de noyer,1,1,garde-robe de noyer,,non,1
 Garderobbes,1,1,garde-robe,,non,8
 Garderobe,3,3,garde-robe,,non,8
 Garderobes,1,1,garde-robe,,non,8
-Gardes ; d'epée ; d'argent,1,1,gardes d'épée d'argent,,non,1
-Gardes ; d'épée ; d'argent,1,1,gardes d'épée d'argent,,non,18
+Gardes ; d'epée ; d'argent,1,1,gardes d'épée d'argent,,non,19
+Gardes ; d'épée ; d'argent,1,1,gardes d'épée d'argent,,non,19
 Gardes ; d'épées,1,1,gardes d'épée,,non,4
 Gardes ; d'épées ; argentées,1,1,gardes d'épée argentée,,non,1
 Gardes ; d'épées et tabatières ; d'argent,1,1,gardes d'épée et tabatières d'argent,,non,1
 Gardes d'épee d'argent dorée,1,1,gardes d'épée d'argent dorée,,non,1
 Gardes d'épées,1,1,gardes d'épée,,non,4
 Gardes d'épées communs,0,14,gardes d'épée commune,,non,14
-Gardes d'épées d'argent,0,17,gardes d'épée d'argent,,non,18
+Gardes d'épées d'argent,0,17,gardes d'épée d'argent,,non,19
 Gardes d'épées de cuivre et de fer,0,7,gardes d'épée de cuivre et de fer,,non,7
 Gardes d'épées en acier,0,71,gardes d'épée en acier,,non,71
 Gardes d'epés,2,2,gardes d'épée,,non,4
@@ -34044,7 +34044,7 @@ Joncs ; à faire chaises,3,3,joncs à faire chaises,,non,41
 Joncs ; à faire des chaises,1,1,joncs à faire des chaises,,non,10
 Joncs ; a voile,4,4,joncs à voile,,non,25
 Joncs ; des Indes,1,1,joncs des Indes,,non,1
-Joncs ; entés,2,2,joncs entés,x,non,13
+Joncs ; entés,2,2,joncs entés,x,non,16
 Joncs ; esté,1,1,joncs esté,x,non,1
 Joncs ; rottins,1,1,joncs rotin,,non,3
 "Joncs ; sparte. - Brut, et autres communs",1,1,joncs sparte brut et autres communs,,non,1
@@ -34060,10 +34060,10 @@ Joncs à joncher les volailles,1,1,joncs à joncher les volailles,,non,1
 Joncs a joncher voilles,1,1,joncs à joncher voiles,,non,2
 Joncs a voile,3,3,joncs à voile,,non,25
 Joncs a voille,1,1,joncs à voile,,non,25
-Joncs antés,1,1,joncs entés,,non,13
+Joncs antés,1,1,joncs entés,,non,16
 Joncs communs,0,4,joncs communs,,non,4
 Joncs de marais,1,1,joncs des marais,,non,2
-Joncs entés,3,3,joncs entés,,non,13
+Joncs entés,3,3,joncs entés,,non,16
 Joncs et roseaux,32,32,joncs et roseaux,,non,32
 Joncs et roseaux ; des jardins,2,2,joncs et roseaux des jardins,,non,2
 Joncs et roseaux ; des marais d'Europe + Sparte brut + Presle,2,2,joncs et roseaux des marais d'Europe Sparte brut et Presle,,non,2
@@ -34080,7 +34080,7 @@ Joncs pour Cannes,1,1,joncs pour cannes,,non,2
 "Joncs pour cannes, bambous et rubans",8,8,joncs pour cannes bambous et ruban,,non,8
 Jones,5,5,joncs,,non,79
 Jones ou Auffe,1,1,joncs ou auf,,non,3
-Jong ; enté,1,1,joncs entés,,non,13
+Jong ; enté,1,1,joncs entés,,non,16
 Jong a joncher voiles,1,1,joncs à joncher voiles,,non,2
 Jong de canne,1,1,joncs de cannes,,non,1
 Jongs,32,32,joncs,,non,79
@@ -34092,7 +34092,7 @@ Jongs ; à fer chaises,1,1,joncs à faire chaises,,non,41
 Jongs ; à joncher ; volailles,1,1,joncs à joncher volailles,,non,3
 Jongs ; a voile,1,1,joncs à voile,,non,25
 Jongs ; à voile,5,5,joncs à voile,,non,25
-Jongs ; entes,3,3,joncs entés,x,non,3
+Jongs ; entes,3,3,joncs entés,x,non,16
 Jongs a faire voile,1,1,joncs à faire voile,,non,1
 Jongs à fre chaise,2,2,joncs à faire chaises,,non,41
 Jongs a fre chaises,1,1,joncs à faire chaises,,non,41
@@ -34100,8 +34100,8 @@ Jongs à fre. Chaises,2,2,joncs à faire chaises,,non,41
 Jongs a joncher volaille,2,2,joncs à joncher volailles,,non,3
 Jongs a voile,9,9,joncs à voile,,non,25
 Jongs en herbes,1,1,joncs en herbes,,non,1
-Jongs entés,5,5,joncs entés,,non,13
-Jongs entés ?????,1,1,joncs entés,,non,13
+Jongs entés,5,5,joncs entés,,non,16
+Jongs entés ?????,1,1,joncs entés,,non,16
 Jongs pour came,1,1,joncs pour came,,non,1
 Jongs vernis,1,1,joncs vernis,,non,1
 Jonquine,15,15,jonquine,x,non,16
@@ -36146,8 +36146,8 @@ Lunette d'approche,1,1,lunettes d'approche,,non,10
 Lunettes,55,55,lunettes,,non,56
 Lunettes ; à charnière ; d'argent,1,1,lunettes à charnière d'argent,,non,1
 Lunettes ; d'aproche,1,1,lunettes d'approche,,non,10
-Lunettes ; d'ecaille,1,1,lunettes d'écaille,,non,1
-Lunettes ; d'écaille,1,1,lunettes d'écaille,,non,1
+Lunettes ; d'ecaille,1,1,lunettes d'écaille,,non,2
+Lunettes ; d'écaille,1,1,lunettes d'écaille,,non,2
 Lunettes ; de corne,1,1,lunettes de corne,,non,1
 Lunettes ; garnies ; de corne,1,1,lunettes garnies de corne,,non,1
 Lunettes d'approche,1,1,lunettes d'approche,,non,10
@@ -36183,11 +36183,11 @@ Maçaron,1,1,macaron,,non,1
 Macaroni,1,1,macaroni,,non,1
 Macarons,5,5,macarons,,non,5
 machandises,0,3,marchandises,,non,5597
-Mâche,1,1,mâches,,non,1
+Mâche,1,1,mâches,,non,2
 Mâchefer,2,2,mâchefer,,non,2
 Maches ; de fer,1,1,maches de fer,x,non,2
 Maches de fer,1,1,maches de fer,,non,2
-Machesie,0,1,mâches,,non,1
+Machesie,0,1,mâches,,non,2
 Machicor,1,1,machicot,x,non,9
 Machicot,8,8,machicot,x,non,9
 Machine ; à éteindre le feu,1,1,machine à éteindre le feu,,non,1
@@ -36648,8 +36648,8 @@ Marbre ; ouvré en tables,1,1,marbre ouvré en tables,,non,6
 Marbre ; ouvrié,1,1,marbre ouvré,x,non,370
 "Marbre ; scié, sans aucune autre main-d'oeuvre, ayant d'épaisseur ; 10 cm et plus",1,1,marbre scié sans aucune autre main-d'oeuvre ayant d'épaisseur 10 centimètres et plus,,non,1
 "Marbre ; scié, sans aucune autre main-d'oeuvre, ayant d'épaisseur ; moins de 10 cm",1,1,marbre scié sans aucune autre main-d'oeuvre ayant d'épaisseur moins de 10 centimètres,,non,1
-"Marbre ; scié, sans autre main-d'oeuvre, ayant d'épaisseur ; 16 centimètres et plus",1,1,marbre scié sans autre main-d'œuvre ayant d'épaisseur 16 centimètres et plus,,non,1
-"Marbre ; scié, sans autre main-d'oeuvre, ayant d'épaisseur ; moins de 16 centimètres",1,1,marbre scié sans autre main-d'œuvre ayant d'épaisseur moins de 16 centimètres,,non,1
+"Marbre ; scié, sans autre main-d'oeuvre, ayant d'épaisseur ; 16 centimètres et plus",1,1,marbre scié sans autre main-d'œuvre ayant d'épaisseur 16 centimètres et plus,,non,2
+"Marbre ; scié, sans autre main-d'oeuvre, ayant d'épaisseur ; moins de 16 centimètres",1,1,marbre scié sans autre main-d'œuvre ayant d'épaisseur moins de 16 centimètres,,non,3
 "Marbre ; sculpté, moulé ou poli",7,7,marbre sculpté moulé ou poli,,non,7
 Marbre : ouvré,3,3,marbre ouvré,,non,370
 Marbre à broyer,1,1,marbre à broyer,,non,1
@@ -36707,8 +36707,8 @@ Marbre Rond,1,1,marbre rond,,non,1
 Marbre rouge et gris,0,5,marbre rouge et gris,,non,5
 Marbre tombeaux,1,1,marbre tombeaux,,non,1
 Marbre travaillé,1,221,marbre travaillé,,non,221
-"Marbre, scié, sans autre main-d'oeuvre, ayant d'épaisseur ; 16 cm et plus",1,1,marbre scié sans autre main-d'œuvre ayant d'épaisseur 16 centimètres et plus,,non,1
-"Marbre, scié, sans autre main-d'oeuvre, ayant d'épaisseur ; moins de 16 cm",2,2,marbre scié sans autre main-d'œuvre ayant d'épaisseur moins de 16 centimètres,,non,2
+"Marbre, scié, sans autre main-d'oeuvre, ayant d'épaisseur ; 16 cm et plus",1,1,marbre scié sans autre main-d'œuvre ayant d'épaisseur 16 centimètres et plus,,non,2
+"Marbre, scié, sans autre main-d'oeuvre, ayant d'épaisseur ; moins de 16 cm",2,2,marbre scié sans autre main-d'œuvre ayant d'épaisseur moins de 16 centimètres,,non,3
 Marbre;,1,1,marbre,,non,233
 Marbre; Brut,4,4,marbre brut,,non,256
 Marbre; Ouvré,3,3,marbre ouvré,,non,370
@@ -38413,7 +38413,7 @@ Merrain a tiercons en douelles,3,3,merrains à tierçons en douelles,,non,10
 Merrain a tierçons en douelles,1,1,merrains à tierçons en douelles,,non,10
 Merrain a tierson,0,0,merrains à tierçons,,oui,4
 Merrain a tierson en douelles,1,1,merrains à tierçons en douelles,,non,10
-Merrain Aqua,0,0,merrains à quarts,,oui,0
+Merrain Aqua,0,0,merrains à quarts,,oui,5
 Merrain Aqua en douelles,1,1,merrains à quant en douelles,,non,1
 Merrain Arabiques,0,0,merrains à barriques,,oui,97
 Merrain Arabiques en douelles,1,1,merrains à barriques en douelles,,non,208
@@ -38987,7 +38987,7 @@ Minutier,1,1,minutier,,non,3
 Minuties,2,2,minutier,,non,3
 Miny,241,241,miny,,non,271
 Minyum,1,1,minium,,non,80
-Miorue verte,1,1,morue verte,,non,635
+Miorue verte,1,1,morue verte,,non,637
 Mirabolan,1,1,myrobolan,,non,50
 Mirabolans,3,3,myrobolan,,non,50
 Mirabolants,1,1,myrobolan,,non,50
@@ -39078,7 +39078,7 @@ Mittes,2,2,mittes,,non,2
 Mittes ; de soye,3,3,mittes de soie,,non,9
 Mittes de soye,6,6,mittes de soie,,non,9
 Mlouins ; à blés,1,1,moulins à blé,x,non,2
-Mmorue ; verte,2,2,morue verte,,non,635
+Mmorue ; verte,2,2,morue verte,,non,637
 Mocade,3,3,mocade,,non,3
 Mocade rouge,2,2,mocade rouge,,non,2
 Mochoirs ; de Cholet,1,1,mouchoirs de Cholet,,non,132
@@ -39093,15 +39093,15 @@ Modes ; en bandes de tulles brodées,1,1,modes en bandes de tulle brodées,,non,
 Modes ; en fleurs artificielles,1,1,modes en fleurs artificielles,,non,1
 Modes (ouvrages de),2,2,modes (ouvrages de),,non,2
 Modes de Montauban,1,1,modes de Montauban,,non,1
-Moël ; de beuf,1,1,moelle de bœuf,,non,12
-Moële de beuf,1,1,moelle de bœuf,,non,12
-Moele de bœuf,1,1,moelle de bœuf,,non,12
-Moële de boeuf,1,1,moelle de bœuf,,non,12
-Moële de bœuf,4,4,moelle de bœuf,,non,12
+Moël ; de beuf,1,1,moelle de bœuf,,non,13
+Moële de beuf,1,1,moelle de bœuf,,non,13
+Moele de bœuf,1,1,moelle de bœuf,,non,13
+Moële de boeuf,1,1,moelle de bœuf,,non,13
+Moële de bœuf,4,4,moelle de bœuf,,non,13
 Moëles,1,1,moelle,x,non,1
-Moelle de bœuf,2,2,moelle de bœuf,,non,12
-Moëlle de bœuf,1,1,moelle de bœuf,,non,12
-Moellle de beouf,1,1,moelle de bœuf,,non,12
+Moelle de bœuf,2,2,moelle de bœuf,,non,13
+Moëlle de bœuf,1,1,moelle de bœuf,,non,13
+Moellle de beouf,1,1,moelle de bœuf,,non,13
 "Moellons, argile, ciment, gypse, pouzzolane, sable, stuc, tuf, pavés, pierres à chaux, pierres meulières",2,2,moellons argile ciment gypse pouzzolane sable stuc tuf pavé pierres à chaux pierres meulières,,non,2
 "Moëllons, pierres meilières, etc",2,2,moellons pierres meulières etc,,non,2
 Moelons,1,1,moellons,,non,4
@@ -39122,7 +39122,7 @@ Moleton ; de coton,1,1,molleton de coton,,non,3
 Moleton ; de laine,2,2,molleton de laine,,non,8
 Moleton de capiton,1,1,molleton de capiton,,non,1
 Moletons,3,3,molleton,,non,186
-Molle de bœuf,1,1,moelle de bœuf,,non,1
+Molle de bœuf,1,1,moelle de bœuf,,non,13
 Mollerons,4,4,molleton,x,non,186
 Molleton de laine,2,2,molleton de laine,,non,8
 Mollue [Morue?],0,1,morue,,non,597
@@ -39138,7 +39138,7 @@ Molton de soye,1,1,molleton de soie,,non,1
 Moltons,6,6,molleton,,non,186
 Moluë ; de Holande,5,5,morue de Hollande,x,non,5
 Moluë ; seiche,12,12,morue sèche,x,non,1102
-Moluë ; verre,12,12,morue verte,x,non,635
+Moluë ; verre,12,12,morue verte,x,non,637
 Momade,0,0,momade,x,oui,0
 Momie,7,7,momie,x,non,7
 Momoye de Cuivre,1,1,monnaies de cuivre,,non,4
@@ -39275,9 +39275,9 @@ Morüe ; Sêche,4,4,morue sèche,,non,1102
 Morüe ; sêche,34,34,morue sèche,,non,1102
 Morue ; secher,7,7,morue séchée,,non,12
 Morue ; testes,1,1,morue têtes,,non,1
-Morue ; verte,174,174,morue verte,,non,635
-Moruë ; verte,2,2,morue verte,,non,2
-Morüe ; verte,72,72,morue verte,,non,635
+Morue ; verte,174,174,morue verte,,non,637
+Moruë ; verte,2,2,morue verte,,non,637
+Morüe ; verte,72,72,morue verte,,non,637
 Morue ; verte ; des Isles,1,1,morue verte des Îles,,non,1
 Morue ; verte cabillauds,1,1,morue verte cabillaud,,non,1
 Morue ?,1,1,morue ???,,non,1
@@ -39321,11 +39321,11 @@ Moruë seiche,2,2,morue sèche,,non,1102
 Morüe seiche,2,2,morue sèche,,non,1102
 Morue seiches,2,2,morue sèche,,non,1102
 Morue sséche,1,1,morue sèche,,non,1102
-Morue Verte,50,50,morue verte,,non,635
-Morue verte,176,190,morue verte,,non,635
-morue verte,0,16,morue verte,,non,635
-Moruë verte,20,20,morue verte,,non,635
-Morüe verte,33,33,morue verte,,non,635
+Morue Verte,50,50,morue verte,,non,637
+Morue verte,176,190,morue verte,,non,637
+morue verte,0,16,morue verte,,non,637
+Moruë verte,20,20,morue verte,,non,637
+Morüe verte,33,33,morue verte,,non,637
 Morue verte avariée,1,1,morue verte avariée,,non,1
 Morue verte en baril,0,0,morue verte en baril,,oui,0
 Morue verte en nombre,0,0,morue verte en nombre,,oui,0
@@ -39334,17 +39334,17 @@ Morue verte en tonneau,0,0,morue verte en tonneaux,,oui,0
 Morue verte livres,0,0,morue verte en livres,,oui,0
 Morue vertes capes queues,3,3,morue verte cap et queues,,non,6
 Morüe vertes caps et queües,1,1,morue verte cap et queues,,non,6
-Morue verts,1,1,morue verte,,non,635
+Morue verts,1,1,morue verte,,non,637
 Morue; Seche,5,5,morue sèche,,non,1102
 Morue; seche,3,3,morue sèche,,non,1102
 Morue; Séche,2,2,morue sèche,,non,1102
 Morue; séche,2,2,morue sèche,,non,1102
 Morue; sêche,1,1,morue sèche,,non,1102
-Morue; Verte,1,1,morue verte,,non,635
-Morue; verte,12,12,morue verte,,non,635
-Morue;; verte,1,1,morue verte,,non,635
+Morue; Verte,1,1,morue verte,,non,637
+Morue; verte,12,12,morue verte,,non,637
+Morue;; verte,1,1,morue verte,,non,637
 Morue;;Séche,1,1,morue sèche,,non,1102
-Morue;verte,3,3,morue verte,,non,635
+Morue;verte,3,3,morue verte,,non,637
 Morues,5,159,morue,,non,597
 morues,0,28,morue,,non,597
 Morues ; note alang,1,1,noves et langues de morue,x,non,1
@@ -39353,10 +39353,10 @@ Morues ; seche,5,5,morue sèche,,non,1102
 Morues ; Seches,6,6,morue sèche,,non,1102
 Morues ; seches,12,12,morue sèche,,non,1102
 Morües ; seches,2,2,morue sèche,,non,1102
-Morues ; Vertes,2,2,morue verte,,non,635
-Morues ; vertes,8,8,morue verte,,non,635
-Moruës ; vertes,1,1,morue verte,,non,635
-Morües ; vertes,1,1,morue verte,,non,635
+Morues ; Vertes,2,2,morue verte,,non,637
+Morues ; vertes,8,8,morue verte,,non,637
+Moruës ; vertes,1,1,morue verte,,non,637
+Morües ; vertes,1,1,morue verte,,non,637
 morues de sa cargaison,0,3,morue de sa cargaison,,non,4
 morues en pacotille,0,8,morue en pacotille,,non,24
 Morues et stockfichs,0,4,morue et stockfisch,,non,4
@@ -39376,15 +39376,15 @@ Morues sèches,0,1,morue sèche,,non,1102
 Moruës seches,3,3,morue sèche,,non,1102
 Morües seches,3,3,morue sèche,,non,1102
 Morues seiches,3,3,morue sèche,,non,1102
-Moruës verte,2,2,morue verte,,non,635
-Morues Vertes,1,1,morue verte,,non,635
-Morues vertes,20,21,morue verte,,non,635
-Moruës vertes,6,6,morue verte,,non,635
-Morües vertes,3,3,morue verte,,non,635
+Moruës verte,2,2,morue verte,,non,637
+Morues Vertes,1,1,morue verte,,non,637
+Morues vertes,20,21,morue verte,,non,637
+Moruës vertes,6,6,morue verte,,non,637
+Morües vertes,3,3,morue verte,,non,637
 Morües vertes cap et queües,1,1,morue verte cap et queues,,non,6
 Morües vertes caps et queües,1,1,morue verte cap et queues,,non,6
 Morues vertes grandes et moyennes,1,1,morue verte grande et moyenne,,non,1
-Morues verts,2,2,morue verte,,non,635
+Morues verts,2,2,morue verte,,non,637
 Mottes à brûler,8,8,mottes à brûler,,non,8
 Moucade,14,70,moucade,,non,75
 Moucade / aune,0,3,moucade aune,,non,3
@@ -41405,8 +41405,8 @@ Others,0,2,autre,,non,2
 Ouate,30,30,ouate,,non,105
 Ouäte,2,2,ouate,,non,105
 Oüate,34,34,ouate,,non,105
-Ouate de cotton,2,2,ouate de coton,,non,102
-Oüate de cotton,1,1,ouate de coton,,non,1
+Ouate de cotton,2,2,ouate de coton,,non,103
+Oüate de cotton,1,1,ouate de coton,,non,103
 Oüate de soye,1,1,ouate de soie,,non,58
 Ouates,4,4,ouate,,non,105
 Oüates,3,3,ouate,,non,105
@@ -41415,9 +41415,9 @@ Oüatte,6,6,ouate,,non,105
 Ouatte de soye,1,1,ouate de soie,,non,58
 Ouattes,1,1,ouate,,non,105
 Oudres vuides,2,2,outres vides,,non,2
-Ouetes de coton,1,1,ouate de coton,,non,102
+Ouetes de coton,1,1,ouate de coton,,non,103
 Ouette,2,2,ouate,,non,105
-Oüette de cotton,1,1,ouate de coton,,non,102
+Oüette de cotton,1,1,ouate de coton,,non,103
 Ouettes,1,1,ouate,x,non,105
 Ouing vieux,1,1,oint vieux,,non,6
 Ouseaux,1,1,oiseaux,x,non,2
@@ -42342,10 +42342,10 @@ Ouvrages poteries,1,1,ouvrages poterie,,non,1
 Ouvrages riches ; Etoffes,7,7,ouvrages riches étoffe,,non,7
 "Ouvrages riches ; Etoffes en dorure, galons et passementerie",13,13,ouvrages riches étoffe en dorure galon et passementerie,,non,24
 "Ouvrages riches ; étoffes en dorure, galons et passementerie",11,11,ouvrages riches étoffe en dorure galon et passementerie,,non,24
-Ouvrages riches ; Etoffes en or mélées de soie,6,6,ouvrages riches étoffe en or mêlée de soie,,non,15
-Ouvrages riches ; Etoffes en or mêlées de soie,6,6,ouvrages riches étoffe en or mêlée de soie,,non,12
-Ouvrages riches ; étoffes en or mélées de soie,9,9,ouvrages riches étoffe en or mêlée de soie,,non,15
-Ouvrages riches ; étoffes en or mêlées de soie,6,6,ouvrages riches étoffe en or mêlée de soie,,non,12
+Ouvrages riches ; Etoffes en or mélées de soie,6,6,ouvrages riches étoffe en or mêlée de soie,,non,27
+Ouvrages riches ; Etoffes en or mêlées de soie,6,6,ouvrages riches étoffe en or mêlée de soie,,non,27
+Ouvrages riches ; étoffes en or mélées de soie,9,9,ouvrages riches étoffe en or mêlée de soie,,non,27
+Ouvrages riches ; étoffes en or mêlées de soie,6,6,ouvrages riches étoffe en or mêlée de soie,,non,27
 Ouvrages riches ; Etoffes riches,11,11,ouvrages riches étoffe riche,,non,11
 Ouvrages riches ; étoffes riches en or et argent,7,7,ouvrages riches étoffe riche en or et argent,,non,7
 Ouvrages riches ; étoffes riches en or et argent mélangés de soie,18,18,ouvrages riches étoffe riche en or et argent mélangée de soie,,non,18
@@ -44166,7 +44166,7 @@ Peaux ; de panthere,1,1,peaux de panthère,,non,3
 Peaux ; de panthère,1,1,peaux de panthère,,non,3
 Peaux ; de parchemin,11,11,peaux de parchemins,,non,25
 Peaux ; de peau en poil,1,1,peaux de peaux en poil,,non,1
-Peaux ; de pecans,1,1,peaux de pécans,x,non,1
+Peaux ; de pecans,1,1,peaux de pécans,x,non,4
 Peaux ; de pecau,1,1,peaux de pécaude,x,non,4
 Peaux ; de pecaude,2,2,peaux de pécaude,x,non,4
 Peaux ; de pécaudes,1,1,peaux de pécaude,x,non,4
@@ -45107,8 +45107,8 @@ Peaux de muton apretées,1,1,peaux de mouton apprêtées,,non,627
 Peaux de outons rases,1,1,peaux de mouton rases,,non,1
 Peaux de Parchemin,1,1,peaux de parchemins,,non,25
 Peaux de parchemin,13,13,peaux de parchemins,,non,25
-Peaux de pécands,1,1,peaux de pécans,,non,3
-Peaux de pecans,2,2,peaux de pécans,,non,3
+Peaux de pécands,1,1,peaux de pécans,,non,4
+Peaux de pecans,2,2,peaux de pécans,,non,4
 Peaux de pelleterie ; apprêtées ; d'agneaux et de chevreaux,2,2,peaux de pelleterie apprêtées d'agneau et de chevreau,,non,2
 Peaux de pelleterie ; apprêtées ; de lapins et de lièvres,2,2,peaux de pelleterie apprêtées de lapin et de lièvre,,non,2
 Peaux de pelleterie ; apprêtées ; de phoques éjarrées,2,2,peaux de pelleterie apprêtées de phoque éjarrées,,non,2
@@ -45749,7 +45749,7 @@ Peleterie,2,2,pelleterie,,non,271
 Peleterie apretée,1,1,pelleterie apprêtée,,non,415
 Peleterie blanche,2,2,pelleterie blanche,,non,28
 Peleterie commune,7,7,pelleterie commune,,non,137
-Peleterie commune crüe,1,1,pelleterie commune crue,,non,17
+Peleterie commune crüe,1,1,pelleterie commune crue,,non,21
 Peleterie commune de canada,1,1,pelleterie commune du Canada,,non,15
 Peleterie comune,1,1,pelleterie commune,,non,137
 Peleterie crüe,1,1,pelleterie crue,,non,97
@@ -45795,10 +45795,10 @@ Pellesterie commun,1,1,pelleterie commune,,non,137
 Pellesterie commune,1,1,pelleterie commune,,non,137
 Pellesterie commune de canada,1,1,pelleterie commune du Canada,,non,15
 Pellesterie de canda,2,2,pelleterie du Canada,,non,116
-Pellesteries commune Cruë,1,1,pelleterie commune crue,,non,17
+Pellesteries commune Cruë,1,1,pelleterie commune crue,,non,21
 Pellestrie a prestée,1,1,pelleterie apprêtée,,non,415
 Pellestrie commune,2,2,pelleterie commune,,non,137
-Pellestrie commune Crue,1,1,pelleterie commune crue,,non,17
+Pellestrie commune Crue,1,1,pelleterie commune crue,,non,21
 Pellestrie de canada,4,4,pelleterie du Canada,,non,116
 Pelleterie,133,133,pelleterie,,non,271
 Pelleterie ; apprestée,1,1,pelleterie apprêtée,,non,415
@@ -45812,8 +45812,8 @@ Pelleterie ; commune,9,9,pelleterie commune,,non,137
 Pelleterie ; commune ; apprêtée,7,7,pelleterie commune apprêtée,,non,24
 Pelleterie ; commune ; aprestée,4,4,pelleterie commune apprêtée,,non,24
 Pelleterie ; commune ; aprêtée,2,2,pelleterie commune apprêtée,,non,24
-Pelleterie ; commune ; crue,6,6,pelleterie commune crue,,non,17
-Pelleterie ; commune ; crüe,1,1,pelleterie commune crue,,non,17
+Pelleterie ; commune ; crue,6,6,pelleterie commune crue,,non,21
+Pelleterie ; commune ; crüe,1,1,pelleterie commune crue,,non,21
 Pelleterie ; commune ; non apprêtée,1,1,pelleterie commune non apprêtée,,non,1
 Pelleterie ; commune & prestée,1,1,pelleterie commune apprêtée,,non,24
 Pelleterie ; commune aprestée,1,1,pelleterie commune apprêtée,,non,24
@@ -45860,14 +45860,14 @@ Pelleterie blanche,24,24,pelleterie blanche,,non,28
 Pelleterie blanche et teinte,1,1,pelleterie blanche et teinte,,non,1
 Pelleterie commun,2,2,pelleterie commune,,non,137
 Pelleterie commun aprétée,4,4,pelleterie commune apprêtée,,non,24
-Pelleterie commun crue,4,4,pelleterie commune crue,,non,4
+Pelleterie commun crue,4,4,pelleterie commune crue,,non,21
 Pelleterie Commune,15,15,pelleterie commune,,non,137
 Pelleterie commune,73,73,pelleterie commune,,non,137
 Pelleterie commune appretée,2,2,pelleterie commune apprêtée,,non,24
 Pelleterie commune apprétée,1,1,pelleterie commune apprêtée,,non,24
 Pelleterie commune aprêtée,1,1,pelleterie commune apprêtée,,non,24
-Pelleterie commune crue,5,5,pelleterie commune crue,,non,17
-Pelleterie commune crüe,2,2,pelleterie commune crue,,non,17
+Pelleterie commune crue,5,5,pelleterie commune crue,,non,21
+Pelleterie commune crüe,2,2,pelleterie commune crue,,non,21
 Pelleterie Commune de Canada,3,3,pelleterie commune du Canada,,non,15
 Pelleterie commune de CANADA,1,1,pelleterie commune du Canada,,non,15
 Pelleterie commune du Canada,2,2,pelleterie commune du Canada,,non,15
@@ -47404,15 +47404,15 @@ Planches de 9 à 10 pieds,1,1,planches de 9 à 10 pieds,,non,1
 Planches de bois,1,1,planches de bois,,non,1
 Planches de bois 10 à 15 pieds,1,1,planches de bois de 10 à 15 pieds,,non,1
 Planches de bois blanc,1,6,planches de bois blanc,,non,6
-Planches de Bois d'Acajou,5,5,planches de bois d'acajou,,non,10
-Planches de Bois d'acajou,2,2,planches de bois d'acajou,,non,10
-Planches de bois d'acajou,3,3,planches de bois d'acajou,,non,10
+Planches de Bois d'Acajou,5,5,planches de bois d'acajou,,non,11
+Planches de Bois d'acajou,2,2,planches de bois d'acajou,,non,11
+Planches de bois d'acajou,3,3,planches de bois d'acajou,,non,11
 Planches de bois d'acajou de 10 pieds,1,1,planches de bois d'acajou de 10 pieds,,non,1
 Planches de bois d'acajou de 4 pieds,1,1,planches de bois d'acajou de 4 pieds,,non,1
 Planches de bois d'acajou de 5 à 6 pieds,1,1,planches de bois d'acajou de 5 à 6 pieds,,non,1
 Planches de bois d'acajou de 8 pieds,1,1,planches de bois d'acajou de 8 pieds,,non,1
 Planches de bois d'inde,1,1,planches de bois d'Inde,,non,1
-Planches de bois dacajou,1,1,planches de bois d'acajou,,non,1
+Planches de bois dacajou,1,1,planches de bois d'acajou,,non,11
 Planches de bois de cedre,1,1,planches de bois de cèdre,,non,1
 Planches de bois de futeau,1,1,planches de bois de futeau,x,non,1
 Planches de bois de hestre,0,0,planches de bois de hêtre,,oui,0
@@ -49282,12 +49282,12 @@ Point ; d'or,1,1,point d'or,,non,1
 Point ; or et argent,1,1,point or et argent,,non,1
 Point d'Espagne d'or,1,1,point d'Espagne d'or,,non,3
 Point d'Espagne or et argent,3,3,point d'Espagne or et argent,,non,3
-Pointes ; de bats,1,1,pointes de bâts,,non,1
+Pointes ; de bats,1,1,pointes de bâts,,non,2
 Pointes ; de bois,3,3,pointes de bois,,non,5
 Pointes ; de bois ; pour bâtir,1,1,pointes de bois pour bâtir,,non,1
 Pointes ; de queue de martre,1,1,pointes de queues de martre,,non,1
 Pointes a faire bats,1,1,pointes à faire bats,,non,1
-Pointes de bats,1,1,pointes de bâts,,non,1
+Pointes de bats,1,1,pointes de bâts,,non,2
 Pointes de bois,2,2,pointes de bois,,non,5
 Pointes de bois pour bast,1,1,pointes de bois pour bâts,,non,6
 Pointes de bois pour basts,1,1,pointes de bois pour bâts,,non,6
@@ -50768,11 +50768,11 @@ Precepisé,1,1,preceintes,x,non,33
 Precintes,3,3,preceintes,x,non,33
 Précintes,4,4,preceintes,x,non,33
 Precintes de chene,2,2,preceintes de chêne,x,non,5
-Precipié,1,1,précipité,,non,14
-Precipité,13,13,précipité,,non,14
-Précipité,26,26,précipité,,non,26
-Précipité ; rouge,2,2,précipité rouge,,non,2
-Precipité rouge,3,5,précipité rouge,,non,5
+Precipié,1,1,précipité,,non,40
+Precipité,13,13,précipité,,non,40
+Précipité,26,26,précipité,,non,40
+Précipité ; rouge,2,2,précipité rouge,,non,7
+Precipité rouge,3,5,précipité rouge,,non,7
 Preillons ; à faire colle,1,1,preillons à faire colle,x,non,1
 Prélat pour navires,1,1,prélat pour navire,x,non,1
 Prélats de toile,1,1,prélat de toile,x,non,1
@@ -50975,7 +50975,7 @@ Quercas,1,1,quercas,x,non,1
 Quercitron,14,14,quercitron,,non,14
 Quercitron ; des entrepôts,0,0,quercitron des entrepôts,,oui,0
 Quercitron et Garou,3,3,quercitron et garou,,non,3
-Queue de renard et écureuil,0,1,queues de renard et écureuil,,non,1
+Queue de renard et écureuil,0,1,queues de renard et écureuil,,non,2
 Queues ; de koquiky et de putois,2,2,queues de koquiky et de putois,x,non,2
 Queues ; de martes et fouines,2,2,queues de martre et fouine,,non,2
 Queues ; de martre,1,1,queues de martre,,non,3
@@ -50986,7 +50986,7 @@ Quëues ; de martres,1,1,queues de martre,,non,3
 Queues ; de petit-gris,1,1,queues de petit gris,,non,2
 Queues ; de petits gris,1,1,queues de petit gris,,non,2
 Queues ; de renards,2,2,queues de renard,,non,2
-Queues de renard et ecureuil,0,1,queues de renard et écureuil,,non,1
+Queues de renard et ecureuil,0,1,queues de renard et écureuil,,non,2
 Quicaille,2,2,quincaille,,non,518
 Quicaille de fer,2,2,quincaille de fer,,non,682
 Quicaille de fer en acier,1,1,quincaille de fer et acier,,non,765
@@ -54509,10 +54509,10 @@ Sitz et Indienne,0,125,sitz et indienne,,non,125
 Sitz et Indienne / aune,0,18,sitz et indienne aune,,non,18
 Siucre ; terré,1,1,sucre terré,,non,1517
 Sivadille,12,12,sivadille,x,non,12
-Slocfiche,1,1,stockfish,,non,538
+Slocfiche,1,1,stockfish,,non,539
 Smalte,0,5,smalte,x,non,5
 Soberton,1,1,soberton,x,non,1
-Socfiche,1,1,stockfish,,non,538
+Socfiche,1,1,stockfish,,non,539
 Socqs de fer,1,1,socs de fer,,non,3
 Socque,1,1,socs,,non,4
 Socreton,5,5,socreton,x,non,6
@@ -55397,37 +55397,37 @@ Stinquerque,2,2,stinkerque,,non,31
 Stinquerques,1,1,stinkerque,,non,31
 Stinquerques brodées,1,1,stinkerque brodées,,non,1
 Stira Liquide,1,1,stira liquide,,non,1
-Stocfich,12,12,stockfish,,non,538
-Stocfiche,353,354,stockfish,,non,538
-stocfiche,0,1,stockfish,,non,538
-Stocfiches,6,7,stockfish,,non,538
-stocfiches,0,3,stockfish,,non,538
-stocfiches [stockfish],0,1,stockfish,,non,538
-Stocfisch,1,1,stockfish,,non,538
-Stocfish,6,6,stockfish,,non,538
-Stocfishe,1,1,stockfish,,non,538
-stochefiches [stockfish],0,1,stockfish,,non,538
-stochefix [stockfish],0,1,stockfish,,non,538
-stochfiches [stockfish],0,2,stockfish,,non,538
-Stock fiches,1,1,stockfish,,non,538
-Stockefiche,0,6,stockfish,,non,538
-Stockfich,5,5,stockfish,,non,538
-Stockfiche,20,22,stockfish,,non,538
-stockfiche,0,1,stockfish,,non,538
-Stockfish,41,51,stockfish,,non,538
+Stocfich,12,12,stockfish,,non,539
+Stocfiche,353,354,stockfish,,non,539
+stocfiche,0,1,stockfish,,non,539
+Stocfiches,6,7,stockfish,,non,539
+stocfiches,0,3,stockfish,,non,539
+stocfiches [stockfish],0,1,stockfish,,non,539
+Stocfisch,1,1,stockfish,,non,539
+Stocfish,6,6,stockfish,,non,539
+Stocfishe,1,1,stockfish,,non,539
+stochefiches [stockfish],0,1,stockfish,,non,539
+stochefix [stockfish],0,1,stockfish,,non,539
+stochfiches [stockfish],0,2,stockfish,,non,539
+Stock fiches,1,1,stockfish,,non,539
+Stockefiche,0,6,stockfish,,non,539
+Stockfich,5,5,stockfish,,non,539
+Stockfiche,20,22,stockfish,,non,539
+stockfiche,0,1,stockfish,,non,539
+Stockfish,41,51,stockfish,,non,539
 Stockvisch et bakeliau,0,131,stockfish et bakeliau,,non,131
-Stocliche,6,6,stockfish,,non,538
-Stocofich,1,1,stockfish,,non,538
-Stocofiche,19,19,stockfish,,non,538
-Stocquefiche,1,1,stockfish,,non,538
-Stofiche,19,19,stockfish,,non,538
-Stokefiche,0,1,stockfish,,non,538
-Stokfiche,3,4,stockfish,,non,538
-Stokfis,1,1,stockfish,,non,538
-Stokfish,1,1,stockfish,,non,538
-Stokfishe,1,1,stockfish,,non,538
-Stopilles,1,1,stockfish,x,non,538
-Stoquefiche,1,1,stockfish,,non,538
+Stocliche,6,6,stockfish,,non,539
+Stocofich,1,1,stockfish,,non,539
+Stocofiche,19,19,stockfish,,non,539
+Stocquefiche,1,1,stockfish,,non,539
+Stofiche,19,19,stockfish,,non,539
+Stokefiche,0,1,stockfish,,non,539
+Stokfiche,3,4,stockfish,,non,539
+Stokfis,1,1,stockfish,,non,539
+Stokfish,1,1,stockfish,,non,539
+Stokfishe,1,1,stockfish,,non,539
+Stopilles,1,1,stockfish,x,non,539
+Stoquefiche,1,1,stockfish,,non,539
 Storaa,1,1,storax,,non,196
 Storaix,1,1,storax,,non,196
 Storax,192,192,storax,,non,196
@@ -57424,35 +57424,35 @@ Teyeres ; d'etain,2,2,théières d'étain,,non,12
 Teyeres d'etaim,2,2,théières d'étain,,non,12
 Teyeres de Cuivre,1,1,théières de cuivre,,non,7
 Teyeres de cuivre,1,1,théières de cuivre,,non,7
-The,18,18,thé,,non,2022
-Thé,1702,1978,thé,,non,2022
-thé,0,4,thé,,non,2022
-Thè,2,2,thé,,non,2
+The,18,18,thé,,non,2024
+Thé,1702,1978,thé,,non,2024
+thé,0,4,thé,,non,2024
+Thè,2,2,thé,,non,2024
 Thé ; ?,2,2,thé ???,,non,2
-The ; bou,1,1,thé bou,x,non,1
-Thé ; bou,2,2,thé bou,x,non,71
-Thé ; boue,0,0,thé bou,x,oui,71
-Thé ; bouy,1,1,thé bou,x,non,71
+The ; bou,1,1,thé bou,x,non,72
+Thé ; bou,2,2,thé bou,x,non,72
+Thé ; boue,0,0,thé bou,x,oui,72
+Thé ; bouy,1,1,thé bou,x,non,72
 Thé ; de l'Inde,1,1,thé des Indes,,non,1
 Thé ; des entrepôts,0,0,thé des entrepôts,,oui,0
 Thé ; par Dunkerque,1,1,thé par Dunkerque,,non,1
 Thé ; par Saint-Louis et Pontarlier,1,1,thé par Saint-Louis et Pontarlier,,non,1
 Thé ; verd,1,1,thé vert,,non,52
-Thé bire,1,1,thé bou,,non,71
-Thé boay,0,1,thé bou,,non,71
-Thé boie,1,1,thé bou,,non,71
-Thé bois,2,2,thé bou,,non,71
-Thé Bou,2,2,thé bou,,non,71
-Thé bou,42,42,thé bou,,non,71
-Thé boü,1,1,thé bou,,non,71
-Thé Boui,1,1,thé bou,x,non,71
-Thé bouie,0,1,thé bou,,non,71
-Thé bouïe,0,1,thé bou,,non,71
-Thé bout,1,1,thé bou,,non,71
-Thé Bouy,1,2,thé bou,x,non,71
-Thé bouy,0,10,thé bou,,non,71
-Thé bouye,0,1,thé bou,,non,71
-Thé bu,1,1,thé bou,,non,71
+Thé bire,1,1,thé bou,,non,72
+Thé boay,0,1,thé bou,,non,72
+Thé boie,1,1,thé bou,,non,72
+Thé bois,2,2,thé bou,,non,72
+Thé Bou,2,2,thé bou,,non,72
+Thé bou,42,42,thé bou,,non,72
+Thé boü,1,1,thé bou,,non,72
+Thé Boui,1,1,thé bou,x,non,72
+Thé bouie,0,1,thé bou,,non,72
+Thé bouïe,0,1,thé bou,,non,72
+Thé bout,1,1,thé bou,,non,72
+Thé Bouy,1,2,thé bou,x,non,72
+Thé bouy,0,10,thé bou,,non,72
+Thé bouye,0,1,thé bou,,non,72
+Thé bu,1,1,thé bou,,non,72
 Thé Cambou,1,1,thé cambou,,non,15
 Thé cambou,1,1,thé cambou,,non,15
 Thé Camhou,5,5,thé cambou,,non,15
@@ -57538,8 +57538,8 @@ Thériaque,30,30,thériaque,,non,207
 Theriaque de Venise,1,1,thériaque de Venise,,non,1
 Therinque,0,0,thériaque,,oui,207
 Thérurque,1,1,thériaque,,non,207
-Thés,22,22,thé,,non,2022
-Thés ; bony,0,0,thé bou,x,oui,71
+Thés,22,22,thé,,non,2024
+Thés ; bony,0,0,thé bou,x,oui,72
 Thés ; camphon,0,0,thé camphon,x,oui,0
 Thés ; campony,0,0,thé camphon,x,oui,0
 Thés ; hayssuen,0,0,thé hayssuen,x,oui,0
@@ -57834,8 +57834,8 @@ Tissus en feuilles des mêmes matières,4,4,tissus en feuilles des mêmes matiè
 Tobacco,0,54,tabac,,non,1414
 Tobines,1,1,tobines,,non,1
 Tobines de Hollande,1,1,tobines de Hollande,,non,1
-Tocfiche,1,1,stockfish,,non,538
-Toffe de soye,1,1,étoffe de soie,,non,2179
+Tocfiche,1,1,stockfish,,non,539
+Toffe de soye,1,1,étoffe de soie,,non,2181
 Toie ; Cholet,1,1,toile Cholet,,non,144
 Toie ; de coton,0,0,toile de coton,,oui,961
 Toie ; piquée,1,1,toile piquée,,non,90
@@ -58303,7 +58303,7 @@ Toile ; de Bretagne ; Pontdavi,1,1,toile de Bretagne Pouldavid,,non,9
 Toile ; de Bretagne ; Pouldavi,2,2,toile de Bretagne Pouldavid,,non,9
 Toile ; de Bretagne ; raxonne,1,1,toile de Bretagne rosconne,x,non,86
 Toile ; de Bretagne ; rayée,2,2,toile de Bretagne rayée,x,non,11
-Toile ; de Bretagne ; reforme,1,1,toile de Bretagne réforme,x,non,1
+Toile ; de Bretagne ; reforme,1,1,toile de Bretagne réforme,x,non,3
 Toile ; de Bretagne ; rondelette,5,5,toile de Bretagne rondelette,x,non,21
 Toile ; de bretagne ; rondelette,2,2,toile de Bretagne rondelette,x,non,21
 Toile ; de Bretagne ; Rosconne,3,3,toile de Bretagne rosconne,x,non,86
@@ -58585,9 +58585,9 @@ Toile ; de lin ; rayée,1,1,toile de lin rayée,,non,93
 Toile ; de Lin ; Royale,1,1,toile de lin royale,x,non,38
 Toile ; de lin ; Royale,31,31,toile de lin royale,x,non,38
 Toile ; de lin ; Saint Quentin,17,17,toile de lin Saint-Quentin,,non,17
-Toile ; de lin ; teinte,2,2,toile de lin teinte,,non,215
-Toile ; de lin ; teinté,1,1,toile de lin teinte,,non,1
-Toile ; de lin ; teuile,2,2,toile de lin teinte,x,non,215
+Toile ; de lin ; teinte,2,2,toile de lin teinte,,non,216
+Toile ; de lin ; teinté,1,1,toile de lin teinte,,non,216
+Toile ; de lin ; teuile,2,2,toile de lin teinte,x,non,216
 Toile ; de lin ; toilette,2,2,toile de lin toilette,,non,2
 Toile ; de lin ; Valenciennes,5,5,toile de lin Valenciennes,,non,5
 Toile ; de lin ;ouvrée,1,1,toile de lin ouvrée,,non,20
@@ -58607,7 +58607,7 @@ Toile ; de lin de Saint Quentin,2,2,toile de lin de Saint-Quentin,,non,377
 Toile ; de lin de St Quentin,1,1,toile de lin de Saint-Quentin,,non,377
 Toile ; de lin diverse,2,2,toile de lin diverse,,non,264
 Toile ; de lin grise,1,1,toile de lin grise,,non,254
-Toile ; de lin teinte,1,1,toile de lin teinte,,non,215
+Toile ; de lin teinte,1,1,toile de lin teinte,,non,216
 Toile ; de linet,2,2,toile de linet,,non,2
 Toile ; de linge ; de table,1,1,toile de linge de tables,,non,17
 Toile ; de linge de table,10,10,toile de linge de tables,,non,17
@@ -59417,7 +59417,7 @@ Toile de Bretagne ; Pouldavie,1,1,toile de Bretagne Pouldavid,,non,9
 Toile de Bretagne ; pouldavy,1,1,toile de Bretagne Pouldavid,,non,9
 Toile de Bretagne ; rayée,2,2,toile de Bretagne rayée,,non,11
 Toile de bretagne ; rayée,1,1,toile de Bretagne rayée,,non,11
-Toile de Bretagne ; reforme,1,1,toile de Bretagne réforme,,non,2
+Toile de Bretagne ; reforme,1,1,toile de Bretagne réforme,,non,3
 Toile de Bretagne ; rondelette,2,2,toile de Bretagne rondelette,,non,21
 Toile de bretagne ; Rondelette,1,1,toile de Bretagne rondelette,,non,21
 Toile de bretagne ; rondelette,1,1,toile de Bretagne rondelette,,non,21
@@ -59577,7 +59577,7 @@ Toile de Bretagne Pouldavie,3,3,toile de Bretagne Pouldavid,,non,9
 Toile de Bretagne quatre fils,1,1,toile de Bretagne quatre fils,,non,1
 Toile de Bretagne railonne,1,1,toile de Bretagne d'Olonne,,non,47
 Toile de Bretagne rayée,1,1,toile de Bretagne rayée,,non,11
-Toile de Bretagne reforme,1,1,toile de Bretagne réforme,,non,2
+Toile de Bretagne reforme,1,1,toile de Bretagne réforme,,non,3
 Toile de Bretagne rondelette,5,5,toile de Bretagne rondelette,,non,21
 Toile de Bretagne roscone,1,1,toile de Bretagne rosconne,,non,86
 Toile de Bretagne Rosconne,9,9,toile de Bretagne rosconne,,non,86
@@ -59936,7 +59936,7 @@ Toile de lin rayée pour robe,3,3,toile de lin rayée pour robes,,non,5
 Toile de lin rayée pour robes,2,2,toile de lin rayée pour robes,,non,5
 Toile de lin Royale,3,3,toile de lin royale,,non,38
 Toile de lin royale,2,2,toile de lin royale,,non,38
-Toile de lin teinte,1,203,toile de lin teinte,,non,215
+Toile de lin teinte,1,203,toile de lin teinte,,non,216
 Toile de lin teinte / aune,0,2,toile de lin teinte aune,,non,2
 "Toile de lin, blanche",10,10,toile de lin blanche,,non,850
 Toile de line de Cholet,0,0,toile de lin de Cholet,,oui,44
@@ -60118,8 +60118,8 @@ Toile fil et coton imprimée,3,3,toile fil et coton imprimée,,non,3
 Toile fil et coton imprimée siamoise,2,2,toile fil et coton imprimée siamoise,,non,2
 Toile fil et coton imprimée unie siamoise,4,4,toile fil et coton imprimée unie siamoise,,non,4
 Toile fil et coton siamoise a bouquets de laine,4,4,toile fil et coton siamoise à bouquets de laine,,non,4
-Toile fil et coton teinte,1,1,toile fil et coton teinte,,non,2
-Toile fil et coton teinté,1,1,toile fil et coton teinte,,non,1
+Toile fil et coton teinte,1,1,toile fil et coton teinte,,non,3
+Toile fil et coton teinté,1,1,toile fil et coton teinte,,non,3
 Toile fil et laine,1,1,toile fil et laine,,non,3
 Toile fil et soie,1,1,toile fil et soie,,non,1
 Toile file et coton,1,1,toile fil et coton,,non,223
@@ -61353,7 +61353,7 @@ Toiles de lin linon,10,10,toile de lin linon,,non,24
 Toiles de lin ordinaire,12,12,toile de lin ordinaire,,non,41
 Toiles de lin peinte bazin,1,1,toile de lin peinte basin,,non,1
 Toiles de lin rousse,1,1,toile de lin rousse,,non,4
-Toiles de lin teinte,3,3,toile de lin teinte,,non,215
+Toiles de lin teinte,3,3,toile de lin teinte,,non,216
 "Toiles de lin, batiste et linon",13,13,toile de lin batiste et linon,,non,59
 "Toiles de lin, blanches",8,8,toile de lin blanche,,non,850
 "Toiles de lin, diverses",2,2,toile de lin diverse,,non,264
@@ -62153,7 +62153,7 @@ Toille de lin grosse,5,5,toile de lin grosse,,non,37
 Toille de lin large,2,2,toile de lin large,,non,2
 Toille de lin pour embalages,1,1,toile de lin pour emballage,,non,1
 Toille de lin rousse,3,3,toile de lin rousse,,non,4
-Toille de lin teinte,2,4,toile de lin teinte,,non,215
+Toille de lin teinte,2,4,toile de lin teinte,,non,216
 Toille de lin teinte bas prix,0,3,toile de lin teinte bas prix,,non,3
 Toille de lin teinte haut prix,0,3,toile de lin teinte haut prix,,non,3
 Toille de lin teinte pour coeffes de chapeaux,0,4,toile de lin teinte pour coiffes de chapeaux,,non,4
@@ -62232,7 +62232,7 @@ Toille etoupe de lin,2,2,toile étoupes de lin,,non,7
 Toille etoupiere,2,2,toile étoupière,,non,5
 Toille façonnée en sacs,0,2,toile façonnée en sacs,,non,2
 Toille fil et coton,2,2,toile fil et coton,,non,223
-Toille fil et coton teinte,1,1,toile fil et coton teinte,,non,2
+Toille fil et coton teinte,1,1,toile fil et coton teinte,,non,3
 Toille fil et cotton,1,1,toile fil et coton,,non,223
 Toille fil et cotton pour mouchoirs,0,12,toile fil et coton pour mouchoirs,,non,12
 Toille fil et cotton pour mouchoirs / aune,0,5,toile fil et coton pour mouchoirs aune,,non,5
@@ -62564,8 +62564,8 @@ Ton salé,5,5,thon salé,,non,122
 Tondelle,1,1,tondelle,,non,1
 Tondures ; de drap,1,1,tondures de drap,,non,4
 Tondures de drap,3,3,tondures de drap,,non,4
-Toneaux cercles de bois,1,1,tonneaux cerclés de bois,,non,17
-Toneaux cerclés de fer,1,1,tonneaux cerclés de fer,,non,6
+Toneaux cercles de bois,1,1,tonneaux cerclés de bois,,non,29
+Toneaux cerclés de fer,1,1,tonneaux cerclés de fer,,non,15
 Tonelles,0,1,tonelles,,non,1
 Tonge,1,1,tonge,,non,1
 Tonine,8,8,thonine,,non,74
@@ -62576,15 +62576,15 @@ Tonneaux,3,3,tonneaux,,non,3
 Tonneaux ; ruides,1,1,tonneaux vides,,non,22
 Tonneaux a l'eau cerclés de fer,1,1,tonneaux à l'eau cerclés de fer,,non,2
 Tonneaux cercle de bois,1,1,tonneaux cercle de bois,,non,1
-Tonneaux cerclé de bois,1,1,tonneaux cerclés de bois,,non,13
-Tonneaux cercle de fer,1,1,tonneaux cerclés de fer,,non,17
-Tonneaux cerclés de boir,1,1,tonneaux cerclés de bois,,non,13
-Tonneaux cercles de bois,14,14,tonneaux cerclés de bois,,non,17
-Tonneaux cerclés de bois,11,11,tonneaux cerclés de bois,,non,13
-Tonneaux cercles de bois ;,1,1,tonneaux cerclés de bois,,non,17
-Tonneaux cercles de fer,7,7,tonneaux cerclés de fer,,non,8
-Tonneaux cerclés de fer,5,5,tonneaux cerclés de fer,,non,6
-Tonneaux cercles de fer ;,1,1,tonneaux cerclés de fer,,non,8
+Tonneaux cerclé de bois,1,1,tonneaux cerclés de bois,,non,29
+Tonneaux cercle de fer,1,1,tonneaux cerclés de fer,,non,15
+Tonneaux cerclés de boir,1,1,tonneaux cerclés de bois,,non,29
+Tonneaux cercles de bois,14,14,tonneaux cerclés de bois,,non,29
+Tonneaux cerclés de bois,11,11,tonneaux cerclés de bois,,non,29
+Tonneaux cercles de bois ;,1,1,tonneaux cerclés de bois,,non,29
+Tonneaux cercles de fer,7,7,tonneaux cerclés de fer,,non,15
+Tonneaux cerclés de fer,5,5,tonneaux cerclés de fer,,non,15
+Tonneaux cercles de fer ;,1,1,tonneaux cerclés de fer,,non,15
 Tonneaux de cerlces de fer,1,1,tonneaux de cercles de fer,,non,1
 Tonneaux neufs,1,1,tonneaux neufs,,non,1
 Tonneaux vides,2,3,tonneaux vides,,non,22
@@ -63977,7 +63977,7 @@ Vimes,1,1,vîmes,,non,2
 Vin,757,18884,vin,,non,20194
 vin,0,1063,vin,,non,20194
 "Vin , de Rancio",1,1,vin de Rancio,x,non,26
-"Vin , de Xirès",1,1,vin de Xérès,,non,56
+"Vin , de Xirès",1,1,vin de Xérès,,non,58
 "Vin , rouge",5,5,vin rouge,,non,1105
 Vin ; 'Espagne ; de Madere,1,1,vin d'Espagne de Madère,,non,20
 Vin ; blac ; Espagne,1,1,vin blanc d'Espagne,,non,1
@@ -64138,12 +64138,12 @@ Vin ; de Bourgogne ; de Gilly,2,2,vin de Bourgogne de Gilly,,non,2
 Vin ; de Bourgogne ; de grand,1,1,vin de Bourgogne de grand,x,non,1
 Vin ; de Bourgogne ; de la Ferté,1,1,vin de Bourgogne de la Ferté,,non,2
 Vin ; de Bourgogne ; de la ferté,1,1,vin de Bourgogne de la Ferté,,non,2
-Vin ; de Bourgogne ; De Macon,3,3,vin de Bourgogne de Mâcon,,non,37
-Vin ; de Bourgogne ; de Macon,30,30,vin de Bourgogne de Mâcon,,non,37
-Vin ; de Bourgogne ; de macon,1,1,vin de Bourgogne de Mâcon,,non,37
-Vin ; de Bourgogne ; de Maçon,1,1,vin de Bourgogne de Mâcon,,non,37
-Vin ; de Bourgogne ; de Mâcon,1,1,vin de Bourgogne de Mâcon,,non,37
-Vin ; de Bourgogne ; de Maron,1,1,vin de Bourgogne de Mâcon,,non,37
+Vin ; de Bourgogne ; De Macon,3,3,vin de Bourgogne de Mâcon,,non,39
+Vin ; de Bourgogne ; de Macon,30,30,vin de Bourgogne de Mâcon,,non,39
+Vin ; de Bourgogne ; de macon,1,1,vin de Bourgogne de Mâcon,,non,39
+Vin ; de Bourgogne ; de Maçon,1,1,vin de Bourgogne de Mâcon,,non,39
+Vin ; de Bourgogne ; de Mâcon,1,1,vin de Bourgogne de Mâcon,,non,39
+Vin ; de Bourgogne ; de Maron,1,1,vin de Bourgogne de Mâcon,,non,39
 Vin ; de Bourgogne ; de Mercuray,1,1,vin de Bourgogne de Mercurey,,non,1
 Vin ; de Bourgogne ; de Mursault,2,2,vin de Bourgogne de Meursault,,non,2
 Vin ; de Bourgogne ; de Nays,1,1,vin de Bourgogne de Nuits,x,non,74
@@ -64228,9 +64228,9 @@ Vin ; de Champagne ; en bouteilles,12,12,vin de Champagne en bouteilles,,non,21
 Vin ; de Charente,9,9,vin de Charente,,non,26
 Vin ; de charente,1,1,vin de Charente,,non,26
 Vin ; de chenove,1,1,vin de Chenôve,,non,1
-Vin ; de Cherés,1,1,vin de Xérès,x,non,56
-Vin ; de Chères,1,1,vin de Xérès,x,non,56
-Vin ; de Cheris,1,1,vin de Xérès,x,non,56
+Vin ; de Cherés,1,1,vin de Xérès,x,non,58
+Vin ; de Chères,1,1,vin de Xérès,x,non,58
+Vin ; de Cheris,1,1,vin de Xérès,x,non,58
 Vin ; de Chipre,38,38,vin de Chypre,,non,231
 Vin ; de chipre,7,7,vin de Chypre,,non,231
 Vin ; de Chipres,17,17,vin de Chypre,,non,231
@@ -64414,10 +64414,10 @@ Vin ; de Tourrain,1,1,vin de Touraine,x,non,1
 Vin ; de Vienne,1,1,vin de Vienne,x,non,1
 Vin ; de Ville,1,1,vin de ville,x,non,730
 Vin ; de ville,127,127,vin de ville,x,non,730
-Vin ; de Xeres,3,3,vin de Xérès,,non,56
-Vin ; de Xérès,1,1,vin de Xérès,,non,56
-Vin ; de Xires,3,3,vin de Xérès,,non,56
-Vin ; de Xirès,1,1,vin de Xérès,,non,56
+Vin ; de Xeres,3,3,vin de Xérès,,non,58
+Vin ; de Xérès,1,1,vin de Xérès,,non,58
+Vin ; de Xires,3,3,vin de Xérès,,non,58
+Vin ; de Xirès,1,1,vin de Xérès,,non,58
 Vin ; des Isles,1,1,vin des Îles,,non,1
 Vin ; divers,1,1,vin divers,,non,535
 Vin ; du Cap,17,17,vin du Cap,,non,41
@@ -64699,7 +64699,7 @@ Vin de catalogne,2,2,vin de Catalogne,,non,6
 Vin de Catillon,3,3,vin de Castillon,,non,27
 Vin de Cauret,1,1,vin de Cauret,,non,1
 Vin de cedra,1,1,vin de cédrat,,non,1
-Vin de Cères,0,1,vin de Xérès,,non,56
+Vin de Cères,0,1,vin de Xérès,,non,58
 Vin de Cette,3,3,vin de Cette,,non,8
 Vin de cette,5,5,vin de Cette,,non,8
 Vin de Cézac,1,1,vin de Tezac,,non,2
@@ -64715,10 +64715,10 @@ Vin de champpagne,1,1,vin de Champagne,,non,607
 Vin de Charante,1,1,vin de Charente,,non,26
 Vin de charante,1,1,vin de Charente,,non,26
 Vin de Charente,14,14,vin de Charente,,non,26
-Vin de chère,1,1,vin de Xérès,,non,56
-Vin de cheres,2,2,vin de Xérès,,non,56
-Vin de Cherés,5,5,vin de Xérès,,non,56
-Vin de cherés,6,6,vin de Xérès,,non,56
+Vin de chère,1,1,vin de Xérès,,non,58
+Vin de cheres,2,2,vin de Xérès,,non,58
+Vin de Cherés,5,5,vin de Xérès,,non,58
+Vin de cherés,6,6,vin de Xérès,,non,58
 Vin de Chipre,5,5,vin de Chypre,,non,231
 Vin de chipre,9,9,vin de Chypre,,non,231
 Vin de Chipre en bouteilles,2,2,vin de Chypre en bouteilles,,non,2
@@ -64801,8 +64801,8 @@ Vin de haut renvoye,1,1,vin de haut renvoyé,,non,1
 Vin de Hongrie,3,3,vin de Hongrie,,non,50
 Vin de hors,2,2,vin de hors,,non,5
 Vin de Jansac,1,1,vin de Gensac,,non,18
-Vin de keres,1,1,vin de Xérès,,non,2
-Vin de Kires,1,1,vin de Xérès,,non,2
+Vin de keres,1,1,vin de Xérès,,non,58
+Vin de Kires,1,1,vin de Xérès,,non,58
 Vin de l'Ile de Ré,1,1,vin de l'île de Ré,,non,1
 Vin de l'inde,1,1,vin d'Inde,,non,1
 Vin de la Charente,1,1,vin de la Charente,,non,1
@@ -64959,22 +64959,22 @@ Vin de Ville,2,2,vin de ville,,non,730
 Vin de ville,595,595,vin de ville,,non,730
 Vin de ville de Bordeaux,2,2,vin de ville de Bordeaux,,non,2
 Vin de ville de Renvoye,1,1,vin de ville de renvoi,,non,1
-Vin de Xeres,6,6,vin de Xérès,,non,56
-Vin de xeres,2,2,vin de Xérès,,non,56
-Vin de Xerés,1,1,vin de Xérès,,non,56
-Vin de Xerès,3,3,vin de Xérès,,non,56
-Vin de Xérès,2,2,vin de Xérès,,non,56
-Vin de Xires,2,2,vin de Xérès,,non,56
-Vin de xires,2,2,vin de Xérès,,non,56
-Vin de xirés,4,4,vin de Xérès,,non,56
-Vin de Xirès,1,1,vin de Xérès,,non,56
-Vin de Xirez,4,4,vin de Xérès,,non,56
+Vin de Xeres,6,6,vin de Xérès,,non,58
+Vin de xeres,2,2,vin de Xérès,,non,58
+Vin de Xerés,1,1,vin de Xérès,,non,58
+Vin de Xerès,3,3,vin de Xérès,,non,58
+Vin de Xérès,2,2,vin de Xérès,,non,58
+Vin de Xires,2,2,vin de Xérès,,non,58
+Vin de xires,2,2,vin de Xérès,,non,58
+Vin de xirés,4,4,vin de Xérès,,non,58
+Vin de Xirès,1,1,vin de Xérès,,non,58
+Vin de Xirez,4,4,vin de Xérès,,non,58
 Vin deperalte,1,1,vin de Peralte,x,non,1
 Vin des Canaries,2,2,vin des Canaries,,non,179
 Vin des canaries,2,2,vin des Canaries,,non,179
 Vin des canaris,1,1,vin des Canaries,,non,179
 Vin des grandes borderies,1,1,vin des grandes borderies,,non,1
-Vin des xirés,2,2,vin de Xérès,,non,56
+Vin des xirés,2,2,vin de Xérès,,non,58
 Vin dit Bleckaert,0,5,vin dit Bleckaert,x,non,5
 Vin divers,68,70,vin divers,,non,535
 Vin divers à la valeur,10,10,vin divers à la valeur,,non,10
@@ -65129,7 +65129,7 @@ Vin; de Bordeaux; de Ville,9,9,vin de Bordeaux de ville,,non,302
 Vin; de Bourgogne,14,14,vin de Bourgogne,,non,583
 Vin; de Bourgogne; de Beaune,8,8,vin de Bourgogne de Beaune,,non,117
 Vin; de Bourgogne; de Dijon,5,5,vin de Bourgogne de Dijon,,non,106
-Vin; de Bourgogne; de Macon,2,2,vin de Bourgogne de Mâcon,,non,2
+Vin; de Bourgogne; de Macon,2,2,vin de Bourgogne de Mâcon,,non,39
 Vin; de Bourgogne; de Nuyr,6,6,vin de Bourgogne de Nuits,,non,74
 Vin; de Bourgogne; de Tonnerre,1,1,vin de Bourgogne de Tonnerre,,non,3
 Vin; de Cahors,1,1,vin de Cahors,,non,21
@@ -65637,7 +65637,7 @@ Wagheschot scié en planches,0,89,wagheschot scié en planches,x,non,89
 Wagons,0,1,wagons,,non,1
 Wathout en bloc,0,8,wathout en blocs,x,non,8
 Watte d'etouppes,0,38,ouate d'étoupes,,non,38
-Watte de cotton,0,98,ouate de coton,,non,102
+Watte de cotton,0,98,ouate de coton,,non,103
 Watte de laine,0,12,ouate de laine,,non,12
 Watte de soye,0,56,ouate de soie,,non,58
 Wattes,0,8,ouate,,non,105
