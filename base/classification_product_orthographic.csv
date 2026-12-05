@@ -48,7 +48,7 @@ source,nb_occurence_BdCFR,nbr_occurences_source,orthographic,note,obsolete,nbr_o
 [Morue en] pacotille,0,0,morue en pacotille,,oui,24
 [Morue] en pacotille,0,0,morue en pacotille,,oui,24
 [Morues],0,0,morue,,oui,597
-[Pêche à la morue de Terre Neuve],0,0,pêche à la morue de Terre Neuve,,oui,0
+[Pêche à la morue de Terre Neuve],0,0,pêche à la morue de Terre-Neuve,,oui,0
 [Pêche à la morue],0,0,pêche à la morue,,oui,331
 [Pêche aux huitres],0,0,pêche aux huîtres,,oui,3
 [Pêche aux] Huitres,0,0,pêche aux huîtres,,oui,3
@@ -213,15 +213,15 @@ source,nb_occurence_BdCFR,nbr_occurences_source,orthographic,note,obsolete,nbr_o
 ///Industrie Générale///Verrerie,12,12,industrie générale verrerie,,non,31
 ///Industrie générale///Verrerie,19,19,industrie générale verrerie,,non,31
 ///Matière d'Or et d'argent///Monnaies au type étranger,6,6,matières d'or et d'argent monnaies au type étranger,,non,7
-///Matière d'Or et d'argent///Orfévrerie,16,16,matières d'or et d'argent orfévrerie,,non,34
-///Matières d'Or et d'argent///Argenterie et orfévrerie,4,4,matières d'or et d'argent argenterie et orfévrerie,,non,9
-///Matières d'Or et d'argent///Argenteries et orfévrerie,5,5,matières d'or et d'argent argenterie et orfévrerie,,non,9
+///Matière d'Or et d'argent///Orfévrerie,16,16,matières d'or et d'argent orfèvrerie,,non,34
+///Matières d'Or et d'argent///Argenterie et orfévrerie,4,4,matières d'or et d'argent argenterie et orfèvrerie,,non,9
+///Matières d'Or et d'argent///Argenteries et orfévrerie,5,5,matières d'or et d'argent argenterie et orfèvrerie,,non,9
 ///Matieres d'Or et d'argent///Monnaies au type étranger,1,1,matières d'or et d'argent monnaies au type étranger,,non,7
 "///Matières d'Or et d'argent///Monnaies étrangères , ou lingots",10,10,matières d'or et d'argent monnaies étrangères ou lingots,,non,14
 ///Matières d'or et d'argent///Monnaies étrangères et lingots,3,3,matières d'or et d'argent monnaies étrangères et lingots,,non,3
 ///Matières d'Or et d'argent///Monnaies étrangères ou lingots,4,4,matières d'or et d'argent monnaies étrangères ou lingots,,non,14
-///Matieres d'Or et d'argent///Orfévrerie,7,7,matières d'or et d'argent orfévrerie,,non,34
-///Matières d'or et d'argent///Orfévrerie,11,11,matières d'or et d'argent orfévrerie,,non,34
+///Matieres d'Or et d'argent///Orfévrerie,7,7,matières d'or et d'argent orfèvrerie,,non,34
+///Matières d'or et d'argent///Orfévrerie,11,11,matières d'or et d'argent orfèvrerie,,non,34
 ///Métaux///Argent vif,7,7,métal argent vif,,non,7
 ///Métaux///Articles réunis,4,4,métal articles réunis,,non,4
 ///Métaux///Autres métaux,29,29,métal autre métal,,non,29
@@ -343,8 +343,8 @@ source,nb_occurence_BdCFR,nbr_occurences_source,orthographic,note,obsolete,nbr_o
 1///Subsistances///Sel,40,40,subsistances sel,,non,59
 1///Subsistances///Vin de liqueurs,14,14,subsistances vin de liqueurs,,non,23
 1///Subsistances///Vins,21,21,subsistances vin,,non,21
-1///Subsistances///Vins de Bordeaux,25,25,subsistances vin de Bordeaux,,non,45
-1///Subsistances///Vins de bordeaux,20,20,subsistances vin de Bordeaux,,non,45
+1///Subsistances///Vins de Bordeaux,25,25,subsistances vin de bordeaux,,non,45
+1///Subsistances///Vins de bordeaux,20,20,subsistances vin de bordeaux,,non,45
 1///Subsistances///Vins de liqueur,6,6,subsistances vin de liqueurs,,non,23
 1///Subsistances///Vins de liqueurs,3,3,subsistances vin de liqueurs,,non,23
 1///Subsistances///Vins divers,58,58,subsistances vin divers,,non,58
@@ -507,7 +507,7 @@ Acétates ; de potasse et de soude,1,1,acétates de potasse et de soudes,,non,1
 Achevé sa cargaison en bourdes,0,1,achevé sa cargaison en bourdes,,non,1
 Achia,5,5,achia,,non,6
 Achiabanis,1,1,atchiabanis,,non,13
-Acide ; arsenieux,2,2,acide arsenieux,,non,4
+Acide ; arsenieux,2,2,acide arsénieux,,non,4
 Acide ; benzoïque,1,1,acide benzoïque,,non,1
 Acide ; borique,2,2,acide borique,,non,3
 Acide ; borique et benzoïque,2,2,acide borique et benzoïque,,non,2
@@ -519,9 +519,9 @@ Acide ; phosphorique,2,2,acide phosphorique,,non,2
 Acide ; succinique,1,1,acide succinique,,non,1
 Acide ; sulfurique,2,2,acide sulfurique,,non,4
 Acide ; tartrique,2,2,acide tartrique,,non,2
-Acide arsenieux (Arsenic blanc),1,1,acide arsenieux (acide blanc),,non,4
-Acides ; arsenieux,2,2,acide arsenieux,,non,4
-Acides ; arsenieux (arsenic blanc),3,3,acide arsenieux (acide blanc),,non,4
+Acide arsenieux (Arsenic blanc),1,1,acide arsénieux (acide blanc),,non,4
+Acides ; arsenieux,2,2,acide arsénieux,,non,4
+Acides ; arsenieux (arsenic blanc),3,3,acide arsénieux (acide blanc),,non,4
 Acides ; boriques,1,1,acide borique,,non,3
 "Acides ; citrique, tartrique, oxalique",2,2,"acide citrique, muriatique et phosphorique",,non,2
 "Acides ; citriques, tartriques, oxaliques",2,2,acide citrique et tartrique et oxalique,,non,2
@@ -1342,7 +1342,7 @@ Ardoises ; pour toitures ; au kilogramme,1,1,ardoise pour toitures au kilogramme
 Ardoises ; pour toitures ; au nombre,2,2,ardoise pour toitures au nombre,,non,2
 Ardoises ; vertes,1,1,ardoise verte,,non,1
 Ardoises a piler,1,1,ardoise à piler,,non,1
-Ardoises dites cherubins et à mortier,0,63,ardoise dite cherubin et à mortier,,non,63
+Ardoises dites cherubins et à mortier,0,63,ardoise dite chérubin et à mortier,,non,63
 Ardoises dites grandes voisines,0,2,ardoise dite grande voisine,,non,2
 Ardoises dites moyennes voisines,0,3,ardoise dite moyenne voisine,,non,3
 Ardoises dites petittes voisines,0,2,ardoise dite petite voisine,,non,2
@@ -1437,7 +1437,7 @@ Argent monnoyé en piastres,1,1,argent monnayé en piastres,,non,2
 Argent monnoyé en piastres ; par le Pont de Beauvoisin,2,2,argent monnayé en piastres par le Pont de Beauvoisin,,non,2
 Argent monnoyé en piastres et talaris ; par Marseille,2,2,argent monnayé en piastres et talaris par Marseille,,non,2
 Argent monnoyé en piastres et talaris ; par Strasbourg,1,1,argent monnayé en piastres et talaris par Strasbourg,,non,1
-"Argent monnoyé en piastres, par le Havre",1,1,argent monnayé en piastres par le Havre,,non,1
+"Argent monnoyé en piastres, par le Havre",1,1,argent monnayé en piastres par Le Havre,,non,1
 Argent monnoyé en talaris,1,1,argent monnayé en talaris,,non,1
 Argent monnoye et en lingot,1,1,argent monnayé et en lingots,,non,1
 Argent monnoye et lingots,1,1,argent monnayé et lingots,,non,1
@@ -1467,7 +1467,7 @@ Argenterie ; neuve,1,1,argenterie neuve,,non,4
 Argenterie ; vieille,1,1,argenterie vieille,,non,12
 Argenterie ; vielle,1,1,argenterie vieille,,non,12
 Argenterie et bijouterie,16,16,argenterie et bijouterie,,non,16
-Argenterie et orfévrerie,112,112,argenterie et orfévrerie,,non,112
+Argenterie et orfévrerie,112,112,argenterie et orfèvrerie,,non,112
 Argenterie et orfévrerie en vermeil,19,19,argenterie et orfèvrerie en vermeil,,non,37
 Argenterie et orfèvrerie en vermeil,18,18,argenterie et orfèvrerie en vermeil,,non,37
 Argenterie neuve,3,3,argenterie neuve,,non,4
@@ -2530,7 +2530,7 @@ Barres ; de futel,1,1,barres de futel,,non,1
 Barres ; de guindeau,10,10,barres de guindeau,,non,48
 Barres ; de guindeaux,4,4,barres de guindeau,,non,48
 Barres ; de sapin,2,2,barres de sapin,,non,2
-Barres ; pous édifiées,1,1,barres pour édifiées,,non,1
+Barres ; pous édifiées,1,1,barres pour édifices,,non,2
 Barres : de cabestant,1,1,barres de cabestan,,non,70
 Barres a negres,1,1,barres à nègre,,non,1
 Barres d'anspecs,3,3,barres d'anspects,,non,85
@@ -2573,7 +2573,7 @@ Barrille,0,1,barils,,non,81
 barrille,0,23,barils,,non,81
 Barrilles,0,37,barils,,non,81
 barrilles,0,1,barils,,non,81
-Barrilles de retour,0,1,barlis de retour,,non,1
+Barrilles de retour,0,1,barils de retour,,non,1
 Barrils,2,2,barils,,non,81
 Barrils ; vuides,1,1,barils vides,,non,124
 Barrils à saler sardines,1,1,barils à saler sardines,,non,1
@@ -3176,7 +3176,7 @@ Bayonnettes,4,4,baïonnettes,,non,75
 Bayoulen,0,2,bayoulen,,non,2
 Bazain,1,1,basin,,non,890
 Bazane,0,1,basanes,,non,47
-Bazane tanée,2,2,basanes tanées,,non,2
+Bazane tanée,2,2,basanes tannées,,non,315
 Bazaner de mouton,1,1,basanes de mouton,,non,9
 Bazaner de veau,1,1,basanes de veau,,non,4
 Bazanes,4,4,basanes,,non,47
@@ -3480,7 +3480,7 @@ Bestiaux en brebis,1,1,bestiaux en brebis,,non,1
 Bestiaux en chevaux,3,3,bestiaux en chevaux,,non,3
 Bestiaux en chevres,7,7,bestiaux en chèvre,,non,7
 Bestiaux en cochon de lait,1,1,bestiaux en cochons de lait,,non,1
-Bestiaux en genisses,1,1,besiaux en génisses,,non,1
+Bestiaux en genisses,1,1,bestiaux en génisses,,non,1
 Bestiaux en génisses,1,1,bestiaux en génisses,,non,3
 Bestiaux en moutons,10,10,bestiaux en mouton,,non,11
 Bestiaux en moutons et brebis,1,1,bestiaux en mouton et brebis,,non,1
@@ -4845,7 +4845,7 @@ Bois ; de grenadille,1,1,bois de grenadille,,non,3
 Bois ; de grenadille en bûches,1,1,bois de grenadille en bûches,,non,1
 Bois ; de grignon,1,1,bois de grignon,,non,1
 Bois ; de hambourg,0,0,bois de Hambourg,,oui,0
-Bois ; de hambourg en bâton,1,1,bois de hambourg en bâton,,non,1
+Bois ; de hambourg en bâton,1,1,bois de Hambourg en bâton,,non,1
 Bois ; de honduras,1,1,bois du Honduras,,non,1
 Bois ; de honduras en buches,1,1,bois du Honduras en bûches,,non,1
 Bois ; de jacaranda,2,2,bois de jacaranda,,non,20
@@ -5757,7 +5757,7 @@ Bois d'ollivier,1,1,bois d'olivier,,non,28
 Bois d'orme,4,4,bois d'orme,,non,9
 Bois d'ozier,14,14,bois d'osier,,non,31
 Bois d´Inde,1,1,bois d'Inde,,non,1
-Bois daloïs,1,1,bois d'alois,,non,1
+Bois daloïs,1,1,bois d'aloès,,non,1
 Bois de ?,1,1,bois de ???,,non,2
 Bois de ???,1,1,bois de ???,,non,2
 Bois de 5 pieds,0,0,bois de 5 pieds,,oui,0
@@ -6074,7 +6074,7 @@ Bois de Guyac,1,1,bois de gaïac,,non,360
 Bois de houx,0,0,bois de houx,,oui,0
 Bois de Houx Buches,1,1,bois de houx bûches,,non,1
 Bois de houx en bûches,1,1,bois de houx en bûches,,non,1
-Bois de japon,1,1,bois de japon,,non,1
+Bois de japon,1,1,bois de Japon,,non,1
 Bois de lattes,1,1,bois de lattes,,non,1
 Bois de Lit,1,1,bois de lit,,non,26
 Bois de lit,16,16,bois de lit,,non,26
@@ -6129,7 +6129,7 @@ Bois de pin billots,1,1,bois de pin billots,,non,1
 Bois de pin en planche,1,1,bois de pin en planches,,non,10
 Bois de pin en planches,9,9,bois de pin en planches,,non,10
 Bois de pin petites pieces,1,1,bois de pin petites pièces,,non,1
-Bois de pinceaux planches,1,1,vois de pinceaux planches,,non,1
+Bois de pinceaux planches,1,1,bois de pinceaux planches,,non,1
 "Bois de Provence, sernambue et campeche",0,1,bois de Provence Pernambouc et Campêche,,non,3
 Bois de Provence. sernambue et campeche,0,2,bois de Provence Pernambouc et Campêche,,non,3
 Bois de reglisse,12,12,bois de réglisse,,non,20
@@ -6722,7 +6722,7 @@ Bois; d'acajou ; madriers,1,1,bois d'acajou à madriers,,non,1
 Bois; d'acajou ; planches,1,1,bois d'acajou à planches,,non,1
 Bois; d'acajou en madriers,1,1,bois d'acajou en madriers,,non,85
 Bois; d'aloës,1,1,bois d'aloès,,non,10
-Bois; d'angeole,1,1,bois d'angeot,,non,1
+Bois; d'angeole,1,1,bois d'Angeot,,non,1
 Bois; d'ebenne,3,3,bois d'ébène,,non,227
 Bois; d'inde,5,5,bois des Indes,,non,102
 Bois; d'olivier,2,2,bois d'olivier,,non,28
@@ -6804,7 +6804,7 @@ Boissons ; bierre et cidre,15,15,boissons bière et cidre,,non,15
 Boissons ; eaux-de-vie,20,20,boissons eau-de-vie,,non,34
 Boissons ; liqueurs,17,17,boissons liqueurs,,non,22
 Boissons ; vinaigre,17,17,boissons vinaigre,,non,17
-Boissons ; vins de Bordeaux,12,12,boissons vin de Bordeaux,,non,35
+Boissons ; vins de Bordeaux,12,12,boissons vin de bordeaux,,non,35
 Boissons ; vins de liqueurs,9,9,boissons vin de liqueurs,,non,19
 Boissons ; vins divers ordinaires,20,20,boissons vin divers ordinaire,,non,20
 Boissons bière,4,4,boissons bière,,non,19
@@ -6818,9 +6818,9 @@ Boissons eaux de vie,7,7,boissons eau-de-vie,,non,34
 Boissons Liqueur,5,5,boissons liqueurs,,non,22
 Boissons liqueurs diverses,7,7,boissons liqueurs diverses,,non,7
 Boissons liqueurs diverses et sirop,5,5,boissons liqueurs diverses et sirop,,non,5
-Boissons Vins de Bordeaux,6,6,boissons vin de Bordeaux,,non,35
-Boissons vins de Bordeaux,11,11,boissons vin de Bordeaux,,non,35
-Boissons vins de bordeaux,6,6,boissons vin de Bordeaux,,non,35
+Boissons Vins de Bordeaux,6,6,boissons vin de bordeaux,,non,35
+Boissons vins de Bordeaux,11,11,boissons vin de bordeaux,,non,35
+Boissons vins de bordeaux,6,6,boissons vin de bordeaux,,non,35
 Boissons Vins de Liqueurs,4,4,boissons vin de liqueurs,,non,19
 Boissons vins de liqueurs,6,6,boissons vin de liqueurs,,non,19
 Boissons vins de liqueurs et divers,2,2,boissons vin de liqueurs et divers,,non,2
@@ -7570,7 +7570,7 @@ Boulettes de marbre,6,6,boulettes de marbre,,non,8
 Boulidurs soye et or,1,1,bordure de soie et or,,non,1
 Boulles ; d'acier,1,1,boules d'acier,,non,9
 Boulles ; de bois,4,4,boules de bois,,non,10
-Boulles ; de buis,2,2,boules de bus,,non,2
+Boulles ; de buis,2,2,boules de buis,,non,13
 Boulles ; valneraires,1,1,boules vulnéraires,,non,8
 Boulles a jouer,2,2,boules à jouer,,non,4
 Boulles à jouer,1,1,boules à jouer,,non,4
@@ -7789,7 +7789,7 @@ Bours de laine,2,2,bourre de laine,,non,8
 Bours de levan,1,1,bourre du Levant,,non,84
 Bours de Levant,18,18,bourre du Levant,,non,84
 Bours de levant,10,10,bourre du Levant,,non,84
-Bours de manasse,1,1,bourre de damas,,non,1
+Bours de manasse,1,1,bourre de Damas,,non,1
 Bours de Marseille,3,3,bourre de Marseille,,non,3
 Bours de mines,1,1,bourre de Nîmes,,non,6
 Bours de mismes,2,2,bourre de Nîmes,,non,6
@@ -8301,8 +8301,8 @@ Braserie,1,1,braserie,,non,1
 Brasselets,0,2,bracelets,,non,2
 Brasselets ; de crin,2,2,bracelets de crin,,non,2
 Brasserie,0,0,brasserie,,oui,0
-Braudans,0,0,braudans,,oui,1
-Braudons,1,1,braudans,,non,1
+Braudans,0,0,brandans,,oui,1
+Braudons,1,1,brandans,,non,1
 Braulambis,2,2,bourlegambis,,non,5
 Braule,76,76,branle,,non,101
 Braulé,1,1,branle,,non,101
@@ -8581,7 +8581,7 @@ Buches,0,56,bûches,,non,210
 buches,0,96,bûches,,non,210
 Bûches,0,41,bûches,,non,210
 bûches,0,4,bûches,,non,210
-Buches à bruler,0,2,bûches à bruler,,non,2
+Buches à bruler,0,2,bûches à brûler,,non,2
 Buerre,1,1,beurre,,non,2693
 Buerre d'hollande et d'angleterre,0,9,bière de Hollande et d'Angleterre,,non,9
 Bufferie,1,1,bufferie,,non,1
@@ -8931,7 +8931,7 @@ Café des Isles,3,3,café des Îles,,non,1527
 Café des isles,1,1,café des Îles,,non,1527
 Café divers,2,2,café divers,,non,6
 Café du levant,2,2,café du Levant,,non,120
-Café entré par Bordeaux et le Havre,1,1,caafé entré par Bordeaux et Le Havre,,non,1
+Café entré par Bordeaux et le Havre,1,1,café entré par Bordeaux et Le Havre,,non,1
 Café et cacao,10,43,café et cacao,,non,43
 Café et provisions,0,15,café et provisions,,non,15
 Café moka,2,16,café de Moka,,non,255
@@ -9860,7 +9860,7 @@ Carbonate de plomb ; très pur (blanc d'argent),1,1,carbonate de plomb très pur
 "Carbonate de plomb, pur ou mélangé (Céruse)",1,1,carbonate de plomb pur ou mélangé (céruse),,non,5
 Carbonates ; d'ammoniaque (sel volatil),1,1,carbonate d'ammoniaque (sel volatil),,non,3
 Carbonates ; de magnésie (magnésie),2,2,carbonate de magnésie,,non,4
-Carbone de plomb ; très-pur (blanc d'argent),2,2,carbone de plomb très pur (blanc d'argent),,non,2
+Carbone de plomb ; très-pur (blanc d'argent),2,2,carbonate de plomb très pur (blanc d'argent),,non,3
 Carcajou,0,1,carcajou,,non,1
 Carcanmas,1,1,charcanas,,non,1
 Carcasse ; à peu de soye,2,2,carcasse à peu de soie,,non,2
@@ -9942,7 +9942,7 @@ Carizé,9,9,carisé,,non,15
 Carize etoffe,1,1,carisé étoffe,,non,1
 Carizee,1,1,carisé,,non,15
 Carlé,2,2,carlé,,non,2
-Carlon,1,1,carlon,,non,1
+Carlon,1,1,cardon,,non,1
 Carmelot,1,1,camelot,,non,393
 Carmin,11,11,carmin,,non,11
 Carmin ; commun,3,3,carmin commun,,non,3
@@ -10597,7 +10597,7 @@ Cendre ; de bouille,1,1,cendre de houille,,non,125
 Cendre ; de bourbe,1,1,cendre de bourbe,,non,1
 Cendre ; de chaux,8,8,cendre de chaux,,non,82
 Cendre ; de chouille,1,1,cendre de houille,,non,125
-Cendre ; de courbe,1,1,cendre de courbe,,non,3
+Cendre ; de courbe,1,1,cendre de tourbe,,non,3
 Cendre ; de fonde,1,1,cendre de fonde,,non,1
 Cendre ; de grignon,1,1,cendre de grignon,,non,3
 Cendre ; de houille,14,14,cendre de houille,,non,125
@@ -10669,7 +10669,7 @@ Cendre de la monnoye,1,1,cendre de monnaie,,non,1
 Cendre de Levan,1,1,cendre du Levant,,non,9
 Cendre de Levant,5,5,cendre du Levant,,non,9
 Cendre de levant,2,2,cendre du Levant,,non,9
-Cendre de Lion,1,1,cendre de Lion,,non,1
+Cendre de Lion,1,1,cendre de Lyon,,non,1
 Cendre de mer,1,1,cendre de mer,,non,18
 Cendre de Plom,1,1,cendre de plomb,,non,45
 Cendre de plomb,5,5,cendre de plomb,,non,45
@@ -10734,7 +10734,7 @@ Cendres ; de bois,3,3,cendre de bois,,non,433
 Cendres ; De bouille,1,1,cendre de houille,,non,125
 Cendres ; De chaux,3,3,cendre de chaux,,non,82
 Cendres ; de chaux,2,2,cendre de chaux,,non,82
-Cendres ; De courbe,2,2,cendre de courbe,,non,3
+Cendres ; De courbe,2,2,cendre de tourbe,,non,3
 Cendres ; de griguonia,3,3,cendre de griguonia,,non,3
 Cendres ; De houille,1,1,cendre de houille,,non,125
 Cendres ; De lessive,1,1,cendre de lessive,,non,45
@@ -11431,7 +11431,7 @@ champignon,0,1,champignons,,non,100
 Champignon confit,2,2,champignons confits,,non,4
 Champignon confits,2,2,champignons confits,,non,4
 Champignon secs,3,3,champignons secs,,non,27
-"Champignon, truffes et morilles",1,1,champigons truffes et morilles,,non,1
+"Champignon, truffes et morilles",1,1,champignons truffes et morilles,,non,1
 Champignons,86,86,champignons,,non,100
 Champignons ; marinés,1,1,champignons marinés,,non,1
 Champignons secs,24,24,champignons secs,,non,27
@@ -11861,8 +11861,8 @@ Chapeaux d'Enfants garnis de taffetas,1,1,chapeaux d'enfant garnis de taffetas,,
 Chapeaux d'ourson,1,1,chapeaux d'ourson,,non,1
 Chapeaux d'ozier,1,1,chapeaux d'osier,,non,1
 Chapeaux de bois,4,4,chapeaux de bois,,non,11
-Chapeaux de casor,1,1,chapeaux de casor,,non,1
 Chapeaux de castor,50,50,chapeaux de castor,,non,102
+Chapeaux de casor,1,1,chapeaux de castor,,non,103
 Chapeaux de castor borde d'or,1,1,chapeaux de castor bordés d'or,,non,1
 Chapeaux de castor borde or et argent,1,1,chapeaux de castor bordés or et argent,,non,2
 Chapeaux de castor brodé,2,2,chapeaux de castor brodé,,non,2
@@ -13254,8 +13254,8 @@ Cochenia,1,1,cochenille,,non,1117
 Cochenile ; mesteque,1,1,cochenille mestèque,,non,75
 Cochenille,987,1096,cochenille,,non,1117
 cochenille,0,2,cochenille,,non,1117
-Cochenille ; campechane,1,1,cochenille Campêchane,,non,1
 Cochenille ; campeche,1,1,cochenille Campêche,,non,1
+Cochenille ; campechane,1,1,cochenille Campêche,,non,2
 Cochenille ; en grabeau,2,2,cochenille en grabeau,,non,9
 Cochenille ; fine,6,6,cochenille fine,,non,23
 Cochenille ; mesteque,15,15,cochenille mestèque,,non,75
@@ -13349,7 +13349,7 @@ Cocque de Levant,1,1,coqs du Levant,,non,3
 Cocque du Levant,1,1,coqs du Levant,,non,3
 Cocques du levant,1,1,coque du Levant,,non,113
 Cocquillages de mer,1,1,coquillage de mer,,non,4
-Coctif,1,1,coctif,,non,1
+Coctif,1,1,coëtif,,non,13
 Cocullus,0,3,cocullus,,non,3
 Coddes blancs,0,5,coddes blancs,,non,5
 Codearia,1,1,coclearia,,non,13
@@ -14228,7 +14228,7 @@ Cordoans,2,2,cordons,,non,9
 Cordon,3,3,cordons,,non,9
 Cordon de chapeaux,1,1,cordons de chapeaux,,non,1
 Cordon de filoselle,1,1,cordons filoselle,,non,1
-Cordones pour cannes,1,1,cordonnes pour cannes,,non,1
+Cordones pour cannes,1,1,cordonnet pour cannes,,non,1
 Cordonnes,1,1,cordonnet,x,non,3
 Cordonnet,1,1,cordonnet,,non,3
 Cordonnet ; de poil,1,1,cordonnet de poil,,non,2
@@ -14977,7 +14977,7 @@ Courroubis,1,1,carubis,,non,70
 Courroye de bœuf jeux,1,1,courroies de bœuf jeux,,non,1
 Courroyes,2,2,courroies,,non,9
 Courte pointe de toile,1,1,courtepointe de toile,,non,1
-Courte pointe de toile peinte,1,1,courtepointe de toile peine,,non,1
+Courte pointe de toile peinte,1,1,courtepointe de toile peinte,,non,3
 Courtepointe,2,2,courtepointe,,non,205
 Courtepointe d'Indienne,1,1,courtepointe d'indienne,,non,1
 Courtepointe de cotton d'Angleterre,1,1,courtepointe de coton d'Angleterre,,non,1
@@ -15157,7 +15157,7 @@ Couverture ; en plocq,2,2,couvertures en plocq,x,non,4
 Couverture à nègres,5,5,couvertures à nègre,,non,36
 Couverture d'indienne,2,2,couvertures d'indienne,,non,16
 Couverture de Bazal,1,1,couvertures de Bazal,x,non,1
-Couverture de boure,1,1,couvertures de boure,x,non,1
+Couverture de boure,1,1,couvertures de bourre,x,non,3
 Couverture de coton,4,4,couvertures de coton,,non,174
 Couverture de coton et fil,1,1,couvertures de coton et fil,,non,2
 Couverture de cotton,1,1,couvertures de coton,,non,174
@@ -15474,7 +15474,7 @@ Crespes de soye,3,3,crêpe de soie,,non,19
 Crespes et crespons,3,3,crêpe et crépon,,non,3
 Crespon,5,5,crépon,,non,7
 Crespon ; de laine,2,2,crépon de laine,,non,3
-Cresse,1,1,crasse,x,non,1
+Cresse,1,1,cresse,x,non,1
 Cresses toiles,1,1,crasse toile,,non,1
 Creusels,4,4,creusets,x,non,173
 Creuses,1,1,creusets,,non,173
@@ -15536,7 +15536,7 @@ Crin ; de cheval ; brut,1,1,crin de cheval brut,,non,1
 Crin ; de cheval ; griporé,1,1,crin de cheval griporé,x,non,1
 Crin ; frisé,22,22,crin frisé,,non,86
 Crin ; frizé,1,1,crin frisé,,non,86
-Crin ; plan,1,1,crin plan,x,non,1
+Crin ; plan,1,1,crin plat,x,non,1
 Crin ; plat,14,14,crin plat,,non,18
 Crin ; pour habit d'homme,1,1,crin pour habit d'homme,,non,1
 Crin a cordonnier,1,1,crin à cordonnier,,non,1
@@ -17081,7 +17081,7 @@ Cuve,3,3,cuve,,non,7
 Cuve ; à vin,1,1,cuve à vin,,non,1
 Cuveaux,2,2,cuveaux,,non,2
 Cuves,4,4,cuve,,non,7
-Cuvés tannées forts,0,0,cuirs tannées forts,,oui,0
+Cuvés tannées forts,0,0,cuirs tannés forts,,oui,3
 Cuvette ; de Fer ; blanc,1,1,cuvette de fer-blanc,,non,1
 Cuvettes ; de fayence,1,1,cuvette de faïence,,non,1
 Cuvettes de grez,1,1,cuvette de grès,,non,1
@@ -17218,7 +17218,7 @@ Damejeannes de verre,4,4,dame-jeannes de verre,,non,23
 Damejeannes de verre de 10 pintes,1,1,dame-jeannes de verre de 10 pintes,,non,1
 Damejeannes vuides,8,8,dame-jeannes vides,,non,15
 Damejeaune,1,1,dame-jeannes,,non,350
-Dames des Indes,1,1,dame des Indes,,non,1
+Dames des Indes,1,1,damas des Indes,,non,27
 Dames Jannes,4,4,dame-jeannes,,non,350
 Dames jannes,17,17,dame-jeannes,,non,350
 Dames jannes de verre,1,1,dame-jeannes de verre,,non,23
@@ -17340,7 +17340,7 @@ Demi pièce d'écarlatine,1,1,demi-pièce d'écarlatine,,non,1
 Demi pièce d'Indienne,1,1,demi-pièce d'indienne,,non,1
 Demi pièce de drap ; de glaster,1,1,demi-pièce de drap de Glaster,,non,1
 Demi pièce de drap de Glouster,1,1,demi-pièce de drap de Glouster,,non,1
-Demi pièce de drap de Laine,1,1,demi-pièce de drap de Laine,,non,1
+Demi pièce de drap de Laine,1,1,demi-pièce de drap de laine,,non,1
 Demi pièce de Guinée,1,1,demi-pièce de Guinée,,non,1
 Demi pièce de Guinée bleuë,1,1,demi-pièce de Guinée bleue,,non,2
 Demi pièce de perpetuane,1,1,demi-pièce de perpétuane,,non,1
@@ -17708,7 +17708,6 @@ Dents ; demorphil,1,1,dents de morphil,,non,108
 Dents ; des norphil,1,1,dents de morphil,,non,108
 Dents ;de morphil,2,2,dents de morphil,,non,108
 Dents ;de vache marine,1,1,dents de vache marine,,non,16
-Dents a Elephant,1,1,dents à éléphant,,non,1
 Dents d' Elephant,1,1,dents d'éléphant,,non,334
 Dents d'Elefan,1,1,dents d'éléphant,,non,334
 Dents d'elefans,1,1,dents d'éléphant,,non,334
@@ -17724,6 +17723,7 @@ Dents d'Elephant,11,11,dents d'éléphant,,non,334
 Dents d'elephant,27,27,dents d'éléphant,,non,334
 Dents d'élephant,5,5,dents d'éléphant,,non,334
 Dents d'éléphant,77,77,dents d'éléphant,,non,334
+Dents a Elephant,1,1,dents d'éléphant,,non,335
 Dents d'éléphant ; entières,4,4,dents d'éléphant entières,,non,4
 Dents d'éléphant ; entières ; des entrepôts,0,0,dents d'éléphant entières des entrepôts,,oui,0
 Dents d'éléphant ; sciées,3,3,dents d'éléphant sciées,,non,4
@@ -18158,8 +18158,8 @@ Drap ; de France,24,24,drap de France,,non,79
 Drap ; de Glates,1,1,drap de Glaster,x,non,4
 Drap ; de L'Ille,1,1,drap de Lille,,non,19
 Drap ; de la Bouille,2,2,drap de la Bouille,x,non,2
-Drap ; de lain,2,2,drap de lain,x,non,2
-Drap ; de laine,103,103,drap de laine,,non,280
+Drap ; de lain,2,2,drap de laine,x,non,282
+Drap ; de laine,103,103,drap de laine,,non,282
 Drap ; de laine ; au ? de soye,0,0,drap de laine au ??? de soie,,oui,0
 Drap ; de laine ; au quart de soye,2,2,drap de laine au quart de soie,,non,3
 Drap ; de laine ; avarié,1,1,drap de laine avarié,,non,1
@@ -18319,7 +18319,7 @@ Drap ; draperie ; fulaine,1,1,drap draperie futaine,,non,8
 Drap ; draperie ; furaine,1,1,drap draperie futaine,,non,8
 Drap ; draperie ; futaine,6,6,drap draperie futaine,,non,8
 Drap ; draperie ; iadia,1,1,drap draperie iadia,x,non,1
-Drap ; draperie ; irtaine,1,1,drap draperie irtaine,x,non,1
+Drap ; draperie ; irtaine,1,1,drap draperie futaine,x,non,9
 Drap ; draperie ; layette,5,5,drap draperie layette,,non,5
 Drap ; draperie ; molton,47,47,drap draperie molleton,,non,47
 Drap ; draperie ; motton,8,8,drap draperie motton,x,non,8
@@ -18545,8 +18545,8 @@ Drap de Louvres,1,1,drap de Louviers,,non,239
 Drap de louvriers,1,1,drap de Louviers,,non,239
 Drap de Maroc,1,1,drap de Maroc,,non,1
 Drap de Mautauban,1,1,drap de Montauban,,non,12
-Drap de Montagne,2,2,drap de mortagne,x,non,7
-Drap de montaigne,1,1,drap de mortagne,x,non,7
+Drap de Montagne,2,2,drap de Mortagne,x,non,7
+Drap de montaigne,1,1,drap de Mortagne,x,non,7
 Drap de Montauban,1,1,drap de Montauban,,non,12
 Drap de Nismes,1,1,drap de Nîmes,,non,1
 Drap de Poitou,1,1,drap du Poitou,,non,1
@@ -18679,7 +18679,7 @@ Draperie ; petite,121,121,draperie petite,,non,438
 Draperie ; petite ; de silezie,1,1,draperie petite de Silésie,,non,1
 Draperie ; petite ; drap ; de castor,1,1,draperie petite drap de castor,,non,1
 Draperie ; petite ; londrin,1,1,draperie petite londrin,,non,1
-Draperie ; petite ; matine,1,1,draperie petite matine,x,non,1
+Draperie ; petite ; matine,1,1,draperie petite ratine,x,non,2
 Draperie ; petite ; silezie,2,2,draperie petite Silésie,,non,11
 Draperie ; petitte,1,1,draperie petite,,non,438
 Draperie ; platine,2,2,draperie platine,x,non,2
@@ -18849,8 +18849,8 @@ Draps ; de lit Toile ; de lin,1,1,drap de lit toile de lin,,non,1
 Draps ; De Louvier,15,15,drap de Louviers,,non,239
 Draps ; de Louvier,1,1,drap de Louviers,,non,239
 Draps ; de Louviers,29,29,drap de Louviers,,non,239
-Draps ; de Montagne,2,2,drap de mortagne,,non,7
-Draps ; de montagne,1,1,drap de mortagne,,non,7
+Draps ; de Montagne,2,2,drap de Mortagne,,non,7
+Draps ; de montagne,1,1,drap de Mortagne,,non,7
 Draps ; de Montauban,1,1,drap de Montauban,,non,12
 Draps ; De Moucu,3,3,drap de Moucu,x,non,3
 Draps ; De Panguede,4,4,drap de Panguede,x,non,4
@@ -19022,7 +19022,7 @@ Draps de Maroc,0,22,drap du Maroc,,non,24
 Draps de Maroc / aune,0,6,drap du Maroc aune,,non,6
 "Draps de Maroc, teints de douzaine",0,1,drap du Maroc teint de douzaine,,non,3
 Draps de Maroc. teints de douzaine,0,2,drap du Maroc teint de douzaine,,non,3
-Draps de montagne,1,1,drap de mortagne,,non,7
+Draps de montagne,1,1,drap de Mortagne,,non,7
 Draps de Pie,0,61,drap de Pie,x,non,61
 Draps de Pie / aune,0,9,drap de Pie aune,x,non,9
 Draps de Seda,1,1,drap de Sedan,,non,224
@@ -19058,7 +19058,7 @@ Draps dvers,1,1,drap divers,,non,114
 Draps ecarlate,2,2,drap écarlate,,non,100
 Draps Elbeuf,36,36,drap Elbeuf,,non,37
 Draps elbeuf,1,1,drap Elbeuf,,non,37
-Draps en draperie petite,1,1,drap en darperie petite,,non,1
+Draps en draperie petite,1,1,drap en draperie petite,,non,1
 Draps et draperie ; divers ; de laine,6,6,drap et draperie divers de laine,,non,6
 Draps et draperies,1,1,drap et draperie,,non,1
 Draps et draperies ; casinier,1,1,drap et draperie casinier,,non,1
@@ -19661,7 +19661,7 @@ Drogues ; gommes ; sandarague,1,1,drogues gomme sandaraque,,non,2
 Drogues ; Gommes ; Sénégal,7,7,drogues gomme Sénégal,x,non,7
 Drogues ; gommes ; thurique,1,1,drogues gomme thurique,,non,1
 Drogues ; gommes diverses,1,1,drogues gomme diverse,,non,7
-Drogues ; gommes; copale,1,1,dorgues gomme copale,,non,1
+Drogues ; gommes; copale,1,1,drogues gomme copale,,non,1
 Drogues ; huile ; de thérébenthine,1,1,drogues huile de térébenthine,,non,4
 Drogues ; huile ; de vitriol,2,2,drogues huile de vitriol,,non,8
 Drogues ; Huile de vitol,2,2,drogues huile de vitriol,,non,8
@@ -19997,7 +19997,7 @@ Drogues ; metalliques,1,1,drogues métalliques,,non,2
 Drogues ; Métalliques ; **,1,1,drogues métalliques ???,,non,8
 Drogues ; Métalliques ; *****,7,7,drogues métalliques ???,,non,8
 Drogues ; Métalliques ; Antimoine,6,6,drogues métalliques antimoine,,non,7
-Drogues ; Métalliques ; Antimoire,1,1,drogues métalliques antimoire,,non,1
+Drogues ; Métalliques ; Antimoine,6,6,drogues métalliques antimoine,,non,8
 Drogues ; Metalliques ; Argent vif,5,5,drogues métalliques argent vif,,non,15
 Drogues ; Métalliques ; Argent vif,8,8,drogues métalliques argent vif,,non,15
 Drogues ; Métalliques ; Arsenic,1,1,drogues métalliques arsenic,,non,4
@@ -20424,7 +20424,7 @@ Drogues herbes,1,1,drogues herbes,,non,1
 Drogues huile de therebentine,3,3,drogues huile de térébenthine,,non,4
 Drogues huile de vitriol,1,1,drogues huile de vitriol,,non,8
 Drogues indigo,4,4,drogues indigo,,non,7
-Drogues licopodes,1,1,drogues licopodes,,non,1
+Drogues licopodes,1,1,drogues lycopodes,,non,1
 Drogues litarge,1,1,drogues litharge,,non,3
 Drogues lytharge,1,1,drogues litharge,,non,3
 Drogues manne,1,1,drogues manne,,non,1
@@ -20782,7 +20782,7 @@ Drogues pour peinture et teinture ; sumac,1,1,drogues pour peintures et teinture
 Drogues pour peinture et teinture ; tartre,1,1,drogues pour peintures et teinture tartre,,non,19
 Drogues pour peinture et teinture ; verdet,1,1,drogues pour peintures et teinture verdet,,non,33
 Drogues pour peinture et teinture ; vermillon,1,1,drogues pour peintures et teinture vermillon,,non,13
-Drogues pour peinture et teinture ; vitriol,1,1,drogues pour peintures et teintture vitriol,,non,1
+Drogues pour peinture et teinture ; vitriol,1,1,drogues pour peintures et teinture vitriol,,non,1
 Drogues pour peinture et teinture alirary,5,5,drogues pour peintures et teinture alizari,,non,5
 Drogues pour peinture et teinture Alquifoux,1,1,drogues pour peintures et teinture alquifoux,,non,15
 Drogues pour peinture et teinture Alun,2,2,drogues pour peintures et teinture alun,,non,39
@@ -21103,21 +21103,21 @@ Eau ; de plombiere,1,1,eau de Plombières,x,non,1
 Eau ; de raisin,18,18,eau de raisin,,non,72
 Eau ; de raisine,46,46,eau de raisin,x,non,72
 Eau ; de raisins,6,6,eau de raisin,,non,72
-Eau ; de raison,1,1,eau de raison,x,non,1
+Eau ; de raison,1,1,eau de raisin,x,non,73
 Eau ; de raze,4,4,eau de raze,,non,9
 Eau ; de resine,1,1,eau de résines,,non,7
 Eau ; de romarin,3,3,eau de romarin,,non,4
 Eau ; de rose,15,15,eau de rose,,non,61
-Eau ; de roze,17,17,eau de roze,x,non,17
+Eau ; de roze,17,17,eau de rose,x,non,17
 Eau ; de sel,1,1,eau de Seltz,,non,2
 Eau ; de Seltz,1,1,eau de Seltz,,non,2
 Eau ; de Selzer,3,3,eau de Seltzer,,non,4
 Eau ; de selzer,1,1,eau de Seltzer,,non,4
 Eau ; de senlaw,11,11,eau de senlaw,x,non,11
 Eau ; de senseo,1,1,eau de senseo,x,non,1
-Eau ; de senten,2,2,eau de senten,x,non,2
 Eau ; de Senteur,1,1,eau de senteur,,non,392
 Eau ; de senteur,238,238,eau de senteur,,non,392
+Eau ; de senten,2,2,eau de senteur,x,non,394
 Eau ; de senteur ; de bergamotte,1,1,eau de senteur de bergamote,,non,1
 Eau ; de senteur ; de citron,1,1,eau de senteur de citron,,non,1
 Eau ; de senteur ; de la Re. d'hongrie,4,4,eau de senteur de la reine de Hongrie,,non,5
@@ -21159,7 +21159,7 @@ Eau ; des barbades,2,2,eau de Barbade,,non,15
 Eau ; des Carmes,15,15,eau des Carmes,,non,25
 Eau ; des carmes,6,6,eau des Carmes,,non,25
 Eau ; des cavernes,4,4,eau des cavernes,x,non,5
-Eau ; des farmes,11,11,eau des farmes,x,non,11
+Eau ; des farmes,11,11,eau des Carmes,x,non,11
 Eau ; distilée,1,1,eau distillée,,non,2
 Eau ; distillée,1,1,eau distillée,,non,2
 Eau ; divine,5,5,eau divine,,non,6
@@ -21235,7 +21235,7 @@ Eau de barbade,1,1,eau de Barbade,,non,15
 Eau de barbades,1,1,eau de Barbade,,non,15
 Eau de bergamottes,1,1,eau de bergamote,,non,3
 Eau de Bristol,1,1,eau de Bristol,,non,6
-Eau de Bristol des prises,1,1,eau de bristol des prises,,non,1
+Eau de Bristol des prises,1,1,eau de Bristol des prises,,non,1
 Eau de bronze,1,1,eau de bronze,x,non,1
 Eau de Bussan,1,1,eau de Bussang,,non,1
 Eau de canelle,3,3,eau de cannelle,,non,4
@@ -21418,7 +21418,7 @@ Eau de vie de Hendaye,0,2,eau-de-vie d'Hendaye,,non,61
 Eau de vie de la Charente,1,1,eau-de-vie de la Charente,,non,1
 Eau de vie de Marennes,3,3,eau-de-vie de Marennes,,non,3
 Eau de vie de Ré,47,47,eau-de-vie de Ré,,non,79
-Eau de vie de Reyne d'Hongrie,1,1,eau-de-vie de Reine de Hongrie,,non,1
+Eau de vie de Reyne d'Hongrie,1,1,eau-de-vie de reine de Hongrie,,non,1
 Eau de vie de Rez,21,21,eau-de-vie de Ré,,non,79
 Eau de vie de rez,7,7,eau-de-vie de Ré,,non,79
 Eau de vie de Réz,3,3,eau-de-vie de Ré,,non,79
@@ -21523,7 +21523,7 @@ Eaux d'odeur et essences diverses,2,2,eau d'odeur et essence diverse,,non,2
 Eaux d'odeurs diverses,4,4,eau d'odeur diverse,,non,18
 Eaux de fleur d'orange,3,3,eau de fleurs d'orange,,non,517
 Eaux de Grain,1,1,eau de grains,,non,1
-Eaux de la reine d'hongrie,1,1,eau de la Reine de Hongrie,,non,1
+Eaux de la reine d'hongrie,1,1,eau de la reine de Hongrie,,non,1
 Eaux de liqueurs,1,1,eau de liqueur,,non,1
 Eaux de melisse,1,1,eau de mélisse,,non,172
 Eaux de senteur,2,2,eau de senteur,,non,392
@@ -21732,7 +21732,7 @@ Ecorce ; de quinquina,17,17,écorce de quinquina,,non,58
 Ecorce ; de tilleul,4,4,écorce de tilleul,,non,52
 Ecorce ; en poussière ; de pin,0,0,écorce en poussière de pin,,oui,0
 Ecorce ; en tant ; à tanner,0,0,écorce en tan à tanner,,oui,0
-Ecorce ;de Bois ; ;de Fer,1,1,écorce de bois de Fer,,non,1
+Ecorce ;de Bois ; ;de Fer,1,1,écorce de bois de fer,,non,1
 écorce d' arbre,0,2,écorce d'arbre,,non,45
 Ecorce d'arbre,34,34,écorce d'arbre,,non,45
 Ecorce d'arbre de gayac,1,1,écorce d'arbre de gaïac,,non,1
@@ -21796,7 +21796,7 @@ Ecorces ; d'oranges,10,10,écorce d'orange,,non,108
 Ecorces ; d'oranges et de citrons,1,1,écorce d'orange et de citron,,non,1
 Ecorces ; de bois,4,4,écorce de bois,,non,15
 Ecorces ; de cacao,6,6,écorce de cacao,,non,34
-Ecorces ; de caco,1,1,écorce de caco,,non,1
+Ecorces ; de caco,1,1,écorce de cacao,,non,35
 Ecorces ; de cè?,1,1,écorce de cè???,,non,1
 Ecorces ; de cèdre,1,1,écorce de cèdre,,non,2
 Ecorces ; de chanvre,4,4,écorce de chanvre,,non,4
@@ -22243,7 +22243,7 @@ Epicerie ; huile d'olive,5,5,épicerie huile d'olive,,non,11
 Epicerie ; huile de lin,5,5,épicerie huile de lin,,non,5
 Epicerie ; macis,2,2,épicerie macis,x,non,2
 Epicerie ; muscade,10,10,épicerie muscade,,non,23
-Epicerie ; muscade.,1,1,épicerie muscade.,,non,1
+Epicerie ; muscade.,1,1,épicerie muscade,,non,24
 Epicerie ; noix ; muscade,2,2,épicerie noix muscade,,non,6
 Epicerie ; noix ; muscades,2,2,épicerie noix muscade,,non,6
 Epicerie ; piment,15,15,épicerie piment,,non,24
@@ -22251,7 +22251,7 @@ Epicerie ; piment en grain,5,5,épicerie piment en grains,,non,5
 Epicerie ; poivre,37,37,épicerie poivre,,non,66
 Epicerie ; poivre ; blanc,1,1,épicerie poivre blanc,,non,1
 Epicerie ; poivre ; brun,2,2,épicerie poivre brun,,non,2
-Epicerie ; poivre ; dit maniquette,2,2,épicerie poivre dit maniquette,x,non,2
+Epicerie ; poivre ; dit maniquette,2,2,épicerie poivre dit maniguette,x,non,2
 Epicerie ; poivre ; en grain,2,2,épicerie poivre en grains,,non,7
 Epicerie ; poivre ; en grains,1,1,épicerie poivre en grains,,non,7
 Epicerie ; poivre ; girofle,1,1,épicerie poivre girofle,x,non,1
@@ -22429,7 +22429,7 @@ Ergot ; de caret,1,1,ergots de caret,x,non,1
 Ergots ; de beuf,6,6,ergots de bœuf,x,non,14
 Ergots ; de bœuf,1,1,ergots de bœuf,x,non,14
 Ergots de beuf,4,4,ergots de bœuf,x,non,14
-Ernail,1,1,érnail,,non,1
+Ernail,1,1,émail,,non,68
 Eroffe or et argent,1,1,étoffe or et argent,,non,190
 Eroffes de laine,1,1,étoffe de laine,,non,405
 Esayolle,1,1,escayolles,,non,380
@@ -22636,7 +22636,7 @@ Esprit ; de Coclearia,1,1,esprit de coclearia,,non,10
 Esprit ; de corne de cerf,1,1,esprit de corne de cerf,,non,3
 Esprit ; de cornes de cerf,2,2,esprit de corne de cerf,,non,3
 Esprit ; de coton,1,1,esprit de coton,,non,1
-Esprit ; de fil,1,1,esprit de fil,,non,1
+Esprit ; de fil,1,1,esprit de sel,,non,12
 Esprit ; de fl. D'orange,1,1,esprit de fleurs d'orange,,non,9
 Esprit ; de fleur d'orange,4,4,esprit de fleurs d'orange,,non,9
 Esprit ; de lavande,1,1,esprit de lavande,,non,3
@@ -22676,7 +22676,7 @@ Esprit de fleur d'orange,3,3,esprit de fleurs d'orange,,non,9
 Esprit de fleur d'oranges,1,1,esprit de fleurs d'orange,,non,9
 Esprit de Lavande,2,2,esprit de lavande,,non,3
 Esprit de limon,4,4,esprit de limon,,non,4
-Esprit de mirthe,1,1,esprit de myrthe,,non,1
+Esprit de mirthe,1,1,esprit de myrrhe,,non,1
 Esprit de Nitre,2,2,esprit de nitre,,non,12
 Esprit de nitre,2,2,esprit de nitre,,non,12
 Esprit de romain,1,1,esprit de romarin,,non,4
@@ -22987,7 +22987,7 @@ Etamine ; d'Amiens,4,4,étamine d'Amiens,,non,14
 Etamine ; d'amiens,3,3,étamine d'Amiens,,non,14
 Etamine ; d'Auvergne,4,4,étamine d'Auvergne,,non,17
 Etamine ; d'auvergne,3,3,étamine d'Auvergne,,non,17
-Etamine ; de Acims,0,0,étamine de Acims,x,oui,0
+Etamine ; de Acims,0,0,étamine de Reims,x,oui,229
 Etamine ; de lain,1,1,étamine de laine,,non,665
 Etamine ; de laine,315,315,étamine de laine,,non,665
 Etamine ; de Mans,4,4,étamine du Mans,,non,91
@@ -23184,7 +23184,7 @@ Etoffe ; de laine ; ditte bayette,1,1,étoffe de laine dite bayette,,non,1
 Etoffe ; de laine ; diverse,4,4,étoffe de laine diverse,,non,86
 Etoffe ; de laine ; diverses,6,6,étoffe de laine diverse,,non,86
 Etoffe ; de laine ; en molton ; imprimés,1,1,étoffe de laine en molleton imprimé,,non,1
-Etoffe ; de laine ; en sarain,1,1,étoffe de laine en sarain,x,non,1
+Etoffe ; de laine ; en sarain,1,1,étoffe de laine en satin,x,non,2
 Etoffe ; de laine ; en serge ; Blicourt,1,1,étoffe de laine en serge Blicourt,,non,2
 Etoffe ; de laine ; etamine,5,5,étoffe de laine étamine,,non,54
 Etoffe ; de laine ; Maroc,2,2,étoffe de laine Maroc,,non,21
@@ -23335,7 +23335,7 @@ Etoffe ; mélangée ; de soye,7,7,étoffe mélangée de soie,,non,55
 Etoffe ; mélangée ; diverse,1,1,étoffe mélangée diverse,,non,6
 Etoffe ; melée ; à peu de soie,10,10,étoffe mêlée à peu de soie,,non,38
 Etoffe ; mêlée ; à peu de soye,12,12,étoffe mêlée à peu de soie,,non,38
-Etoffe ; melée ; au 1/4 de soie,14,14,étoffe melée au quart de soie,,non,14
+Etoffe ; melée ; au 1/4 de soie,14,14,étoffe mêlée au quart de soie,,non,14
 Etoffe ; mêlée ; au quart,10,10,étoffe mêlée au quart,,non,20
 Etoffe ; melée ; mi soie,9,9,étoffe mêlée mi soie,,non,40
 Etoffe ; mêlée ; mi soye,9,9,étoffe mêlée mi soie,,non,40
@@ -24772,7 +24772,7 @@ Eventails ; taffetas,1,1,éventails taffetas,,non,1
 Eventails a batons d'yvoires,1,1,éventails à bâtons d'ivoire,,non,1
 Eventails communs,10,10,éventails communs,,non,123
 Eventails comûns,1,1,éventails communs,,non,123
-Eventails d'écaille yvoire et nacre,1,1,éventails d'écaille ivore et nacre,,non,1
+Eventails d'écaille yvoire et nacre,1,1,éventails d'écaille ivoire et nacre,,non,1
 Eventails d'ivoire,3,3,éventails d'ivoire,,non,22
 Eventails d'yvoire,6,6,éventails d'ivoire,,non,22
 "Eventails d'yvoire, nacre et ecaille",1,1,éventails d'ivoire nacre et écaille,,non,9
@@ -24953,7 +24953,7 @@ Faryence,0,0,faïence,,oui,2240
 Fascines de bois,0,2,fascines de bois,x,non,2
 Fasoche,0,0,fasoche,x,oui,0
 Fasseaux,1,1,faisceaux,,non,1
-Fassines d'orme,1,1,fassines d'orme,x,non,1
+Fassines d'orme,1,1,fascines d'orme,x,non,1
 Fatailles vuider,1,1,futailles vides,,non,310
 Fauce,1,1,faux,,non,50
 Fauciles,2,2,faucilles,,non,48
@@ -26213,9 +26213,9 @@ Fers ; ouvré en ferrements,4,4,fer ouvré en ferrements,,non,4
 Fers ; ouvrés ; divers,2,2,fer ouvré divers,,non,49
 Fers ; Vieux,7,7,fer vieux,,non,479
 Fers ; vieux,4,4,fer vieux,,non,479
-Fers à cheval,1,1,fe à cheval,,non,1
+Fers à cheval,1,1,fer à cheval,,non,2
 Fers à coeffures,0,4,fer à coiffures,,non,4
-Fers a lisser,1,1,fer à cheval,,non,1
+Fers a lisser,1,1,fer à cheval,,non,2
 Fers a negre,3,3,fer à nègre,,non,24
 Fers a negres,1,1,fer à nègre,,non,24
 Fers a repasser,4,4,fer à repasser,,non,16
@@ -26469,8 +26469,8 @@ Fil ; à brocher,1,1,fil à brocher,,non,1
 Fil ; à broder,5,5,fil à broder,,non,9
 Fil ; a carder,5,5,fil à carder,,non,13
 Fil ; à carder,1,1,fil à carder,,non,13
-Fil ; a cardes,1,1,fil à cardes,,non,2
-Fil ; à cardes,1,1,fil à cardes,,non,2
+Fil ; a cardes,1,1,fil à carder,,non,2
+Fil ; à cardes,1,1,fil à carder,,non,2
 Fil ; a cordonnier,2,2,fil à cordonnier,,non,15
 Fil ; à cordonnier,4,4,fil à cordonnier,,non,15
 Fil ; à cordonniers,1,1,fil à cordonnier,,non,15
@@ -26637,12 +26637,12 @@ Fil ; de Cotton,1,1,fil de coton,,non,156
 Fil ; de couleur,3,3,fil de couleurs,,non,3
 Fil ; de crin,1,1,fil de crin,,non,1
 Fil ; de fer,298,298,fil de fer,,non,841
-Fil ; de fer ; à carde,1,1,fil de fer à cardes,,non,8
+Fil ; de fer ; à carde,1,1,fil de fer à carder,,non,8
 Fil ; de fer ; a carder,9,9,fil de fer à carder,,non,40
 Fil ; de fer ; à carder,1,1,fil de fer à carder,,non,40
-Fil ; de fer ; a cardes,1,1,fil de fer à cardes,,non,8
-Fil ; de fer ; à cardes,2,2,fil de fer à cardes,,non,8
-Fil ; de fer ; a cordes,1,1,fil de fer à cardes,,non,8
+Fil ; de fer ; a cardes,1,1,fil de fer à carder,,non,8
+Fil ; de fer ; à cardes,2,2,fil de fer à carder,,non,8
+Fil ; de fer ; a cordes,1,1,fil de fer à carder,,non,8
 Fil ; de fer ; assorti,12,12,fil de fer assorti,,non,61
 Fil ; de fer ; assortis,6,6,fil de fer assorti,,non,61
 Fil ; de fer ; assorty,3,3,fil de fer assorti,,non,61
@@ -26655,7 +26655,7 @@ Fil ; de fer ; passeperle,5,5,fil de fer passe perles,,non,15
 Fil ; de fer ; passeperles,1,1,fil de fer passe perles,,non,15
 Fil ; de fer ; passepoiles,1,1,fil de fer passepoil,x,non,1
 Fil ; de fer a carder,1,1,fil de fer à carder,,non,40
-Fil ; de fer a cordes,1,1,fil de fer à cardes,,non,8
+Fil ; de fer a cordes,1,1,fil de fer à carder,,non,8
 Fil ; de fer assorti,1,1,fil de fer assorti,,non,61
 Fil ; de fer gros,1,1,fil de fer gros,,non,41
 Fil ; de fer passeperle,1,1,fil de fer passe perles,,non,15
@@ -26810,7 +26810,7 @@ Fil ; tord,6,6,fil tors,,non,8
 Fil a brin marain,1,1,fil à brin marin,,non,1
 Fil a broder,3,3,fil à broder,,non,9
 Fil à broder,1,1,fil à broder,,non,9
-Fil a brods,1,1,fil à brods,x,non,1
+Fil a brods,1,1,fil à broder,x,non,10
 Fil a cable,3,3,fil à câble,,non,3
 Fil a carder,2,2,fil à carder,,non,13
 Fil a corder,4,4,fil à carder,,non,13
@@ -26871,7 +26871,7 @@ Fil à retz,1,1,fil à rets,x,non,32
 Fil a Rez,2,2,fil à rets,x,non,32
 Fil a Réz,1,1,fil à rets,x,non,32
 Fil à rez,2,2,fil à rets,x,non,32
-Fil a Rouer,1,1,fil à rouer,,non,1
+Fil a Rouer,1,1,fil à rouet,,non,1
 Fil a sardinaux,2,2,fil à sardineaux,,non,2
 Fil a seine,3,3,fil à sennes,,non,45
 Fil à Seine,1,1,fil à sennes,,non,45
@@ -27032,14 +27032,14 @@ Fil de couture,1,1,fil de couture,,non,1
 Fil de fenne,2,2,fil de sennes,,non,4
 Fil de Fer,45,45,fil de fer,,non,841
 Fil de fer,373,493,fil de fer,,non,841
-Fil de fer ; à cardes,1,1,fil de fer à cardes,,non,8
+Fil de fer ; à cardes,1,1,fil de fer à carder,,non,8
 Fil de fer ; assorti,1,1,fil de fer assorti,,non,61
 Fil de fer ; divers,13,13,fil de fer divers,,non,35
 Fil de fer ; gros,1,1,fil de fer gros,,non,41
 Fil de fer ; passe perle,1,1,fil de fer passe perle,,non,25
 Fil de fer a carder,1,1,fil de fer à carder,,non,40
 Fil de fer à carder,1,1,fil de fer à carder,,non,40
-Fil de fer à cardes,1,1,fil de fer à cardes,,non,8
+Fil de fer à cardes,1,1,fil de fer à carder,,non,8
 Fil de fer à cardre,1,1,fil de fer à carder,x,non,40
 Fil de fer a corder,10,10,fil de fer à carder,,non,40
 Fil de fer à corder,10,10,fil de fer à carder,,non,40
@@ -27450,7 +27450,7 @@ fils de voile,0,1,fil à voile,,non,419
 Fils divers,7,7,fil divers,,non,24
 Fils divers de lin de chanvre,2,2,fil divers de lin de chanvre,,non,2
 fils du capitaine,0,1,fils du capitaine,,non,1
-Fin ordinaire,1,1,fin ordinaire,,non,1
+Fin ordinaire,1,1,vin ordinaire,,non,1
 Fine,1,1,fine,,non,1
 Fine fleur de farine,0,1,fine fleur de farine,,non,1
 Finetes,1,1,finette,,non,5
@@ -27621,11 +27621,11 @@ Fleur de muscade,8,8,fleurs de muscade,,non,25
 Fleur de pin,0,4,fleurs de pin,,non,4
 Fleur de romarin,1,1,fleurs de romarin,,non,9
 Fleur de roze,2,2,fleurs de rose,,non,5
-Fleur de souffle,1,1,fleurs de souffle,,non,1
 Fleur de Souffre,19,19,fleurs de soufre,,non,193
 Fleur de souffre,48,48,fleurs de soufre,,non,193
 Fleur de soufre,4,4,fleurs de soufre,,non,193
 Fleur de souphre,0,5,fleurs de soufre,,non,193
+Fleur de souffle,1,1,fleurs de soufre,,non,194
 Fleur de verre,1,1,fleurs de verre,,non,2
 Fleur de violette,15,15,fleurs de violette,,non,102
 Fleure,1,1,fleurs,,non,2
@@ -29537,7 +29537,7 @@ Ganvette A faire des ancres,1,1,ganvette à faire des ancres,x,non,1
 Garac,2,2,garas,x,non,80
 Garad Bleu,1,1,garade bleue,x,non,2
 Garade Bleue,1,1,garade bleue,x,non,2
-Garage,0,0,garage,x,oui,0
+Garage,0,0,garance,x,oui,1100
 Garan,3,3,garance,,non,1100
 Garance,962,962,garance,,non,1100
 Garance ; billon,14,14,garance billons,,non,36
@@ -30382,8 +30382,8 @@ Gomme d'amendier,1,1,gomme d'amandier,,non,62
 Gomme d'Arabiques,1,1,gomme d'arabique,,non,1
 Gomme d'elemy,1,1,gomme d'élémi,,non,2
 Gomme d'Eleny,1,1,gomme d'élémi,,non,2
-Gomme de Barbarie,16,16,gomme de barbarie,,non,33
-Gomme de barbarie,17,17,gomme de barbarie,,non,33
+Gomme de Barbarie,16,16,gomme de Barbarie,,non,33
+Gomme de barbarie,17,17,gomme de Barbarie,,non,33
 Gomme de Cedre,1,1,gomme de cèdre,,non,29
 Gomme de cedre,11,11,gomme de cèdre,,non,29
 Gomme de Cèdre,2,2,gomme de cèdre,,non,29
@@ -30394,7 +30394,7 @@ Gomme de copahu,1,1,gomme de Copahu,,non,1
 Gomme de dragon,1,1,gomme de dragon,,non,1
 Gomme de Gayac,5,5,gomme de Gaillac,,non,32
 Gomme de gayac,25,25,gomme de Gaillac,,non,32
-Gomme de giette,1,1,gomme de giette,x,non,1
+Gomme de giette,1,1,gomme de gutte,x,non,2
 Gomme de pays,5,5,gomme de pays,,non,6
 Gomme de sandarac,5,5,gomme de sandaraque,,non,6
 Gomme de Senegal,29,29,gomme du Sénégal,,non,312
@@ -30590,7 +30590,7 @@ Grabeau ; de gomme,10,10,grabeau de gomme,,non,19
 Grabeau ; de jalap,1,1,grabeau de jalap,,non,1
 Grabeau ; de mirrbe,1,1,grabeau de myrrhe,,non,20
 Grabeau ; de mirrhe,4,4,grabeau de myrrhe,,non,20
-Grabeau ; de mirthe,2,2,grabeau de myrthe,x,non,4
+Grabeau ; de mirthe,2,2,grabeau de myrrhe,x,non,4
 Grabeau ; de poivre,11,11,grabeau de poivre,,non,37
 Grabeau ; de quinquina,2,2,grabeau de quinquina,,non,3
 Grabeau ; de sel armoniac,2,2,grabeau de sel ammoniac,,non,9
@@ -30629,8 +30629,8 @@ Grabeau de mioche,1,1,grabeau de mioche,,non,1
 Grabeau de mirhe,1,1,grabeau de myrrhe,,non,20
 Grabeau de mirre,1,1,grabeau de myrrhe,,non,20
 Grabeau de mirrhe,8,8,grabeau de myrrhe,,non,20
-Grabeau de Mirthe,1,1,grabeau de myrthe,,non,4
-Grabeau de mirthre,1,1,grabeau de myrthe,x,non,4
+Grabeau de Mirthe,1,1,grabeau de myrrhe,,non,4
+Grabeau de mirthre,1,1,grabeau de myrrhe,x,non,4
 Grabeau de poivre,26,26,grabeau de poivre,,non,37
 Grabeau de quinquina,1,1,grabeau de quinquina,,non,3
 grabeau de ris,0,1,grabeau de riz,,non,1
@@ -30668,7 +30668,7 @@ Graine ; à foin,1,1,graine à foin,,non,1
 Graine ; alkerme,1,1,graine alkermès,,non,1
 Graine ; blanche,1,1,graine blanche,,non,2
 Graine ; d'accatia,1,1,graine d'acacia,,non,1
-Graine ; d'alipiste,1,1,graine d'alipiste,,non,1
+Graine ; d'alipiste,1,1,graine d'alpiste,,non,25
 Graine ; d'alKerme,2,2,graine d'alkermès,,non,20
 Graine ; d'alkerme,3,3,graine d'alkermès,,non,20
 Graine ; d'alkerne,1,1,graine d'alkermès,,non,20
@@ -31569,7 +31569,7 @@ Graisses diverses,5,5,graisse diverse,,non,6
 Graisses douce de cochon,1,1,graisse douce de cochon,,non,1
 Graisses; De cochon,2,2,graisse de cochon,,non,7
 Graisses; Diverses,1,1,graisse diverse,,non,6
-Grame de Bois de campesche,1,1,grame de bois de Campêche,x,non,1
+Grame de Bois de campesche,1,1,graine de bois de Campêche,x,non,1
 Granats de corail,1,1,granats de corail,,non,1
 Grandes perches dit Juffers,0,51,grandes perches dites juffers,x,non,51
 Granille ; de cachenille,5,5,granille de cochenille,x,non,44
@@ -31611,7 +31611,7 @@ Gravures noires ou coloriée,1,1,gravures noires ou coloriées,,non,6
 Gravures noires ou coloriées,5,5,gravures noires ou coloriées,,non,6
 Gray,0,0,grenailles de C ?,,oui,0
 gray,0,1,grès,,non,30
-Gray gras,1,1,grai gras,x,non,1
+Gray gras,1,1,brai gras,x,non,1
 Gray rouge,1,1,grai rouge,x,non,1
 Gré,1,1,grès,x,non,30
 Gré en pavé,3,3,grès en pavé,,non,3
@@ -32359,7 +32359,7 @@ Hebichets de fil de fer,1,1,hebichets de fil de fer,x,non,1
 Helateas,1,1,helateas,,non,2
 Helatsas,1,1,helateas,,non,2
 Hemitacortum,2,2,hemitacortum,,non,2
-Hemodatte,1,1,hermotatte,,non,3
+Hemodatte,1,1,hermodacte,,non,3
 Herbage,9,9,herbage,,non,83
 Herbages,73,73,herbage,,non,83
 herbages,0,1,herbage,,non,83
@@ -32475,12 +32475,12 @@ Hermine,1,36,hermine,,non,37
 Herminelles,1,1,herminettes,x,non,2
 Hermines,1,1,hermine,,non,37
 Herminettes,1,1,herminettes,,non,2
-Hermodace,1,1,hermodatte,x,non,52
-Hermodacles,0,3,hermodatte,x,non,52
-Hermodate,11,11,hermodatte,x,non,52
-Hermodates,10,10,hermodatte,x,non,52
-Hermodatte,9,9,hermodatte,x,non,52
-Hermodattes,18,18,hermodatte,x,non,52
+Hermodace,1,1,hermodacte,x,non,52
+Hermodacles,0,3,hermodacte,x,non,52
+Hermodate,11,11,hermodacte,x,non,52
+Hermodates,10,10,hermodacte,x,non,52
+Hermodatte,9,9,hermodacte,x,non,52
+Hermodattes,18,18,hermodacte,x,non,52
 Herse,1,1,herse,,non,1
 Hesses et hirondelles,1,1,hesses et hirondelles,x,non,1
 Hidromel,9,117,hydromel,,non,123
@@ -32653,8 +32653,8 @@ Horloges en bois,1,1,horloge en bois,,non,1
 "Horloges, pendules et reveils",0,66,horloge pendules et réveils,,non,259
 Horloges. pendules et reveils,0,193,horloge pendules et réveils,,non,259
 Horlorgerie,1,1,horlogerie,,non,779
-Hormodates,1,1,hermotatte,,non,3
-Hormodattes,1,1,hermotatte,,non,3
+Hormodates,1,1,hermodacte,,non,3
+Hormodattes,1,1,hermodacte,,non,3
 Hornois de cheval,1,1,harnais de cheval,,non,1
 Horologerie,1,1,horlogerie,,non,779
 Hosles d'ojeo,1,1,hôtes d'osier,x,non,4
@@ -33517,7 +33517,7 @@ Impériale,0,1,impériale,,non,7
 Imperiale / aune,0,2,impériale aune,,non,2
 Imperialle,1,1,impériale,,non,7
 Imprimerie,0,1,imprimerie,,non,1
-In Champagne,0,0,vin Champagne,,oui,73
+In Champagne,0,0,vin champagne,,oui,73
 Inde,6,6,inde,,non,6
 Inde ; fine,13,13,inde fine,,non,28
 Inde ; flottante,3,3,inde flottante,,non,15
@@ -35035,7 +35035,7 @@ Lapis ; lazule,1,1,lapis lazuli,,non,3
 Lapis ; lazuli,1,1,lapis lazuli,,non,3
 Lapis lasuli,1,1,lapis lazuli,,non,3
 Lapis lazuli,0,0,lapis lazuli,,oui,3
-Lapis lazuly,3,3,lapis lazuly,,non,3
+Lapis lazuly,3,3,lapis lazuli,,non,3
 Laque,4,4,laque,,non,10
 Laque ; naturelle,7,7,laque naturelle,,non,7
 Laque ; plate,1,1,laque plate,,non,160
@@ -35428,7 +35428,7 @@ Licol,1,1,licols,,non,3
 Licols,2,2,licols,,non,3
 Licols de cuirs,1,1,licols de cuirs,,non,1
 Licols en sangles,1,1,licols en sangles,,non,1
-Licopodes,1,1,licopodes,x,non,1
+Licopodes,1,1,lycopodes,x,non,1
 Lie ; de vin,5,5,lie de vin,,non,124
 Lie d'huille,1,1,lie d'huile,,non,1
 Lie de bierre,0,2,lie de bière,,non,2
@@ -36256,7 +36256,7 @@ Madriers de bois d'acajou,3,3,madriers de bois d'acajou,,non,12
 Madriers de bois d'acajou de 9 à 10 pieds,1,1,madriers de bois d'acajou de 9 à 10 pieds,,non,1
 Madriers de bois d'acajou de 9 pieds,1,1,madriers de bois d'acajou de 9 pieds,,non,1
 Madriers de bois dacajou de 12 pieds,1,1,madriers de bois d'acajou de 12 pieds,,non,1
-Madriers de bois de cayenne,1,1,madriers de bois de cayenne,,non,1
+Madriers de bois de cayenne,1,1,madriers de bois de Cayenne,,non,1
 Madriers de bois de chêne,1,1,madriers de bois de chêne,,non,1
 Madriers de bois de machemelle,1,1,madriers de bois de machemillier,,non,1
 Madriers de cèdre de 13 à 14 pieds,1,1,madriers de cèdre de 13 à 14 pieds,,non,1
@@ -36287,7 +36287,7 @@ Maganipau,1,1,neganepeau,,non,173
 Magnol,1,1,magnol,x,non,1
 Magots,1,1,magots,,non,1
 Maguet,1,1,maquet,x,non,1
-Mahalep,1,1,mahalep,x,non,1
+Mahalep,1,1,mahaleb,x,non,1
 Mahis,1,1,maïs,,non,42
 Mahis [Maïs],0,1,maïs,,non,42
 Mahy [maïs?],0,0,maïs,,oui,42
@@ -36542,9 +36542,9 @@ Manicot,1,1,manicot,x,non,1
 Maniguette,10,10,maniguette,x,non,10
 Manille,3,3,manille,,non,4
 Manilles,1,1,manille,,non,4
-Maniquelle,4,4,maniquette,x,non,79
-Maniquette,33,69,maniquette,x,non,79
-Maniquettes,5,5,maniquette,x,non,79
+Maniquelle,4,4,maniguette,x,non,79
+Maniquette,33,69,maniguette,x,non,79
+Maniquettes,5,5,maniguette,x,non,79
 Manivelles,1,1,manivelles,,non,1
 Manivelles ; de fer,1,1,manivelles de fer,,non,1
 Manne,503,613,manne,,non,934
@@ -36563,7 +36563,7 @@ mannne,0,1,manne,,non,934
 Manœuvre en grellin,1,1,manœuvre en grelin,,non,1
 Manoudis,1,1,manoudis,x,non,1
 Manouf,1,1,manouf,x,non,1
-Manquette,1,1,maniquette,x,non,79
+Manquette,1,1,maniguette,x,non,79
 Mansicot,1,1,mansicot,x,non,2
 Mansonque assara,1,1,mansonque assara,,non,1
 Mansonque brodé,1,1,mansonque brodé,,non,1
@@ -36852,7 +36852,7 @@ Marchandises de Indes : Objets divers en petits articles,1,1,marchandises des In
 Marchandises de l' Inde,0,1,marchandises des Indes,,non,7
 Marchandises de l' inde,0,1,marchandises des Indes,,non,7
 Marchandises de l'Inde,1,1,marchandises de l'Inde,,non,1
-Marchandises de la compagnie des Indes,1,1,marchandises de la compagnie des Indes,,non,1
+Marchandises de la compagnie des Indes,1,1,marchandises de la Compagnie des Indes,,non,1
 marchandises de la foire Beaucaire,0,4,marchandises de la foire de Beaucaire,,non,79
 Marchandises de la Foire de Beaucaire,0,1,marchandises de la foire de Beaucaire,,non,79
 Marchandises de la foire de Beaucaire,0,40,marchandises de la foire de Beaucaire,,non,79
@@ -37102,7 +37102,7 @@ Marteaux de forge,0,3,marteaux de forge,,non,3
 Martinets a tonnelier,1,1,martinets à tonnelier,,non,1
 Martreaux de 30 à 50 pieds,1,1,mâtereaux de 30 à 50 pieds,,non,1
 Martreaux de 4 à 50 pieds,0,0,mâtereaux de 4 à 50 pieds,,oui,0
-Martreaux de 4 à 58 pieds,1,1,,,non,1
+Martreaux de 4 à 58 pieds,1,1,mâtereaux de 4 à 58 pieds,,non,1
 Mas de Navire,1,1,mâts de navire,,non,41
 Masicot,15,15,massicot,x,non,47
 Masicots,1,1,massicot,x,non,47
@@ -37857,7 +37857,7 @@ Mazamet,2,2,Mazamet,x,non,5
 Mazanet,1,1,Mazamet,,non,5
 Mazarnes,2,2,Mazamet,x,non,5
 Mazon,0,0,mazon,x,oui,0
-Mazulipatan,1,1,Masulipatan,,non,1
+Mazulipatan,1,1,masulipatan,,non,1
 Méatériaux pour la rade,0,0,matériaux pour la rade,,oui,14
 Mecaneasse,1,1,nicaneas,,non,191
 Mecerie,2,2,mercerie,,non,3280
@@ -38499,7 +38499,7 @@ Merrin a pipe,0,0,merrains à pipes,,oui,22
 Merrin a pipe en douelles,1,1,merrains à pipes en douelles,,non,174
 merrins,0,2,merrains,,non,101
 Merrrain ; foncailles,1,1,merrains fonçaille,,non,78
-Merterie,1,1,merterie,,non,1
+Merterie,1,1,mercerie,,non,1
 Mertuche,1,1,merluche,,non,96
 Merurie grosiere,1,1,mercerie grossière,x,non,62
 Merveillon,1,1,mereveillon,,non,20
@@ -39053,7 +39053,7 @@ Mirrge,1,1,myrrhe,,non,90
 Mirrhe,65,65,myrrhe,,non,90
 Mirrhe en larmes,1,1,myrrhe en larmes,,non,1
 Mirroirs,1,1,miroirs,,non,204
-Mirthe,28,28,myrthe,x,non,28
+Mirthe,28,28,myrrhe,x,non,28
 Mistelle,2,2,mistelle,,non,2
 Mistre,0,0,mistre,,oui,0
 mistule,0,1,mistule,,non,16
@@ -39445,8 +39445,8 @@ Mouchoir de toiles cholet,1,1,mouchoirs de toile Cholet,x,non,42
 Mouchoir des Indes,2,2,mouchoirs des Indes,,non,218
 Mouchoir fil et coton,5,5,mouchoirs fil et coton,,non,166
 Mouchoir Indienne,1,1,mouchoirs indienne,,non,5
-Mouchoir Masulipatan,0,1,mouchoirs Masulipatan,,non,38
-Mouchoir masulipatan,0,1,mouchoirs Masulipatan,,non,38
+Mouchoir Masulipatan,0,1,mouchoirs masulipatan,,non,38
+Mouchoir masulipatan,0,1,mouchoirs masulipatan,,non,38
 Mouchoire,1,1,mouchoirs,,non,142
 Mouchoire d'Hollande,1,1,mouchoirs de Hollande,,non,2
 Mouchoire de fil,1,1,mouchoirs de fil,,non,372
@@ -39758,7 +39758,7 @@ Mouchoirs de gaze,32,32,mouchoirs de gaze,,non,59
 Mouchoirs de gaze grands,1,1,mouchoirs de gaze grands,,non,1
 Mouchoirs de isles,1,1,mouchoirs des Îles,,non,1
 Mouchoirs de kinfin,1,1,mouchoirs de kinfin,x,non,1
-Mouchoirs de la compagnie,1,1,mouchoirs de la compagnie,,non,1
+Mouchoirs de la compagnie,1,1,mouchoirs de la Compagnie,,non,1
 Mouchoirs de laine,1,1,mouchoirs de laine,,non,2
 Mouchoirs de laton,1,1,mouchoirs de laiton,,non,1
 Mouchoirs de Laval,1,1,mouchoirs de Laval,,non,1
@@ -39887,12 +39887,12 @@ Mouchoirs Guingan,1,1,mouchoirs guingans,,non,2
 Mouchoirs imprimés,2,2,mouchoirs imprimés,,non,3
 Mouchoirs indienne,4,4,mouchoirs indienne,,non,5
 Mouchoirs limon,2,2,mouchoirs linon,x,non,2
-Mouchoirs majutipatan,1,1,mouchoirs Masulipatan,,non,38
-Mouchoirs masulipatan,4,4,mouchoirs Masulipatan,,non,38
-Mouchoirs Mazulipatan,3,3,mouchoirs Masulipatan,,non,38
-Mouchoirs mazulipatan,25,25,mouchoirs Masulipatan,,non,38
-Mouchoirs mazulipatans,1,1,mouchoirs Masulipatan,,non,38
-Mouchoirs mazutipatan,1,1,mouchoirs Masulipatan,,non,38
+Mouchoirs majutipatan,1,1,mouchoirs masulipatan,,non,38
+Mouchoirs masulipatan,4,4,mouchoirs masulipatan,,non,38
+Mouchoirs Mazulipatan,3,3,mouchoirs masulipatan,,non,38
+Mouchoirs mazulipatan,25,25,mouchoirs masulipatan,,non,38
+Mouchoirs mazulipatans,1,1,mouchoirs masulipatan,,non,38
+Mouchoirs mazutipatan,1,1,mouchoirs masulipatan,,non,38
 Mouchoirs mousseline,1,1,mouchoirs de mousseline,,non,28
 "Mouchoirs Mousselines, et toiles de coton",0,1,mouchoirs mousseline et toile de coton,,non,42
 Mouchoirs ordinaires,1,1,mouchoirs ordinaires,,non,1
@@ -39922,7 +39922,7 @@ Mouchoirs tranquebas,1,1,mouchoirs tranquebas,,non,2
 "Mouchoirs, mousselines et toiles de coton",0,10,mouchoirs mousseline et toile de coton,,non,42
 "Mouchoirs, Mousselines, et toiles de coton",0,27,mouchoirs mousseline et toile de coton,,non,42
 Mouchoirs; peints,1,1,mouchoirs peints,,non,91
-Mouchoirsde Masulipatan,1,1,mouchoirs Masulipatan,,non,38
+Mouchoirsde Masulipatan,1,1,mouchoirs masulipatan,,non,38
 "MouchoirsMousselines, et toiles de coton",0,3,mouchoirs mousseline et toile de coton,,non,42
 Mouchois ; de Masulipatan,1,1,mouchoirs de Masulipatan,,non,19
 Mouchois divers,6,6,mouchoirs divers,,non,114
@@ -39951,8 +39951,8 @@ Moules a caffé,1,1,moules à café,,non,1
 Moules à cercles,1,1,moules à cercle,,non,1
 Moules a chandelle,1,1,moules à chandelle,,non,1
 Moules a faire,1,1,moules à faire,,non,1
-Moules a taillandier,1,1,moules à taillandier,,non,4
-Moules à taillandier,3,3,moules à taillandier,,non,4
+Moules a taillandier,1,1,meules à taillandier,,non,4
+Moules à taillandier,3,3,meules à taillandier,,non,4
 Moules de balles,1,1,moules de balles,,non,1
 Moules de bois pour boutons,1,1,moules de bois pour boutons,,non,1
 Moules de bouton,1,1,moules de boutons,,non,25
@@ -40184,7 +40184,7 @@ Mouvements ; de montres,3,3,mouvements de montres,,non,3
 Moyeux,0,74,moyeux,,non,74
 Mucades,1,1,muscades,x,non,587
 Muchoirs de madras,1,1,mouchoirs de Madras,,non,8
-Mufle à Chandelle,0,0,mufle à Chandelle,,oui,0
+Mufle à Chandelle,0,0,mufle à chandelle,,oui,0
 Mule,2,2,mules,,non,24
 Mule à moulin,1,1,mules à moulin,,non,2
 Muler,1,1,mules,,non,24
@@ -40408,7 +40408,7 @@ Nattes ou tresses de même matière ; grossières,2,2,nattes ou tresse de même 
 "Nattes ou tresses de paille, écorce et sparte ; grossières",2,2,nattes ou tresse de paille écorce et sparte grossières,,non,2
 "Nattes ou tresses, de paille, d'écorce, de sparte ; fins",2,2,nattes ou tresse de paille d'écorce de sparte fins,,non,2
 "Nattes ou tresses, de paille, d'écorce, de sparte ; grossiers",3,3,nattes ou tresse de paille d'écorce de sparte grossiers,,non,3
-Nattes petites,5,5,rattes petites,,non,5
+Nattes petites,5,5,nattes petites,,non,5
 Nattes pour greniers,2,2,nattes pour grenier,,non,3
 Nattes pour grennier,1,1,nattes pour grenier,,non,3
 Nattes rondes,0,6,nattes rondes,,non,6
@@ -40973,7 +40973,7 @@ Olives et câpres,0,1,olive et câpres,,non,1
 Olives fraîches et arachis,1,1,olive fraîche et arachis,,non,1
 Olives marinées,6,6,olive marinée,,non,6
 olives s[$],0,1,olive,,non,1074
-"Olives, capres et anchois",1,1,olivre câpres et anchois,,non,1
+"Olives, capres et anchois",1,1,olive câpres et anchois,,non,1
 Olivettes,1,1,olivettes,,non,1
 Olivier,1,1,olivier,,non,2
 olivier,0,1,olivier,,non,2
@@ -41336,7 +41336,7 @@ Orpinem,1,1,orpiment,x,non,333
 Orpinent,1,1,orpiment,,non,333
 Orpinente,1,1,orpiment,x,non,333
 Orpint,1,1,orpin,x,non,81
-Orpis ; rouge,1,1,orpis rouge,x,non,1
+Orpis ; rouge,1,1,orpin rouge,x,non,1
 Orranges aigres,1,1,orange aigre,,non,86
 Orseille,33,51,orseille,,non,51
 Orseille ; aprêté,3,3,orseille apprêtée,,non,10
@@ -41763,7 +41763,7 @@ Ouvrages ; de passementier,1,1,ouvrages de passementier,,non,1
 Ouvrages ; de passementier ; tresse ; de lin,1,1,ouvrages de passementier tresse de lin,,non,1
 Ouvrages ; de passementier : ?,1,1,ouvrages de passementier ???,,non,1
 Ouvrages ; De passmenterie,4,4,ouvrages de passmenterie,,non,4
-Ouvrages ; De pate,1,1,ouvrages de pate,x,non,1
+Ouvrages ; De pate,1,1,ouvrages de pâte,x,non,1
 Ouvrages ; De peaux,25,25,ouvrages de peau,,non,99
 Ouvrages ; de peaux,1,1,ouvrages de peau,,non,99
 Ouvrages ; de pelleterie,2,2,ouvrages de pelleterie,,non,19
@@ -44880,7 +44880,7 @@ Peaux de Lievre,1,1,peaux de lièvre,,non,489
 Peaux de lievre,141,142,peaux de lièvre,,non,489
 Peaux de lièvre,6,6,peaux de lièvre,,non,489
 Peaux de Lièvre Apretes,1,1,peaux de lièvre apprêtées,,non,2
-Peaux de lievre de moscavie,2,2,peaux de lièvre de moscovie,,non,2
+Peaux de lievre de moscavie,2,2,peaux de lièvre de Moscovie,,non,2
 Peaux de lievre en poil,2,2,peaux de lièvre en poil,,non,11
 Peaux de lièvre en poil,1,1,peaux de lièvre en poil,,non,11
 Peaux de lievre et lapin,2,2,peaux de lièvre et lapin,,non,6
@@ -45503,7 +45503,7 @@ Peaux; pelleterie; du Canada,7,7,peaux pelleterie du Canada,,non,53
 Peaux; Sauvagines,1,1,peaux sauvagines,,non,66
 Peaux;de cerf § chevreuil,1,1,peaux de cerf et chevreuil,,non,26
 Peaux;de loup;cervier,1,1,peaux de loup cervier,,non,253
-Peaux;de loup;de Bois ;,1,1,peaux de loup de Bois,,non,1
+Peaux;de loup;de Bois ;,1,1,peaux de loup de bois,,non,1
 Peaux;Tapisseries,1,1,peaux tapisserie,,non,1
 Peaux. - Brutes ; grandes ; fraîches,1,1,peaux brutes grandes fraîches,,non,3
 Peaux. - Brutes ; grandes ; sèches,1,1,peaux brutes grandes sèches,,non,3
@@ -46215,7 +46215,7 @@ Pièce vide,0,1,pièces vides,,non,2
 Pieces a eau,2,2,pièces à eau,,non,4
 Pieces à eau,1,1,pièces à eau,,non,4
 Pièces à eau,1,1,pièces à eau,,non,4
-Pieces d'Espagne or et argent,1,1,pièces d'Espgne or et argent,,non,1
+Pieces d'Espagne or et argent,1,1,pièces d'Espagne or et argent,,non,1
 Pièces de [Illisible],0,0,pièces de ???,,oui,0
 Pièces de bois,0,0,pièces de bois,,oui,0
 pièces de bois,0,1,copeaux ou pièces de bois,,non,1
@@ -46283,7 +46283,7 @@ Pierre ; d'Emery,1,1,pierres d'émeri,,non,83
 Pierre ; d'emery,1,1,pierres d'émeri,,non,83
 Pierre ; d'émery,3,3,pierres d'émeri,,non,83
 Pierre ; d'emery ; en poudre,1,1,pierres d'émeri en poudre,,non,1
-Pierre ; de bidache,1,1,pierres de bidache,x,non,2
+Pierre ; de bidache,1,1,pierres de Bidache,x,non,2
 Pierre ; de chaux,1,1,pierres de chaux,,non,6
 Pierre ; de jayes,1,1,pierres de jais,x,non,5
 Pierre ; de laine,2,2,pierres de laine,,non,2
@@ -46530,17 +46530,17 @@ Pierres ; de ? ; à paver,1,1,pierres de ??? à paver,,non,1
 Pierres ; de barique,1,1,pierres de barriques,,non,1
 Pierres ; de barres,1,1,pierres de barres,,non,1
 Pierres ; de bas de meule?,1,1,pierres de bas de meule,x,non,1
-Pierres ; de bidache,1,1,pierres de bidache,x,non,2
+Pierres ; de bidache,1,1,pierres de Bidache,x,non,2
 Pierres ; de chaux,2,2,pierres de chaux,,non,6
 Pierres ; de composition,7,7,pierres de composition,,non,7
 Pierres ; de Coument,1,1,pierres de coument,x,non,1
 Pierres ; de four,7,7,pierres de four,,non,41
 Pierres ; de fous,1,1,pierres de four,,non,41
 Pierres ; de fusils,1,1,pierres de fusils,,non,3
-Pierres ; de grés ; à paver,1,1,pierres de grés à paver,,non,5
-Pierres ; De grés à pares,1,1,pierres de grés à paver,,non,5
-Pierres ; de grez ; à paver,2,2,pierres de grés à paver,,non,5
-Pierres ; De grez apaver,1,1,pierres de grés à paver,,non,5
+Pierres ; de grés ; à paver,1,1,pierres de grès à paver,,non,5
+Pierres ; De grés à pares,1,1,pierres de grès à paver,,non,5
+Pierres ; de grez ; à paver,2,2,pierres de grès à paver,,non,5
+Pierres ; De grez apaver,1,1,pierres de grès à paver,,non,5
 Pierres ; de Grison,1,1,pierres de grison,x,non,42
 Pierres ; de grison,11,11,pierres de grison,x,non,42
 Pierres ; de jaspe,1,1,pierres de jaspe,,non,2
@@ -47678,7 +47678,7 @@ Planches de Prusse ; de 33 a 35 pieds,1,1,planches de Prusse de 33 à 35 pieds,,
 Planches de Prusse ; de 33 pieds,1,1,planches de Prusse de 33 pieds,,non,4
 Planches de Prusse ; de 8 a 9 pieds,1,1,planches de Prusse de 8 à 9 pieds,,non,1
 Planches de Prusse ; de 9 pieds,1,1,planches de Prusse de 9 pieds,,non,1
-Planches de prusse ; de pieds de long et de 4 pouces de 'épaisseurs,1,1,Planches de prusse de ??? pieds de long et de 4 pouces d'épaisseur,,non,1
+Planches de prusse ; de pieds de long et de 4 pouces de 'épaisseurs,1,1,planches de Prusse de ??? pieds de long et de 4 pouces d'épaisseur,,non,1
 Planches de prusse ; défendues de 1 pieds,1,1,planches de prusse refendues de 1 pied,,non,1
 Planches de prusse ; demie,1,1,demi-planches de Prusse,,non,5
 Planches de prusse 22 pieds,1,1,planches de Prusse 22 pieds,,non,1
@@ -49873,8 +49873,8 @@ poix,0,1,poix,,non,1564
 Poix ; blanche,7,7,poix blanche,x,non,11
 Poix ; daisine,1,1,poix résines,x,non,224
 Poix ; de Bourgogne,5,5,pois de Bourgogne,,non,103
-Poix ; de bourgogne,8,8,pois de bourgogne,,non,8
-Poix ; de Bourgonne,1,1,pois de Bourgonne,,non,1
+Poix ; de bourgogne,8,8,pois de Bourgogne,,non,8
+Poix ; de Bourgonne,1,1,pois de Bourgogne,,non,1
 Poix ; noir,1,1,poix noire,,non,84
 Poix ; noire,24,24,poix noire,,non,84
 Poix ; raisine,56,56,poix résines,x,non,224
@@ -52288,7 +52288,7 @@ Rogues de stockfish,2,2,rogues de stockfish,,non,49
 Rogues morue,4,4,rogues morue,,non,4
 Rogues pour la pêche,1,1,rogues pour la pêche,,non,1
 Rogures ; de draps,1,1,rognures de drap,,non,21
-Roignons de Castor,1,1,rognons de Castor,,non,1
+Roignons de Castor,1,1,rognons de castor,,non,1
 Roignures de cartes,1,1,rognures de cartes,,non,133
 Roizette,1,1,roizette,x,non,1
 Rojaires,1,1,rosaires,,non,3
@@ -52892,7 +52892,7 @@ Safframon,1,1,safranum,,non,613
 Saffran,648,767,safran,,non,1454
 Saffran ; de gatinois,1,1,safran du Gâtinais,,non,15
 Saffran ; du gatinois,3,3,safran du Gâtinais,,non,15
-Saffran d'Espagne,1,1,safran d'Espgne,,non,1
+Saffran d'Espagne,1,1,safran d'Espagne,,non,1
 Saffran de gastinois,1,1,safran du Gâtinais,,non,15
 Saffran de Gatinois,1,1,safran du Gâtinais,,non,15
 Saffran du Gatinoir,5,5,safran du Gâtinais,,non,15
@@ -53109,7 +53109,7 @@ Santal,5,5,santal,,non,29
 Santal ; blanc,1,1,santal blanc,,non,3
 Santal ; citrin,3,3,santal citrin,,non,5
 Santal ; rouge,1,1,santal rouge,,non,4
-Santal Blanc,1,1,santal Blanc,,non,1
+Santal Blanc,1,1,santal blanc,,non,1
 Santal citrin,2,2,santal citrin,,non,5
 Santal rouge,1,1,santal rouge,,non,4
 Santnaires,1,1,sanitaires,,non,3
@@ -54532,7 +54532,7 @@ Soie,107,175,soie,,non,490
 Soie ; à coudre,2,2,soie à coudre,,non,327
 Soie ; de la chaine,1,1,soie de la chaîne,,non,1
 Soie ; de porc,2,2,soie de porcs,,non,299
-Soie ; des indes,2,2,soie des indes,,non,2
+Soie ; des indes,2,2,soie des Indes,,non,2
 Soie ; dite fleuret,1,1,soie dite fleuret,,non,1
 Soie ; diverse,24,24,soie diverse,,non,117
 Soie ; écrue,2,2,soie écrue,,non,11
@@ -56102,7 +56102,7 @@ Tabac en costes,1,1,tabac en côtes,,non,83
 Tabac en cotes,1,1,tabac en côtes,,non,83
 Tabac en côtes,3,3,tabac en côtes,,non,83
 Tabac en cottes,2,65,tabac en côtes,,non,83
-Tabac en en feuilles,1,1,tabac en en feuilles,,non,1
+Tabac en en feuilles,1,1,tabac en feuilles,,non,1
 Tabac en endouille,4,4,tabac en andouilles,,non,11
 Tabac en feuill,1,1,tabac en feuilles,,non,888
 Tabac en Feuille,5,5,tabac en feuilles,,non,888
@@ -57273,7 +57273,7 @@ Terre de marne,7,7,terre de marne,,non,7
 Terre de marne et argile,7,7,terre de marne et argile,,non,7
 Terre de marne et autres pour engrais,10,10,terre de marne et autres pour engrais,,non,10
 Terre de mine,1,1,terre de mine,,non,3
-Terre de mirthe,1,1,terre de myrthe,x,non,1
+Terre de mirthe,1,1,terre de myrrhe,x,non,1
 Terre de mulardeau,0,4,terre de mulardeau,x,non,4
 Terre de pipe,24,25,terre de pipes,,non,28
 Terre de pipes,3,3,terre de pipes,,non,28
@@ -58552,8 +58552,8 @@ Toile ; De Lin ; Diverses,1,1,toile de lin diverse,,non,264
 Toile ; de lin ; diverses,64,64,toile de lin diverse,,non,264
 Toile ; de lin ; écrue,5,5,toile de lin écrue,,non,55
 Toile ; de lin ; en linge ; de table,4,4,toile de lin en linge de tables,,non,9
-Toile ; de lin ; facon d'hollande,1,1,toile de lin facon de Hollande,,non,2
-Toile ; de lin ; façon d'Hollande,1,1,toile de lin facon de Hollande,,non,2
+Toile ; de lin ; facon d'hollande,1,1,toile de lin façon de Hollande,,non,2
+Toile ; de lin ; façon d'Hollande,1,1,toile de lin façon de Hollande,,non,2
 Toile ; de lin ; fin,1,1,toile de lin fine,,non,75
 Toile ; de lin ; fine,21,21,toile de lin fine,,non,75
 Toile ; de lin ; fine de ...,0,0,toile de lin fine de ???,,oui,0
@@ -58752,8 +58752,8 @@ Toile ; ginges,3,3,toile guingans,,non,301
 Toile ; gomme,1,1,toile gomme,,non,1
 Toile ; gracienne,8,8,toile gratienne,,non,26
 Toile ; grasse,8,8,toile grasse,,non,8
-Toile ; grenade,25,25,toile Grenade,x,non,25
-Toile ; grenade de lin,3,3,toile Grenade de lin,x,non,3
+Toile ; grenade,25,25,toile grenade,x,non,25
+Toile ; grenade de lin,3,3,toile grenade de lin,x,non,3
 Toile ; Grise,1,1,toile grise,,non,108
 Toile ; grise,43,43,toile grise,,non,108
 Toile ; gros Brin,1,1,toile gros brin,,non,2
@@ -58823,7 +58823,7 @@ Toile ; meroin,1,1,toile merdin,x,non,6
 Toile ; mi-blanche de moins de 8 fils,1,1,toile mi-blanche de moins de 8 fils,,non,1
 Toile ; micanéas,2,2,toile nicaneas,,non,33
 Toile ; monouf,1,1,toile manouf,x,non,160
-Toile ; montagne,2,2,toile Mortagne,x,non,4
+Toile ; montagne,2,2,toile mortagne,x,non,4
 Toile ; mousseline,8,8,toile mousseline,,non,55
 Toile ; nanquin,1,1,toile Nankin,,non,65
 Toile ; napes,1,1,toile nappes,,non,1
@@ -58994,7 +58994,7 @@ Toile amant,1,1,toile aman,,non,6
 Toile anascotes,2,2,toile anascotes,x,non,2
 Toile anglaise,1,1,toile anglaise,,non,1
 Toile anglaise de prise,1,1,toile anglaise des prises,,non,1
-Toile antioche,3,3,toile Antioche,,non,3
+Toile antioche,3,3,toile antioche,,non,3
 Toile ardoisée et rayonnée,0,57,toile ardoisée et rayonnée,,non,57
 Toile assorties,2,2,toile assortie,,non,9
 Toile au Lait,0,0,toile au lait,,oui,7
@@ -59740,7 +59740,7 @@ Toile de couleur,2,2,toile de couleur,,non,5
 Toile de Couti,4,4,toile de coutil,,non,38
 Toile de Coutil,2,2,toile de coutil,,non,38
 Toile de coutil,17,17,toile de coutil,,non,38
-Toile de Coutil rayé,2,2,toile de Coutil rayée,,non,2
+Toile de Coutil rayé,2,2,toile de coutil rayée,,non,2
 Toile de Crin,4,4,toile de crin,,non,283
 Toile de crin,65,65,toile de crin,,non,283
 Toile de crin à tamis (rapatelle),2,2,toile de crin à tamis (rapatelle),,non,2
@@ -60257,12 +60257,12 @@ Toile matelas,2,2,toile matelas,,non,4
 Toile melée,1,1,toile mêlée,,non,35
 Toile mélée,1,1,toile mêlée,,non,35
 Toile Melis,1,1,toile mêlée,,non,35
-Toile menage,1,1,toile ménagé,,non,1
+Toile menage,1,1,toile ménage,,non,1
 Toile merdin,3,3,toile merdin,x,non,6
 Toile miennels,1,1,toile miennel,x,non,1
 Toile montagne,9,9,toile mortagne,,non,15
 Toile Morlaix,3,3,toile Morlaix,,non,6
-Toile Mortagne,2,2,toile Mortagne,,non,4
+Toile Mortagne,2,2,toile mortagne,,non,4
 Toile mousseline,14,14,toile mousseline,,non,55
 Toile mousseline brodée,1,1,toile mousseline brodée,,non,1
 Toile mousseline de l'Inde,1,1,toile mousseline des Indes,,non,1
@@ -60543,7 +60543,7 @@ Toile; fine de lin,1,1,toile fine de lin,,non,4
 Toile; Gingas,1,1,toile guingans,,non,301
 Toile; gingas,4,4,toile guingans,,non,301
 Toile; gingas lin,2,2,toile guingans lin,,non,2
-Toile; grenade lin,2,2,toile Grenade lin,,non,2
+Toile; grenade lin,2,2,toile grenade lin,,non,2
 Toile; gros fort,1,1,toile gros fort,,non,33
 Toile; grosse,7,7,toile grosse,,non,176
 Toile; imprimée,1,1,toile imprimée,,non,11
@@ -61489,7 +61489,7 @@ Toiles indiennes ???,1,1,toile indienne ???,,non,1
 Toiles Killis,1,1,toile killis,,non,43
 Toiles large,2,2,toile large,,non,36
 Toiles Laval,1,1,toile Laval,,non,20
-Toiles laval,1,1,toile laval,,non,1
+Toiles laval,1,1,toile Laval,,non,1
 Toiles limencas,1,1,toile limeneas,x,non,26
 Toiles lin diverses,1,1,toile lin diverse,,non,3
 Toiles linge de table,10,10,toile linge de tables,,non,286
@@ -61658,7 +61658,7 @@ Toille ; commune,4,4,toile commune,,non,292
 Toille ; coton ; à bas,1,1,toile coton à bas,,non,1
 Toille ; coton ; à jamin,1,1,toile coton ajamis,x,non,1
 Toille ; coton ; aman,1,1,toile coton aman,,non,1
-Toille ; coton ; antioche,1,1,toile coton Antioche,,non,1
+Toille ; coton ; antioche,1,1,toile coton antioche,,non,1
 Toille ; coton ; demitte,1,1,toile coton demitte,,non,1
 Toille ; coton ; escamitte,1,1,toile coton escamitte,,non,1
 Toille ; coton ; forte,1,1,toile coton forte,,non,1
@@ -61740,7 +61740,7 @@ Toille ; montagne,2,2,toile mortagne,,non,15
 Toille ; mousseline,2,2,toile mousseline,,non,55
 Toille ; Nankin,2,2,toile Nankin,,non,65
 Toille ; nankin,1,1,toile Nankin,,non,65
-Toille ; nicanéar,1,1,toile nicanéas,x,non,1
+Toille ; nicanéar,1,1,toile nicaneas,x,non,1
 Toille ; Noyalle,11,11,toile royale,x,non,132
 Toille ; ordinaire,1,1,toile ordinaire,,non,29
 Toille ; peinte,14,14,toile peinte,,non,948
@@ -61840,8 +61840,8 @@ Toille caneva,1,1,toile canevas,,non,35
 Toille cassie,1,1,toile caissie,,non,79
 Toille cassies,1,1,toile cassie,,non,2
 Toille chasselas,5,5,toile chasselas,,non,32
-Toille chebinés,1,1,Toile chebiny,,non,2
-Toille Chebinis,1,1,Toile chebiny,,non,2
+Toille chebinés,1,1,toile chebiny,,non,2
+Toille Chebinis,1,1,toile chebiny,,non,2
 Toille choilette,1,1,toile choilette,x,non,1
 Toille Cholet,1,1,toile Cholet,,non,144
 Toille cholet,12,12,toile Cholet,,non,144
@@ -62857,7 +62857,7 @@ tuile,0,8,tuiles,,non,327
 Tuile ; à voile,1,1,toile à voile,,non,1539
 Tuile ; cirée,1,1,toile cirée,x,non,577
 Tuile ; de Bretagne ; de halle,1,1,toile de Bretagne de halle,,non,162
-Tuile ; de Bretagne ; de pontivy,1,1,toile de Bretagne de pontivy,,non,1
+Tuile ; de Bretagne ; de pontivy,1,1,toile de Bretagne de Pontivy,,non,1
 Tuile ; de lin ; de Beauvais,1,1,toile de lin de Beauvais,,non,91
 Tuile ; de lin ; de Laval,1,1,toile de lin de Laval,,non,186
 Tuile d'antioche,1,1,toile d'Antioche,,non,150
@@ -63594,7 +63594,7 @@ Verres ; de lampes,1,1,verres de lampes,,non,2
 Verres ; de lanterne,1,1,verres de lanternes,,non,1
 Verres ; De lorraine,1,1,verres de Lorraine,,non,5
 Verres ; de Lorraine,4,4,verres de Lorraine,,non,5
-Verres ; de lorraine,1,1,verres de lorraine,,non,1
+Verres ; de lorraine,1,1,verres de Lorraine,,non,1
 Verres ; De montre,4,4,verres de montres,,non,57
 Verres ; de montre,11,11,verres de montres,,non,57
 Verres ; De montres,1,1,verres de montres,,non,57
@@ -63983,9 +63983,9 @@ Vin ; 'Espagne ; de Madere,1,1,vin d'Espagne de Madère,,non,20
 Vin ; blac ; Espagne,1,1,vin blanc d'Espagne,,non,1
 Vin ; Blanc,1,1,vin blanc,,non,379
 Vin ; blanc,132,132,vin blanc,,non,379
-Vin ; Bordeaux,7,7,vin Bordeaux,,non,7
-Vin ; Bourgogne,7,7,vin Bourgogne,,non,80
-Vin ; Champagne,16,16,vin Champagne,,non,73
+Vin ; Bordeaux,7,7,vin bordeaux,,non,7
+Vin ; Bourgogne,7,7,vin bourgogne,,non,80
+Vin ; Champagne,16,16,vin champagne,,non,73
 Vin ; chypre,1,1,vin Chypre,,non,5
 Vin ; chypres,1,1,vin Chypre,,non,5
 Vin ; cuit,4,4,vin cuit,,non,15
@@ -64087,87 +64087,87 @@ Vin ; de Bergerac,5,5,vin de Bergerac,,non,8
 Vin ; de Blave,1,1,vin de Blaye,,non,124
 Vin ; de Blaye,19,19,vin de Blaye,,non,124
 Vin ; de blaye,9,9,vin de Blaye,,non,124
-Vin ; De Bordeaux,8,8,vin de Bordeaux,,non,1137
-Vin ; de Bordeaux,306,306,vin de Bordeaux,,non,1137
-Vin ; de Bordeaux ; de blaie,1,1,vin de Bordeaux de Blaye,,non,50
-Vin ; de Bordeaux ; de Blaye,21,21,vin de Bordeaux de Blaye,,non,50
-Vin ; de Bordeaux ; de blaye,5,5,vin de Bordeaux de Blaye,,non,50
-Vin ; de bordeaux ; de Blaye,4,4,vin de Bordeaux de Blaye,,non,50
-Vin ; de Bordeaux ; de Bloye,2,2,vin de Bordeaux de Blaye,,non,50
-Vin ; de Bordeaux ; de Bourg,7,7,vin de Bordeaux de Bourg,,non,13
-Vin ; de Bordeaux ; de bourg,1,1,vin de Bordeaux de Bourg,,non,13
-Vin ; de Bordeaux ; de castillon,1,1,vin de Bordeaux de Catillon,,non,2
-Vin ; de Bordeaux ; de Catillon,1,1,vin de Bordeaux de Catillon,,non,2
-Vin ; de Bordeaux ; De haut,10,10,vin de Bordeaux de haut,x,non,244
-Vin ; de Bordeaux ; de Haut,10,10,vin de Bordeaux de haut,x,non,244
-Vin ; de Bordeaux ; de haut,177,177,vin de Bordeaux de haut,x,non,244
-Vin ; de bordeaux ; de haut,1,1,vin de Bordeaux de haut,,non,244
-Vin ; de Bordeaux ; de Médoc,1,1,vin de Bordeaux de Médoc,,non,2
-Vin ; de Bordeaux ; De ville,10,10,vin de Bordeaux de ville,x,non,302
-Vin ; de Bordeaux ; de Ville,44,44,vin de Bordeaux de ville,x,non,302
-Vin ; de Bordeaux ; de ville,183,183,vin de Bordeaux de ville,x,non,302
-Vin ; de bordeaux ; de ville,1,1,vin de Bordeaux de ville,,non,302
-Vin ; de Bordeaux ; du haut,7,7,vin de Bordeaux du haut,x,non,7
-Vin ; de Bordeaux ;de Blaye,5,5,vin de Bordeaux de Blaye,,non,50
-Vin ; de Bordeaux de ville,1,1,vin de Bordeaux de ville,,non,302
-Vin ; de bordeaux de ville,1,1,vin de Bordeaux de ville,,non,302
-Vin ; de Bougogne,6,6,vin de Bougogne,,non,6
+Vin ; De Bordeaux,8,8,vin de bordeaux,,non,1137
+Vin ; de Bordeaux,306,306,vin de bordeaux,,non,1137
+Vin ; de Bordeaux ; de blaie,1,1,vin de bordeaux de Blaye,,non,50
+Vin ; de Bordeaux ; de Blaye,21,21,vin de bordeaux de Blaye,,non,50
+Vin ; de Bordeaux ; de blaye,5,5,vin de bordeaux de Blaye,,non,50
+Vin ; de bordeaux ; de Blaye,4,4,vin de bordeaux de Blaye,,non,50
+Vin ; de Bordeaux ; de Bloye,2,2,vin de bordeaux de Blaye,,non,50
+Vin ; de Bordeaux ; de Bourg,7,7,vin de bordeaux de Bourg,,non,13
+Vin ; de Bordeaux ; de bourg,1,1,vin de bordeaux de Bourg,,non,13
+Vin ; de Bordeaux ; de castillon,1,1,vin de bordeaux de Catillon,,non,2
+Vin ; de Bordeaux ; de Catillon,1,1,vin de bordeaux de Catillon,,non,2
+Vin ; de Bordeaux ; De haut,10,10,vin de bordeaux de haut,x,non,244
+Vin ; de Bordeaux ; de Haut,10,10,vin de bordeaux de haut,x,non,244
+Vin ; de Bordeaux ; de haut,177,177,vin de bordeaux de haut,x,non,244
+Vin ; de bordeaux ; de haut,1,1,vin de bordeaux de haut,,non,244
+Vin ; de Bordeaux ; de Médoc,1,1,vin de bordeaux de Médoc,,non,2
+Vin ; de Bordeaux ; De ville,10,10,vin de bordeaux de ville,x,non,302
+Vin ; de Bordeaux ; de Ville,44,44,vin de bordeaux de ville,x,non,302
+Vin ; de Bordeaux ; de ville,183,183,vin de bordeaux de ville,x,non,302
+Vin ; de bordeaux ; de ville,1,1,vin de bordeaux de ville,,non,302
+Vin ; de Bordeaux ; du haut,7,7,vin de bordeaux du haut,x,non,7
+Vin ; de Bordeaux ;de Blaye,5,5,vin de bordeaux de Blaye,,non,50
+Vin ; de Bordeaux de ville,1,1,vin de bordeaux de ville,,non,302
+Vin ; de bordeaux de ville,1,1,vin de bordeaux de ville,,non,302
+Vin ; de Bougogne,6,6,vin de bourgogne,,non,6
 Vin ; de Bourg,2,2,vin de Bourg,,non,37
 Vin ; de bourg,9,9,vin de Bourg,,non,37
-Vin ; De Bourgogne,9,9,vin de Bourgogne,,non,583
-Vin ; de Bourgogne,343,343,vin de Bourgogne,,non,583
-"Vin ; de Bourgogne , de Tonnerre",1,1,vin de Bourgogne de Tonnerre,,non,3
-Vin ; de Bourgogne ; d'Arbois,3,3,vin de Bourgogne d'Arbois,,non,3
-Vin ; de Bourgogne ; d'Auxanne,2,2,vin de Bourgogne d'Auxonne,,non,7
-Vin ; de Bourgogne ; d'Auxerre,6,6,vin de Bourgogne d'Auxerre,,non,9
-Vin ; de Bourgogne ; d'Auxonne,4,4,vin de Bourgogne d'Auxonne,,non,7
-Vin ; de Bourgogne ; d'auxonne,1,1,vin de Bourgogne d'Auxonne,,non,7
-Vin ; de Bourgogne ; de Beaume,8,8,vin de Bourgogne de Beaune,,non,117
-Vin ; de Bourgogne ; De Beaune,4,4,vin de Bourgogne de Beaune,,non,117
-Vin ; de Bourgogne ; de Beaune,86,86,vin de Bourgogne de Beaune,,non,117
-Vin ; de Bourgogne ; de beaune,10,10,vin de Bourgogne de Beaune,,non,117
-Vin ; de Bourgogne ; de chablis,1,1,vin de Bourgogne de Chablis,,non,1
-Vin ; de Bourgogne ; de Chagny,5,5,vin de Bourgogne de Chagny,,non,7
-Vin ; de Bourgogne ; de chagny,2,2,vin de Bourgogne de Chagny,,non,7
-Vin ; de Bourgogne ; de Chalons,4,4,vin de Bourgogne de Châlon,,non,4
-Vin ; de Bourgogne ; de Comté,1,1,vin de Bourgogne de Comté,x,non,1
-Vin ; de Bourgogne ; De Dijon,4,4,vin de Bourgogne de Dijon,,non,106
-Vin ; de Bourgogne ; de Dijon,97,97,vin de Bourgogne de Dijon,,non,106
-Vin ; de Bourgogne ; de Gevray,3,3,vin de Bourgogne de Gevrey,,non,3
-Vin ; de Bourgogne ; de Gilly,2,2,vin de Bourgogne de Gilly,,non,2
-Vin ; de Bourgogne ; de grand,1,1,vin de Bourgogne de grand,x,non,1
-Vin ; de Bourgogne ; de la Ferté,1,1,vin de Bourgogne de la Ferté,,non,2
-Vin ; de Bourgogne ; de la ferté,1,1,vin de Bourgogne de la Ferté,,non,2
-Vin ; de Bourgogne ; De Macon,3,3,vin de Bourgogne de Mâcon,,non,39
-Vin ; de Bourgogne ; de Macon,30,30,vin de Bourgogne de Mâcon,,non,39
-Vin ; de Bourgogne ; de macon,1,1,vin de Bourgogne de Mâcon,,non,39
-Vin ; de Bourgogne ; de Maçon,1,1,vin de Bourgogne de Mâcon,,non,39
-Vin ; de Bourgogne ; de Mâcon,1,1,vin de Bourgogne de Mâcon,,non,39
-Vin ; de Bourgogne ; de Maron,1,1,vin de Bourgogne de Mâcon,,non,39
-Vin ; de Bourgogne ; de Mercuray,1,1,vin de Bourgogne de Mercurey,,non,1
-Vin ; de Bourgogne ; de Mursault,2,2,vin de Bourgogne de Meursault,,non,2
-Vin ; de Bourgogne ; de Nays,1,1,vin de Bourgogne de Nuits,x,non,74
-Vin ; de Bourgogne ; de Nongeot,1,1,vin de Bourgogne de Vougeot,x,non,3
-Vin ; de Bourgogne ; de Nougeot,1,1,vin de Bourgogne de Vougeot,x,non,3
-Vin ; de Bourgogne ; de Nuin,1,1,vin de Bourgogne de Nuits,,non,74
-Vin ; de Bourgogne ; de Nuis,3,3,vin de Bourgogne de Nuits,,non,74
-Vin ; de Bourgogne ; de Nuit,2,2,vin de Bourgogne de Nuits,,non,74
-Vin ; de Bourgogne ; de nuit,2,2,vin de Bourgogne de Nuits,,non,74
-Vin ; de Bourgogne ; De Nuits,1,1,vin de Bourgogne de Nuits,,non,74
-Vin ; de Bourgogne ; de Nuits,9,9,vin de Bourgogne de Nuits,,non,74
-Vin ; de Bourgogne ; de Nuy,7,7,vin de Bourgogne de Nuits,,non,74
-Vin ; de Bourgogne ; de Nuya,7,7,vin de Bourgogne de Nuits,,non,74
-Vin ; de Bourgogne ; de Nuys,29,29,vin de Bourgogne de Nuits,,non,74
-Vin ; de Bourgogne ; de Nuyt,6,6,vin de Bourgogne de Nuits,,non,74
-Vin ; de Bourgogne ; de Poutigny,1,1,vin de Bourgogne de Pouligny,,non,1
-Vin ; de Bourgogne ; de Rully,5,5,vin de Bourgogne de Rully,,non,5
-Vin ; de Bourgogne ; de Ruys,2,2,vin de Bourgogne de Ruys,x,non,2
-Vin ; de Bourgogne ; de Suvigny,1,1,vin de Bourgogne de Savigny,x,non,1
-Vin ; de Bourgogne ; de Tonnerre,1,1,vin de Bourgogne de Tonnerre,,non,3
-Vin ; de Bourgogne ; de Vougeot,1,1,vin de Bourgogne de Vougeot,,non,3
-Vin ; de Bourgogne ; en bouteilles,7,7,vin de Bourgogne en bouteilles,,non,11
-Vin ; de Bourgogne d'auxerre,1,1,vin de Bourgogne d'Auxerre,,non,9
-Vin ; de Bourgogne Macon,2,2,vin de Bourgogne Mâcon,,non,2
+Vin ; De Bourgogne,9,9,vin de bourgogne,,non,583
+Vin ; de Bourgogne,343,343,vin de bourgogne,,non,583
+"Vin ; de Bourgogne , de Tonnerre",1,1,vin de bourgogne de Tonnerre,,non,3
+Vin ; de Bourgogne ; d'Arbois,3,3,vin de bourgogne d'Arbois,,non,3
+Vin ; de Bourgogne ; d'Auxanne,2,2,vin de bourgogne d'Auxonne,,non,7
+Vin ; de Bourgogne ; d'Auxerre,6,6,vin de bourgogne d'Auxerre,,non,9
+Vin ; de Bourgogne ; d'Auxonne,4,4,vin de bourgogne d'Auxonne,,non,7
+Vin ; de Bourgogne ; d'auxonne,1,1,vin de bourgogne d'Auxonne,,non,7
+Vin ; de Bourgogne ; de Beaume,8,8,vin de bourgogne de Beaune,,non,117
+Vin ; de Bourgogne ; De Beaune,4,4,vin de bourgogne de Beaune,,non,117
+Vin ; de Bourgogne ; de Beaune,86,86,vin de bourgogne de Beaune,,non,117
+Vin ; de Bourgogne ; de beaune,10,10,vin de bourgogne de Beaune,,non,117
+Vin ; de Bourgogne ; de chablis,1,1,vin de bourgogne de Chablis,,non,1
+Vin ; de Bourgogne ; de Chagny,5,5,vin de bourgogne de Chagny,,non,7
+Vin ; de Bourgogne ; de chagny,2,2,vin de bourgogne de Chagny,,non,7
+Vin ; de Bourgogne ; de Chalons,4,4,vin de bourgogne de Châlon,,non,4
+Vin ; de Bourgogne ; de Comté,1,1,vin de bourgogne de Comté,x,non,1
+Vin ; de Bourgogne ; De Dijon,4,4,vin de bourgogne de Dijon,,non,106
+Vin ; de Bourgogne ; de Dijon,97,97,vin de bourgogne de Dijon,,non,106
+Vin ; de Bourgogne ; de Gevray,3,3,vin de bourgogne de Gevrey,,non,3
+Vin ; de Bourgogne ; de Gilly,2,2,vin de bourgogne de Gilly,,non,2
+Vin ; de Bourgogne ; de grand,1,1,vin de bourgogne de grand,x,non,1
+Vin ; de Bourgogne ; de la Ferté,1,1,vin de bourgogne de la Ferté,,non,2
+Vin ; de Bourgogne ; de la ferté,1,1,vin de bourgogne de la Ferté,,non,2
+Vin ; de Bourgogne ; De Macon,3,3,vin de bourgogne de Mâcon,,non,39
+Vin ; de Bourgogne ; de Macon,30,30,vin de bourgogne de Mâcon,,non,39
+Vin ; de Bourgogne ; de macon,1,1,vin de bourgogne de Mâcon,,non,39
+Vin ; de Bourgogne ; de Maçon,1,1,vin de bourgogne de Mâcon,,non,39
+Vin ; de Bourgogne ; de Mâcon,1,1,vin de bourgogne de Mâcon,,non,39
+Vin ; de Bourgogne ; de Maron,1,1,vin de bourgogne de Mâcon,,non,39
+Vin ; de Bourgogne ; de Mercuray,1,1,vin de bourgogne de Mercurey,,non,1
+Vin ; de Bourgogne ; de Mursault,2,2,vin de bourgogne de Meursault,,non,2
+Vin ; de Bourgogne ; de Nays,1,1,vin de bourgogne de Nuits,x,non,74
+Vin ; de Bourgogne ; de Nongeot,1,1,vin de bourgogne de Vougeot,x,non,3
+Vin ; de Bourgogne ; de Nougeot,1,1,vin de bourgogne de Vougeot,x,non,3
+Vin ; de Bourgogne ; de Nuin,1,1,vin de bourgogne de Nuits,,non,74
+Vin ; de Bourgogne ; de Nuis,3,3,vin de bourgogne de Nuits,,non,74
+Vin ; de Bourgogne ; de Nuit,2,2,vin de bourgogne de Nuits,,non,74
+Vin ; de Bourgogne ; de nuit,2,2,vin de bourgogne de Nuits,,non,74
+Vin ; de Bourgogne ; De Nuits,1,1,vin de bourgogne de Nuits,,non,74
+Vin ; de Bourgogne ; de Nuits,9,9,vin de bourgogne de Nuits,,non,74
+Vin ; de Bourgogne ; de Nuy,7,7,vin de bourgogne de Nuits,,non,74
+Vin ; de Bourgogne ; de Nuya,7,7,vin de bourgogne de Nuits,,non,74
+Vin ; de Bourgogne ; de Nuys,29,29,vin de bourgogne de Nuits,,non,74
+Vin ; de Bourgogne ; de Nuyt,6,6,vin de bourgogne de Nuits,,non,74
+Vin ; de Bourgogne ; de Poutigny,1,1,vin de bourgogne de Pouligny,,non,1
+Vin ; de Bourgogne ; de Rully,5,5,vin de bourgogne de Rully,,non,5
+Vin ; de Bourgogne ; de Ruys,2,2,vin de bourgogne de Ruys,x,non,2
+Vin ; de Bourgogne ; de Suvigny,1,1,vin de bourgogne de Savigny,x,non,1
+Vin ; de Bourgogne ; de Tonnerre,1,1,vin de bourgogne de Tonnerre,,non,3
+Vin ; de Bourgogne ; de Vougeot,1,1,vin de bourgogne de Vougeot,,non,3
+Vin ; de Bourgogne ; en bouteilles,7,7,vin de bourgogne en bouteilles,,non,11
+Vin ; de Bourgogne d'auxerre,1,1,vin de bourgogne d'Auxerre,,non,9
+Vin ; de Bourgogne Macon,2,2,vin de bourgogne Mâcon,,non,2
 Vin ; de Bretagne,1,1,vin de Bretagne,,non,1
 Vin ; De Bugey,2,2,vin du Bugey,,non,28
 Vin ; de Bugey,25,25,vin du Bugey,,non,28
@@ -64189,42 +64189,42 @@ Vin ; de Catillon,3,3,vin de Castillon,,non,27
 Vin ; de Cette,8,8,vin de Côte,x,non,10
 Vin ; de cette,1,1,vin de Côte,x,non,10
 Vin ; de Chaguy,3,3,vin de Chagny,,non,3
-Vin ; De Champagne,10,10,vin de Champagne,,non,607
-Vin ; de Champagne,275,275,vin de Champagne,,non,607
-Vin ; de champagne,54,54,vin de Champagne,,non,607
-Vin ; de Champagne ; de Bar sur aube,1,1,vin de Champagne de Bar-sur-Aube,,non,1
-Vin ; de champagne ; de Chaalon,1,1,vin de Champagne de Châlon,,non,27
-Vin ; de Champagne ; de Chaalons,8,8,vin de Champagne de Châlon,,non,27
-Vin ; de Champagne ; de chaalons,1,1,vin de Champagne de Châlon,,non,27
-Vin ; de champagne ; de Chaalons,4,4,vin de Champagne de Châlon,,non,27
-Vin ; de champagne ; de chaalons,1,1,vin de Champagne de Châlon,,non,27
-Vin ; de Champagne ; de Chalon,1,1,vin de Champagne de Châlon,,non,27
-Vin ; de Champagne ; de Châlon,1,1,vin de Champagne de Châlon,,non,27
-Vin ; de Champagne ; de Chalons,4,4,vin de Champagne de Châlon,,non,27
-Vin ; de champagne ; de chalons,1,1,vin de Champagne de Châlon,,non,27
-Vin ; de Champagne ; de Chaslons,1,1,vin de Champagne de Châlon,,non,27
-Vin ; de champagne ; de chatons,3,3,vin de Champagne de Châlon,,non,27
-Vin ; de Champagne ; de Chaumont,2,2,vin de Champagne de Chaumont,,non,2
-Vin ; de Champagne ; De Montagne,2,2,vin de Champagne de montagne,x,non,71
-Vin ; de Champagne ; de Montagne,36,36,vin de Champagne de montagne,x,non,71
-Vin ; de Champagne ; de montagne,10,10,vin de Champagne de montagne,x,non,71
-Vin ; de champagne ; de Montagne,6,6,vin de Champagne de montagne,x,non,71
-Vin ; de champagne ; de montagne,8,8,vin de Champagne de montagne,x,non,71
-Vin ; de Champagne ; de Montague,4,4,vin de Champagne de montagne,x,non,71
-Vin ; de Champagne ; De Reims,6,6,vin de Champagne de Reims,,non,184
-Vin ; de Champagne ; de Reims,129,129,vin de Champagne de Reims,,non,184
-Vin ; de champagne ; de Reims,34,34,vin de Champagne de Reims,,non,184
-Vin ; de champagne ; de Reisses,7,7,vin de Champagne de Reims,x,non,184
-Vin ; de Champagne ; de Ricey,1,1,vin de Champagne de Ricey,x,non,1
-Vin ; de Champagne ; De Riviere,2,2,vin de Champagne de rivière,x,non,45
-Vin ; de Champagne ; de Riviere,4,4,vin de Champagne de rivière,x,non,45
-Vin ; de Champagne ; de riviere,15,15,vin de Champagne de rivière,x,non,45
-Vin ; de champagne ; de riviere,7,7,vin de Champagne de rivière,x,non,45
-Vin ; de Champagne ; de Rivière,2,2,vin de Champagne de rivière,x,non,45
-Vin ; de Champagne ; de rivière,10,10,vin de Champagne de rivière,x,non,45
-Vin ; de champagne ; de Rivière,1,1,vin de Champagne de rivière,x,non,45
-Vin ; de Champagne ; de rivierre,2,2,vin de Champagne de rivière,,non,45
-Vin ; de Champagne ; en bouteilles,12,12,vin de Champagne en bouteilles,,non,21
+Vin ; De Champagne,10,10,vin de champagne,,non,607
+Vin ; de Champagne,275,275,vin de champagne,,non,607
+Vin ; de champagne,54,54,vin de champagne,,non,607
+Vin ; de Champagne ; de Bar sur aube,1,1,vin de champagne de Bar-sur-Aube,,non,1
+Vin ; de champagne ; de Chaalon,1,1,vin de champagne de Châlon,,non,27
+Vin ; de Champagne ; de Chaalons,8,8,vin de champagne de Châlon,,non,27
+Vin ; de Champagne ; de chaalons,1,1,vin de champagne de Châlon,,non,27
+Vin ; de champagne ; de Chaalons,4,4,vin de champagne de Châlon,,non,27
+Vin ; de champagne ; de chaalons,1,1,vin de champagne de Châlon,,non,27
+Vin ; de Champagne ; de Chalon,1,1,vin de champagne de Châlon,,non,27
+Vin ; de Champagne ; de Châlon,1,1,vin de champagne de Châlon,,non,27
+Vin ; de Champagne ; de Chalons,4,4,vin de champagne de Châlon,,non,27
+Vin ; de champagne ; de chalons,1,1,vin de champagne de Châlon,,non,27
+Vin ; de Champagne ; de Chaslons,1,1,vin de champagne de Châlon,,non,27
+Vin ; de champagne ; de chatons,3,3,vin de champagne de Châlon,,non,27
+Vin ; de Champagne ; de Chaumont,2,2,vin de champagne de Chaumont,,non,2
+Vin ; de Champagne ; De Montagne,2,2,vin de champagne de montagne,x,non,71
+Vin ; de Champagne ; de Montagne,36,36,vin de champagne de montagne,x,non,71
+Vin ; de Champagne ; de montagne,10,10,vin de champagne de montagne,x,non,71
+Vin ; de champagne ; de Montagne,6,6,vin de champagne de montagne,x,non,71
+Vin ; de champagne ; de montagne,8,8,vin de champagne de montagne,x,non,71
+Vin ; de Champagne ; de Montague,4,4,vin de champagne de montagne,x,non,71
+Vin ; de Champagne ; De Reims,6,6,vin de champagne de Reims,,non,184
+Vin ; de Champagne ; de Reims,129,129,vin de champagne de Reims,,non,184
+Vin ; de champagne ; de Reims,34,34,vin de champagne de Reims,,non,184
+Vin ; de champagne ; de Reisses,7,7,vin de champagne de Reims,x,non,184
+Vin ; de Champagne ; de Ricey,1,1,vin de champagne de Ricey,x,non,1
+Vin ; de Champagne ; De Riviere,2,2,vin de champagne de rivière,x,non,45
+Vin ; de Champagne ; de Riviere,4,4,vin de champagne de rivière,x,non,45
+Vin ; de Champagne ; de riviere,15,15,vin de champagne de rivière,x,non,45
+Vin ; de champagne ; de riviere,7,7,vin de champagne de rivière,x,non,45
+Vin ; de Champagne ; de Rivière,2,2,vin de champagne de rivière,x,non,45
+Vin ; de Champagne ; de rivière,10,10,vin de champagne de rivière,x,non,45
+Vin ; de champagne ; de Rivière,1,1,vin de champagne de rivière,x,non,45
+Vin ; de Champagne ; de rivierre,2,2,vin de champagne de rivière,,non,45
+Vin ; de Champagne ; en bouteilles,12,12,vin de champagne en bouteilles,,non,21
 Vin ; de Charente,9,9,vin de Charente,,non,26
 Vin ; de charente,1,1,vin de Charente,,non,26
 Vin ; de chenove,1,1,vin de Chenôve,,non,1
@@ -64499,12 +64499,12 @@ Vin ; rouge ; de renvoy,1,1,vin rouge de renvoi,,non,3
 Vin ; rouge commun,1,1,vin rouge commun,,non,65
 Vin ; rouge gros bard,1,1,vin rouge gros bard,,non,1
 Vin ; rouge ordinaire,1,1,vin rouge ordinaire,,non,1
-Vin ; tinto,1,1,vin tinto,,non,1
+Vin ; tinto,1,1,vin Tinto,,non,1
 Vin ; verdé ; de Florence,1,1,vin verdé de Florence,,non,1
 Vin ; vin de haut,1,1,vin vin de haut,,non,1
 Vin ; vin de liqueurs divers,5,5,vin vin de liqueurs divers,,non,5
 Vin ; vin de ville,2,2,vin vin de ville,,non,2
-Vin ;de Bordeaux ; de Blaye,3,3,vin de Bordeaux de Blaye,,non,50
+Vin ;de Bordeaux ; de Blaye,3,3,vin de bordeaux de Blaye,,non,50
 Vin : de Malaga,2,2,vin de Malaga,,non,246
 Vin à Blaye,0,0,vin à Blaye,,oui,1
 vin à Blaye,0,1,vin à Blaye,,non,1
@@ -64532,18 +64532,18 @@ Vin blanc en bouteille,3,3,vin blanc en bouteilles,,non,10
 Vin blanc en bouteilles,7,7,vin blanc en bouteilles,,non,10
 Vin Blaye,2,2,vin Blaye,,non,2
 Vin Bora,1,1,vin Rota,,non,1
-Vin Bordeaux,0,1,vin de Bordeaux,,non,1137
-Vin Bordeaux et Guyenne,2,2,vin Bordeaux et Guyenne,,non,2
-Vin Bourgogne,67,67,vin Bourgogne,,non,80
-Vin bourgogne,5,5,vin Bourgogne,,non,80
-Vin bourogne,1,1,vin Bourgogne,,non,80
+Vin Bordeaux,0,1,vin de bordeaux,,non,1137
+Vin Bordeaux et Guyenne,2,2,vin bordeaux et Guyenne,,non,2
+Vin Bourgogne,67,67,vin bourgogne,,non,80
+Vin bourgogne,5,5,vin bourgogne,,non,80
+Vin bourogne,1,1,vin bourgogne,,non,80
 Vin bouteilles,3,3,vin bouteilles,,non,3
 Vin canarie,2,2,vin Canaries,,non,4
 Vin Canaries,2,2,vin Canaries,,non,4
 Vin Cap Breton,1,1,vin Cap Breton,,non,1
-Vin Chamapgne,1,1,vin Champagne,,non,73
-Vin Champagne,55,55,vin Champagne,,non,73
-Vin champagne,1,1,vin Champagne,,non,73
+Vin Chamapgne,1,1,vin champagne,,non,73
+Vin Champagne,55,55,vin champagne,,non,73
+Vin champagne,1,1,vin champagne,,non,73
 Vin Chypres,1,1,vin Chypre,,non,5
 Vin chypres,2,2,vin Chypre,,non,5
 Vin Cognac,4,4,vin Cognac,,non,4
@@ -64636,43 +64636,43 @@ Vin de blaye,12,12,vin de Blaye,,non,124
 Vin de Blaye et Bourg,1,1,vin de Blaye et Bourg,,non,1
 Vin de Blois,1,1,vin de Blois,,non,2
 Vin de blois,1,1,vin de Blois,,non,2
-Vin de Bordeau,1,1,vin de Bordeaux,,non,1137
-Vin de Bordeaux,583,589,vin de Bordeaux,,non,1137
-Vin de bordeaux,32,34,vin de Bordeaux,,non,1137
-Vin de Bordeaux ; de Blaye,2,2,vin de Bordeaux de Blaye,,non,50
-Vin de Bordeaux ; de Bourg,1,1,vin de Bordeaux de Bourg,,non,13
-Vin de Bordeaux ; de Castillon,1,1,vin de Bordeaux de Castillon,,non,1
-Vin de Bordeaux ; de haut,29,29,vin de Bordeaux de haut,,non,244
-Vin de bordeaux ; de haut,2,2,vin de Bordeaux de haut,,non,244
-Vin de Bordeaux ; de ville,32,32,vin de Bordeaux de ville,,non,302
-Vin de bordeaux ; de ville,2,2,vin de Bordeaux de ville,,non,302
-Vin de Bordeaux ...,1,1,vin de Bordeaux,,non,1137
-Vin de Bordeaux de Blaye,3,3,vin de Bordeaux de Blaye,,non,50
-Vin de Bordeaux de bourg,2,2,vin de Bordeaux de Bourg,,non,13
-Vin de Bordeaux de haut,6,6,vin de Bordeaux de haut,,non,244
-Vin de bordeaux de haut,2,2,vin de Bordeaux de haut,,non,244
-Vin de Bordeaux de ville,17,17,vin de Bordeaux de ville,,non,302
-Vin de bordeaux de ville,2,2,vin de Bordeaux de ville,,non,302
-Vin de Bordeaux en bouteilles,4,4,vin de Bordeaux en bouteilles,,non,4
-Vin de Bordeaux en muid,2,2,vin de Bordeaux en muid,,non,2
-Vin de Bordeaux médiocre,1,1,vin de Bordeaux médiocre,,non,1
-Vin de borgogne,1,1,vin de Bourgogne,,non,583
+Vin de Bordeau,1,1,vin de bordeaux,,non,1137
+Vin de Bordeaux,583,589,vin de bordeaux,,non,1137
+Vin de bordeaux,32,34,vin de bordeaux,,non,1137
+Vin de Bordeaux ; de Blaye,2,2,vin de bordeaux de Blaye,,non,50
+Vin de Bordeaux ; de Bourg,1,1,vin de bordeaux de Bourg,,non,13
+Vin de Bordeaux ; de Castillon,1,1,vin de bordeaux de Castillon,,non,1
+Vin de Bordeaux ; de haut,29,29,vin de bordeaux de haut,,non,244
+Vin de bordeaux ; de haut,2,2,vin de bordeaux de haut,,non,244
+Vin de Bordeaux ; de ville,32,32,vin de bordeaux de ville,,non,302
+Vin de bordeaux ; de ville,2,2,vin de bordeaux de ville,,non,302
+Vin de Bordeaux ...,1,1,vin de bordeaux,,non,1137
+Vin de Bordeaux de Blaye,3,3,vin de bordeaux de Blaye,,non,50
+Vin de Bordeaux de bourg,2,2,vin de bordeaux de Bourg,,non,13
+Vin de Bordeaux de haut,6,6,vin de bordeaux de haut,,non,244
+Vin de bordeaux de haut,2,2,vin de bordeaux de haut,,non,244
+Vin de Bordeaux de ville,17,17,vin de bordeaux de ville,,non,302
+Vin de bordeaux de ville,2,2,vin de bordeaux de ville,,non,302
+Vin de Bordeaux en bouteilles,4,4,vin de bordeaux en bouteilles,,non,4
+Vin de Bordeaux en muid,2,2,vin de bordeaux en muid,,non,2
+Vin de Bordeaux médiocre,1,1,vin de bordeaux médiocre,,non,1
+Vin de borgogne,1,1,vin de bourgogne,,non,583
 Vin de Boubonne,1,1,vin de Bourbonne,x,non,1
-Vin de bougogne,2,2,vin de Bourgogne,,non,583
-Vin de Bourdeaux,4,4,vin de Bordeaux,,non,1137
-Vin de bourdeaux,2,2,vin de Bordeaux,,non,1137
+Vin de bougogne,2,2,vin de bourgogne,,non,583
+Vin de Bourdeaux,4,4,vin de bordeaux,,non,1137
+Vin de bourdeaux,2,2,vin de bordeaux,,non,1137
 Vin de Bourg,21,21,vin de Bourg,,non,37
 Vin de bourg,5,5,vin de Bourg,,non,37
-Vin de Bourgogne,127,127,vin de Bourgogne,,non,583
-Vin de bourgogne,58,61,vin de Bourgogne,,non,583
-vin de Bourgogne,0,1,vin de Bourgogne,,non,583
-Vin de Bourgogne d'Auxerre,2,2,vin de Bourgogne d'Auxerre,,non,9
-Vin de Bourgogne de Beaune,1,1,vin de Bourgogne de Beaune,,non,117
-Vin de Bourgogne de Pomart,1,1,vin de Bourgogne de Pommard,,non,1
-Vin de Bourgogne en bouteilles,2,2,vin de Bourgogne en bouteilles,,non,11
-Vin de bourgogne et champagne,0,129,vin de Bourgogne et Champagne,,non,129
-Vin de Bourgonne,1,1,vin de Bourgogne,,non,583
-Vin de Bourguogne,1,1,vin de Bourgogne,,non,583
+Vin de Bourgogne,127,127,vin de bourgogne,,non,583
+Vin de bourgogne,58,61,vin de bourgogne,,non,583
+vin de Bourgogne,0,1,vin de bourgogne,,non,583
+Vin de Bourgogne d'Auxerre,2,2,vin de bourgogne d'Auxerre,,non,9
+Vin de Bourgogne de Beaune,1,1,vin de bourgogne de Beaune,,non,117
+Vin de Bourgogne de Pomart,1,1,vin de bourgogne de Pommard,,non,1
+Vin de Bourgogne en bouteilles,2,2,vin de bourgogne en bouteilles,,non,11
+Vin de bourgogne et champagne,0,129,vin de bourgogne et champagne,,non,129
+Vin de Bourgonne,1,1,vin de bourgogne,,non,583
+Vin de Bourguogne,1,1,vin de bourgogne,,non,583
 Vin de braye,1,1,vin de Blaye,x,non,124
 Vin de Cabreton,2,2,vin de Cabreton,,non,5
 Vin de cabreton,1,1,vin de Cabreton,,non,5
@@ -64704,14 +64704,14 @@ Vin de Cette,3,3,vin de Cette,,non,8
 Vin de cette,5,5,vin de Cette,,non,8
 Vin de Cézac,1,1,vin de Tezac,,non,2
 Vin de Chablis,1,1,vin de Chablis,,non,1
-Vin de Champagne,111,111,vin de Champagne,,non,607
-Vin de champagne,118,121,vin de Champagne,,non,607
-Vin de Champagne de montagne,1,1,vin de Champagne de montagne,,non,71
-Vin de champagne en bouteilles,7,7,vin de Champagne en bouteilles,,non,21
-Vin de Champagne et liqueur,1,1,vin de Champagne et liqueurs,,non,1
-Vin de Champaigne,1,1,vin de Champagne,,non,607
-Vin de champange,2,2,vin de Champagne,,non,607
-Vin de champpagne,1,1,vin de Champagne,,non,607
+Vin de Champagne,111,111,vin de champagne,,non,607
+Vin de champagne,118,121,vin de champagne,,non,607
+Vin de Champagne de montagne,1,1,vin de champagne de montagne,,non,71
+Vin de champagne en bouteilles,7,7,vin de champagne en bouteilles,,non,21
+Vin de Champagne et liqueur,1,1,vin de champagne et liqueurs,,non,1
+Vin de Champaigne,1,1,vin de champagne,,non,607
+Vin de champange,2,2,vin de champagne,,non,607
+Vin de champpagne,1,1,vin de champagne,,non,607
 Vin de Charante,1,1,vin de Charente,,non,26
 Vin de charante,1,1,vin de Charente,,non,26
 Vin de Charente,14,14,vin de Charente,,non,26
@@ -64770,7 +64770,7 @@ Vin de forest,1,1,vin de forêt,,non,2
 Vin de foret,1,1,vin de forêt,,non,2
 Vin de France,242,242,vin de France,,non,307
 Vin de france,1,1,vin de France,,non,307
-Vin de France ; De bordeaux,1,1,vin de France de Bordeaux,,non,19
+Vin de France ; De bordeaux,1,1,vin de France de bordeaux,,non,19
 Vin de France bouteilles,1,1,vin de France bouteilles,,non,2
 Vin de France en bouteilles,1,1,vin de France en bouteilles,,non,1
 Vin de Franche comté,4,4,vin de Franche-Comté,,non,7
@@ -64957,7 +64957,7 @@ Vin de velle,1,1,vin de ville,x,non,730
 Vin de viille,4,4,vin de ville,,non,730
 Vin de Ville,2,2,vin de ville,,non,730
 Vin de ville,595,595,vin de ville,,non,730
-Vin de ville de Bordeaux,2,2,vin de ville de Bordeaux,,non,2
+Vin de ville de Bordeaux,2,2,vin de ville de bordeaux,,non,2
 Vin de ville de Renvoye,1,1,vin de ville de renvoi,,non,1
 Vin de Xeres,6,6,vin de Xérès,,non,58
 Vin de xeres,2,2,vin de Xérès,,non,58
@@ -65120,25 +65120,25 @@ Vin; d'Espagne; de Rota,1,1,vin d'Espagne de Rota,,non,7
 Vin; d'Orleans,1,1,vin d'Orléans,,non,43
 Vin; de Barrois,1,1,vin du Barrois,,non,34
 Vin; de Bayonne,1,1,vin de Bayonne,,non,10
-Vin; de Bordeaux,8,8,vin de Bordeaux,,non,1137
-Vin; de Bordeaux; de Blaye,4,4,vin de Bordeaux de Blaye,,non,50
-Vin; de Bordeaux; de Bourg,2,2,vin de Bordeaux de Bourg,,non,13
-Vin; de Bordeaux; de haut,7,7,vin de Bordeaux de haut,,non,244
-Vin; de Bordeaux; de Medoc,1,1,vin de Bordeaux de Médoc,,non,2
-Vin; de Bordeaux; de Ville,9,9,vin de Bordeaux de ville,,non,302
-Vin; de Bourgogne,14,14,vin de Bourgogne,,non,583
-Vin; de Bourgogne; de Beaune,8,8,vin de Bourgogne de Beaune,,non,117
-Vin; de Bourgogne; de Dijon,5,5,vin de Bourgogne de Dijon,,non,106
-Vin; de Bourgogne; de Macon,2,2,vin de Bourgogne de Mâcon,,non,39
-Vin; de Bourgogne; de Nuyr,6,6,vin de Bourgogne de Nuits,,non,74
-Vin; de Bourgogne; de Tonnerre,1,1,vin de Bourgogne de Tonnerre,,non,3
+Vin; de Bordeaux,8,8,vin de bordeaux,,non,1137
+Vin; de Bordeaux; de Blaye,4,4,vin de bordeaux de Blaye,,non,50
+Vin; de Bordeaux; de Bourg,2,2,vin de bordeaux de Bourg,,non,13
+Vin; de Bordeaux; de haut,7,7,vin de bordeaux de haut,,non,244
+Vin; de Bordeaux; de Medoc,1,1,vin de bordeaux de Médoc,,non,2
+Vin; de Bordeaux; de Ville,9,9,vin de bordeaux de ville,,non,302
+Vin; de Bourgogne,14,14,vin de bourgogne,,non,583
+Vin; de Bourgogne; de Beaune,8,8,vin de bourgogne de Beaune,,non,117
+Vin; de Bourgogne; de Dijon,5,5,vin de bourgogne de Dijon,,non,106
+Vin; de Bourgogne; de Macon,2,2,vin de bourgogne de Mâcon,,non,39
+Vin; de Bourgogne; de Nuyr,6,6,vin de bourgogne de Nuits,,non,74
+Vin; de Bourgogne; de Tonnerre,1,1,vin de bourgogne de Tonnerre,,non,3
 Vin; de Cahors,1,1,vin de Cahors,,non,21
 Vin; de Canarie,3,3,vin des Canaries,,non,179
-Vin; de Champagne,9,9,vin de Champagne,,non,607
-Vin; de Champagne; de Chaalons,1,1,vin de Champagne de Châlon,,non,27
-Vin; de Champagne; de Montagne,4,4,vin de Champagne de montagne,,non,71
-Vin; de Champagne; de Reims,8,8,vin de Champagne de Reims,,non,184
-Vin; de Champagne; de Riviere,2,2,vin de Champagne de rivière,,non,45
+Vin; de Champagne,9,9,vin de champagne,,non,607
+Vin; de Champagne; de Chaalons,1,1,vin de champagne de Châlon,,non,27
+Vin; de Champagne; de Montagne,4,4,vin de champagne de montagne,,non,71
+Vin; de Champagne; de Reims,8,8,vin de champagne de Reims,,non,184
+Vin; de Champagne; de Riviere,2,2,vin de champagne de rivière,,non,45
 Vin; de Chipres,6,6,vin de Chypre,,non,231
 Vin; de Cognac,5,5,vin de Cognac,,non,244
 Vin; de Comté,2,2,vin de Comté,,non,46
@@ -65224,26 +65224,26 @@ Vins ; communs,1,1,vin commun,,non,15
 Vins ; d'Espagne,8,8,vin d'Espagne,,non,614
 Vins ; d'Orléans,1,1,vin d'Orléans,,non,43
 "Vins ; de Benicarlo, dernière récolte",1,1,vin de Benicarlo dernière récolte,,non,1
-Vins ; de Bordeaux,23,23,vin de Bordeaux,,non,1137
-Vins ; de Bourgogne,6,6,vin de Bourgogne,,non,583
-Vins ; de Champagne,5,5,vin de Champagne,,non,607
-Vins ; de Champagne ; en bouteilles,2,2,vin de Champagne en bouteilles,,non,21
-Vins ; de Champagne ; en muids,2,2,vin de Champagne en muid,,non,2
+Vins ; de Bordeaux,23,23,vin de bordeaux,,non,1137
+Vins ; de Bourgogne,6,6,vin de bourgogne,,non,583
+Vins ; de Champagne,5,5,vin de champagne,,non,607
+Vins ; de Champagne ; en bouteilles,2,2,vin de champagne en bouteilles,,non,21
+Vins ; de Champagne ; en muids,2,2,vin de champagne en muid,,non,2
 Vins ; de Flandres,1,1,vin de Flandre,,non,1
 Vins ; de France,1,1,vin de France,,non,307
 Vins ; de France ; Commun,1,1,vin de France commun,,non,1
 Vins ; de France ; D'anjou,3,3,vin de France d'Anjou,,non,6
 Vins ; de France ; D'Orléans,1,1,vin de France d'Orléans,,non,1
-Vins ; de France ; de Bordeaux,0,0,vin de France de Bordeaux,,oui,19
-Vins ; De France ; De Bordeaux au muid,20,20,vin de France de Bordeaux au muid,,non,20
-Vins ; De France ; De Bordeaux de retour,2,2,vin de France de Bordeaux de retour,,non,2
-Vins ; De France ; De Bordeaux en bouteilles,3,3,vin de France de Bordeaux en bouteilles,,non,4
-Vins ; de France ; de Bourgogne,0,0,vin de France de Bourgogne,,oui,5
-Vins ; De France ; De Bourgogne en Bouteilles,6,6,vin de France de Bourgogne en Bouteilles,,non,6
-Vins ; De France ; De Bourgogne en muid,14,14,vin de France de Bourgogne en muid,,non,14
-Vins ; de France ; de Champagne,0,0,vin de France de Champagne,,oui,3
-Vins ; De France ; De champagne en bouteilles,10,10,vin de France de Champagne en bouteilles,,non,13
-Vins ; De France ; De champagne en muid,10,10,vin de France de Champagne en muid,,non,10
+Vins ; de France ; de Bordeaux,0,0,vin de France de bordeaux,,oui,19
+Vins ; De France ; De Bordeaux au muid,20,20,vin de France de bordeaux au muid,,non,20
+Vins ; De France ; De Bordeaux de retour,2,2,vin de France de bordeaux de retour,,non,2
+Vins ; De France ; De Bordeaux en bouteilles,3,3,vin de France de bordeaux en bouteilles,,non,4
+Vins ; de France ; de Bourgogne,0,0,vin de France de bourgogne,,oui,5
+Vins ; De France ; De Bourgogne en Bouteilles,6,6,vin de France de bourgogne en bouteilles,,non,6
+Vins ; De France ; De Bourgogne en muid,14,14,vin de France de bourgogne en muid,,non,14
+Vins ; de France ; de Champagne,0,0,vin de France de champagne,,oui,3
+Vins ; De France ; De champagne en bouteilles,10,10,vin de France de champagne en bouteilles,,non,13
+Vins ; De France ; De champagne en muid,10,10,vin de France de champagne en muid,,non,10
 Vins ; De France ; de Dauphine,1,1,vin de France du Dauphiné,,non,1
 Vins ; de France ; de Gascogne,0,0,vin de France de Gascogne,,oui,0
 Vins ; de France ; De languedoc,15,15,vin de France du Languedoc,,non,16
@@ -65366,27 +65366,27 @@ Vins d'Espagne,2,2,vin d'Espagne,,non,614
 Vins d'espagne,1,1,vin d'Espagne,,non,614
 Vins d'Orléans,1,1,vin d'Orléans,,non,43
 Vins de Béarn et Gascogne,1,1,vin du Béarn et Gascogne,x,non,1
-Vins de Bordeaux,160,160,vin de Bordeaux,,non,1137
-Vins de Bordeaux et de Guyenne,2,2,vin de Bordeaux et de Guyenne,,non,2
-Vins de Bordeaux fins,13,13,vin de Bordeaux fin,,non,13
-Vins de Bordeaux fins en bouteilles,25,25,vin de Bordeaux fin en bouteilles,,non,25
-Vins de Bordeaux ordinaires,41,41,vin de Bordeaux ordinaire,,non,41
-Vins de Bordeaux ou Guienne,8,8,vin de Bordeaux ou Guyenne,,non,8
-Vins de Bourgogne,16,16,vin de Bourgogne,,non,583
-Vins de Bourgogne en bouteille,2,2,vin de Bourgogne en bouteilles,,non,11
+Vins de Bordeaux,160,160,vin de bordeaux,,non,1137
+Vins de Bordeaux et de Guyenne,2,2,vin de bordeaux et de Guyenne,,non,2
+Vins de Bordeaux fins,13,13,vin de bordeaux fin,,non,13
+Vins de Bordeaux fins en bouteilles,25,25,vin de bordeaux fin en bouteilles,,non,25
+Vins de Bordeaux ordinaires,41,41,vin de bordeaux ordinaire,,non,41
+Vins de Bordeaux ou Guienne,8,8,vin de bordeaux ou Guyenne,,non,8
+Vins de Bourgogne,16,16,vin de bourgogne,,non,583
+Vins de Bourgogne en bouteille,2,2,vin de bourgogne en bouteilles,,non,11
 Vins de calabre,1,1,vin de Calabre,,non,1
 Vins de Chalosse,3,3,vin de Chalosse,,non,3
-Vins de Champagne,17,17,vin de Champagne,,non,607
+Vins de Champagne,17,17,vin de champagne,,non,607
 Vins de chypre,3,3,vin de Chypre,,non,231
 Vins de Comté,4,4,vin de Comté,,non,46
 Vins de France,2,2,vin de France,,non,307
 Vins de France ; D'anjou,3,3,vin de France d'Anjou,,non,6
-Vins de France ; De Bordeaux,18,18,vin de France de Bordeaux,,non,19
-Vins de France ; De Bordeaux en bouteilles,1,1,vin de France de Bordeaux en bouteilles,,non,4
-Vins de France ; De Bourgogne,5,5,vin de France de Bourgogne,,non,5
-Vins de France ; De Bourgogne en bouteilles,2,2,vin de France de Bourgogne en bouteilles,,non,2
-Vins de France ; De champagne,3,3,vin de France de Champagne,,non,3
-Vins de France ; De champagne en bouteilles,3,3,vin de France de Champagne en bouteilles,,non,13
+Vins de France ; De Bordeaux,18,18,vin de France de bordeaux,,non,19
+Vins de France ; De Bordeaux en bouteilles,1,1,vin de France de bordeaux en bouteilles,,non,4
+Vins de France ; De Bourgogne,5,5,vin de France de bourgogne,,non,5
+Vins de France ; De Bourgogne en bouteilles,2,2,vin de France de bourgogne en bouteilles,,non,2
+Vins de France ; De champagne,3,3,vin de France de champagne,,non,3
+Vins de France ; De champagne en bouteilles,3,3,vin de France de champagne en bouteilles,,non,13
 Vins de France ; De Conté,1,1,vin de France de Comté,,non,1
 Vins de France ; De Coulauges,1,1,vin de France de Coulanges,x,non,1
 Vins de France ; De Languedoc,1,1,vin de France du Languedoc,,non,16
@@ -65434,7 +65434,7 @@ Vins et autres boissons ; bierre,6,6,vin et autres boissons bière,,non,6
 Vins et autres boissons ; cidre,3,3,vin et autres boissons cidre,,non,3
 Vins et autres boissons ; vin ; de liqueurs ; de différentes espèces,6,6,vin et autres boissons vin de liqueurs de différente espèce,,non,6
 Vins et autres boissons ; vin ; divers,6,6,vin et autres boissons vin divers,,non,6
-Vins et autres boissons ; vin ; divers ; de Bordeaux,6,6,vin et autres boissons vin divers de Bordeaux,,non,6
+Vins et autres boissons ; vin ; divers ; de Bordeaux,6,6,vin et autres boissons vin divers de bordeaux,,non,6
 Vins et eaux-de-vie,9,9,vin et eau-de-vie,,non,9
 Vins étranger d'Espagne,1,1,vin étranger d'Espagne,,non,19
 Vins étrangers de toutes sortes,2,2,vin étranger de toutes sortes,,non,2
@@ -65445,7 +65445,7 @@ Vins ordinaires divers,12,12,vin ordinaire divers,,non,12
 Vins ordinaires et divers,11,11,vin ordinaire et divers,,non,11
 Vins rouge,19,19,vin rouge,,non,1105
 Vins rouges,4,4,vin rouge,,non,1105
-Vins Vin de Bourgogne,1,1,vin de Bourgogne,,non,583
+Vins Vin de Bourgogne,1,1,vin de bourgogne,,non,583
 Vins Vin de Guyenne,1,1,vin de Guyenne,,non,4
 Vins Vin de Languedoc,1,1,vin de Languedoc,,non,2
 Vins Vin de Provence,1,1,vin de Provence,,non,134
@@ -65547,7 +65547,7 @@ Voilles ; de batteaux,1,1,voile de bateaux,,non,2
 Voilles ; de navires,1,1,voile de navire,,non,1
 Voilles Neuves,1,1,voile neuve,,non,6
 Voilures,1,1,voilures,,non,1
-Voin de Champagne,1,1,vin de Champagne,,non,607
+Voin de Champagne,1,1,vin de champagne,,non,607
 Voiture,4,4,voitures,,non,147
 Voiture ; de Chafre,1,1,voitures de chafre,x,non,1
 Voiture (carriole),1,1,voitures carriole,,non,1

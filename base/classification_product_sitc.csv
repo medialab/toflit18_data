@@ -1,5 +1,5 @@
 simplification,nbr_occurences_simpl,obsolete,sitc,imprimatur,nbr_occurences_sitc
-,61,non,9c,,12938
+,60,non,9c,,12938
 ???,3236,non,9c,x,12938
 ??? blanc,2,non,9c,x,12938
 ??? brun,2,non,9c,x,12938
@@ -73,8 +73,7 @@ acide vitriolique,4,non,5,x,65259
 acide vitriolique et huile de vitriol,109,non,5,x,65259
 acier,2681,non,6j,x,54449
 acier battu forgé ou laminé,1,non,6j,,54449
-acier brun,1,non,6j,x,54449
-acier brut,11,non,6j,x,54449
+acier brut,12,11,non,6j,x,54449
 acier commun,1,non,6j,x,54449
 acier en barres,9,non,6j,x,54449
 acier en bottes,1,non,6j,,54449
@@ -929,8 +928,7 @@ barres plates de fer étiré de moins de 113 millimètres ou 42 lignes,1,non,2,,
 barres plates de fer étiré de moins de 213 millimètres de largueur multipliée par l'épaisseur,1,non,2,,142036
 barres plates de fer étiré de plus de 366 millimètres de largeur multipliée par l'épaisseur,1,non,2,,142036
 barres plates de fer étiré de plus de 366 millimètres ou 72 lignes,1,non,2,,142036
-barres pour édifices,1,non,2,,142036
-barres pour édifiées,1,non,9c,,12938
+barres pour édifices,2,1,non,2,,142036
 barres rondes de fer étiré,6,non,2,,142036
 barres rondes de fer étiré de 15 millimètres et plus de diamètres,1,non,2,,142036
 barres rondes de fer étiré de 15 millimètres ou 7 lignes et plus de diamètres,1,non,2,,142036
@@ -1735,7 +1733,7 @@ bois de grenadille,3,non,2,x,142036
 bois de grenadille en bûches,1,non,2,,142036
 bois de grignon,9,non,2,,142036
 bois de Hambourg,0,non,2,x,142036
-bois de Hambours en bâton,1,non,2,,142036
+bois de Hambourg en bâton,1,non,2,,142036
 bois de hêtre,12,non,2,,142036
 bois de Honduras,1,non,2,x,142036
 bois de Honduras en bûches,1,non,2,x,142036
@@ -1771,6 +1769,7 @@ bois de Pernambouc moulu,8,non,5,x,65259
 bois de Pernambouc râpé,2,non,5,x,65259
 bois de pin,917,non,2,x,142036
 bois de pin de construction,21,non,2,,142036
+bois de pinceaux planches,1,non,9c,,12938
 bois de pourpre,1,non,2,x,142036
 bois de Provence,1,non,2,x,142036
 bois de Provence Pernambouc et Campêche,3,non,2,x,142036
@@ -1801,7 +1800,6 @@ bois de santal moulu,143,non,5,x,65259
 bois de santal mouton,1,non,9b,x,38135
 bois de santal pour teinture,1,non,5,x,65259
 bois de santal rouge,4,non,2,,142036
-bois de sap,0,non,2,x,142036
 bois de sapin,113,non,2,x,142036
 bois de sapin de 18 pieds,1,non,6b,,36714
 bois de sapin de 2 à 3 pieds,1,non,6b,x,36714
@@ -1819,8 +1817,7 @@ bois de sappan moulu pour teindre,1,non,6b,,36714
 bois de sappan pour teindre,1,non,6b,,36714
 bois de sassafras,28,non,2,x,142036
 bois de sassafras moulu,1,non,5,x,65259
-bois de saule,1,non,6b,,36714
-bois de saune,1,non,2,x,142036
+bois de saule,2,1,non,6b,,36714
 bois de Sayan,1,non,2,,142036
 bois de sciage,1,non,2,,142036
 bois de selles,3,non,6b,x,36714
@@ -2344,8 +2341,7 @@ boules de bois,11,non,6b,x,36714
 boules de buis,13,non,8,x,76278
 boules de canons,2,oui,8,x,76278
 boules de fer,1,non,6j,x,54449
-boules de mail,10,non,8,x,76278
-boules de mais,1,non,9c,,12938
+boules de mail,11,10,non,8,x,76278
 boules de marbre,8,non,8,x,76278
 boules de marbre pour jouets d'enfant,2,non,8,x,76278
 boules de métal blanc,2,non,6j,x,54449
@@ -2682,8 +2678,7 @@ bras de bois à chandelle,1,oui,8,,76278
 bras de bois pour chandelle,1,non,8,,76278
 bras de cheminée,4,non,9c,x,12938
 bras de soie,1,non,6f,x,17364
-braserie,1,non,9c,,12938
-brasserie,0,non,9c,,12938
+brasserie,1,0,non,9c,,12938
 braux,1,non,9c,,12938
 brebis,29,non,0a,x,134714
 brebis en vie,1,non,0a,,134714
@@ -3376,8 +3371,7 @@ carosses et harnais,1,non,7,,12858
 carotte,13,non,0a,x,134714
 carotte d'enfant,1,non,9c,,12938
 carottes,4,oui,0a,x,134714
-carou,1,non,9c,,12938
-caroube,146,non,0a,,134714
+caroube,147,146,non,0a,,134714
 carpe,8,non,0a,,134714
 carpe et tanche,1,non,0a,,134714
 carpeaux alevins,5,non,0a,x,134714
@@ -4279,7 +4273,7 @@ chemises de toile guingans,20,non,8,,76278
 chemises de toile rayée,2,non,8,,76278
 chemises fines,37,non,8,,76278
 chemises garnies,245,non,8,x,76278
-chemises garnies de Batiste,2,non,8,,76278
+chemises garnies de batiste,2,non,8,,76278
 chemises garnies de mousseline,4,non,8,x,76278
 chemises garnies de paille,1,non,8,x,76278
 chemises garnies et fines,3,non,8,,76278
@@ -4531,7 +4525,7 @@ cire en pain,7,non,4,x,22232
 cire et chandelle de cire,2,non,9b,x,38135
 cire grasse,1,non,4,x,22232
 cire jaune,1493,non,4,x,22232
-cire jaune du levant,1,non,4,x,22232
+cire jaune du Levant,1,non,4,x,22232
 cire jaune en bougie et chandelle,2,non,8,x,76278
 cire jaune en cierges et flambeaux,77,non,8,,76278
 cire jaune en pain,131,non,4,x,22232
@@ -4664,10 +4658,9 @@ coco vert,3,non,0b,x,36643
 cocons,6,non,2,x,142036
 cocons de soie,144,non,2,x,142036
 cocons de vers à soie,3,non,2,,142036
-coctif,1,non,9c,,12938
 cocullus,3,non,9c,,12938
 coddes blancs,5,non,9c,,12938
-coëtif,12,non,9c,,12938
+coëtif,13,non,9c,,12938
 cœurs de bœuf,3,non,0a,x,134714
 coffres,11,non,8,x,76278
 coffres à étuve,2,non,8,x,76278
@@ -4720,8 +4713,7 @@ col à femme,1,non,8,,76278
 colins,1,non,0a,x,134714
 colis,1,non,9c,,12938
 colle,232,non,5,x,65259
-colle à papetier,13,non,5,x,65259
-colle à papier,4,non,5,x,65259
+colle à papier,17,4,non,5,x,65259
 colle à poisson,1,non,5,x,65259
 colle claire,2,non,5,,65259
 colle commune,195,non,5,x,65259
@@ -4848,8 +4840,7 @@ coquilles de Saint-Jacques,1,non,9c,,12938
 corail,208,non,2,x,142036
 corail blanc,10,non,2,x,142036
 corail blanc et rouge ouvré,2,non,8,,76278
-corail brun,4,non,2,x,142036
-corail brut,218,non,2,x,142036
+corail brut,222,218,non,2,x,142036
 corail brut et non monté et taillé,22,non,2,x,142036
 corail brut et taillé,23,non,2,x,142036
 corail de jardin,56,non,2,x,142036
@@ -5356,7 +5347,6 @@ crapaudines de fer,2,non,6j,x,54449
 crapaudines de fonte,13,non,6j,x,54449
 crapaudines de fonte de fer,4,oui,6j,x,54449
 crapaudines de potin,1,non,6j,,54449
-crasse,1,non,2,,142036
 crasse d'alquifoux,1,non,2,x,142036
 crasse d'amidon,1,non,2,x,142036
 crasse d'huile,71,non,2,x,142036
@@ -5389,6 +5379,7 @@ crayons fins de pastel et laque et lack-lack des Indes,21,non,9b,,38135
 crayons noirs,10,non,8,x,76278
 crayons rouges,93,non,8,,76278
 crayons simples de pierre,5,non,8,,76278
+cresse,1,non,2,,142036
 crème,2,non,0a,x,134714
 crème de tartre,610,non,5,x,65259
 crêpe,10,non,6i,x,10754
@@ -5572,8 +5563,7 @@ cuirs de buffletin,1,non,6a,,25998
 cuirs de cerf en poil,1,non,6a,x,25998
 cuirs de cheval,9,non,6a,x,25998
 cuirs de cheval en poil,46,non,6a,x,25998
-cuirs de cheval tanné,1,non,6a,,25998
-cuirs de cheval tannés,97,non,6a,x,25998
+cuirs de cheval tannés,98,97,non,6a,x,25998
 cuirs de chèvre en poil,1,non,6a,,25998
 cuirs de chevreau,1,non,6a,,25998
 cuirs de fer et en poil,1,non,9c,,12938
@@ -5585,7 +5575,7 @@ cuirs de Hollande,1,non,6a,,25998
 cuirs de Hongrie,38,non,6a,x,25998
 cuirs de jument tannés,1,non,6a,,25998
 cuirs de loup,1,non,6a,x,25998
-cuirs de moscovie,4,non,6a,x,25998
+cuirs de Moscovie,4,non,6a,x,25998
 cuirs de mule en poil,1,non,6a,,25998
 cuirs de poil,3,non,6a,x,25998
 cuirs de poil en peaux,1,non,6a,,25998
@@ -5660,7 +5650,6 @@ cuirs secs en poil de vache,1,non,6a,x,25998
 cuirs secs en poil des Îles,1,non,6a,,25998
 cuirs secs et salés,4,non,6a,x,25998
 cuirs secs et tannés,1,non,6a,,25998
-cuirs tannées forts,0,non,6a,x,25998
 cuirs tannés,377,non,6a,x,25998
 cuirs tannés de vache,476,non,6a,x,25998
 cuirs tannés de veau,6,non,6a,,25998
@@ -5705,9 +5694,8 @@ cuivre battu laminé,1,non,6j,,54449
 cuivre battu ou laminé à toutes destinations,1,non,6j,,54449
 cuivre blanc,1,non,6j,,54449
 cuivre bronzé,1,non,6j,x,54449
-cuivre brun,19,non,6j,x,54449
 cuivre brun et cuivre rouge,8,non,6j,x,54449
-cuivre brut,468,non,6j,x,54449
+cuivre brut,487,468,non,6j,x,54449
 cuivre brut en pain,1,non,6j,,54449
 cuivre brut et rouge,12,non,6j,x,54449
 cuivre brut vieux,7,non,6j,,54449
@@ -5753,8 +5741,7 @@ cuivre fer plomb,1,non,6j,,54449
 cuivre forgé,2,non,6j,x,54449
 cuivre jaune,104,non,6j,x,54449
 cuivre jaune avec calamine,3,non,6j,x,54449
-cuivre jaune brun,1,non,6j,x,54449
-cuivre jaune brut,10,non,6j,x,54449
+cuivre jaune brut,11,10,non,6j,x,54449
 cuivre jaune en fourrure,1,non,6j,,54449
 cuivre jaune et rouge,9,non,6j,x,54449
 cuivre jaune fondu,7,non,6j,x,54449
@@ -6059,7 +6046,7 @@ dents de cheval marin,4,non,2,x,142036
 dents de chien marin,2,non,2,x,142036
 dents de vache marine,16,non,2,,142036
 dépêche,1,non,9c,,12938
-der demi-plat,1,non,9c,,12938
+fer demi-plat,1,non,9c,,12938
 derle,82,non,9c,,12938
 dés,1,non,9b,,38135
 dés à coudre,43,non,6j,,54449
@@ -6633,8 +6620,7 @@ ducatons,1,non,9a,,1641
 duffel,10,non,6e,x,20974
 duffel teint,68,non,6e,x,20974
 durance grosse étoffe de laine,1,non,6e,,20974
-duves,1,non,2,,142036
-duvet,25,non,2,x,142036
+duvet,26,25,non,2,x,142036
 duvet de plumes,2,non,2,,142036
 duvet de plumes de canard cygne et oie,5,non,2,,142036
 duvet fin,1,non,2,,142036
@@ -6707,8 +6693,7 @@ eau de pin,27,non,5,x,65259
 eau de Plombières,2,non,5,x,65259
 eau de poix,6,non,5,x,65259
 eau de poix raze,1,non,5,x,65259
-eau de raisin,72,non,5,x,65259
-eau de raison,1,non,5,x,65259
+eau de raisin,73,72,non,5,x,65259
 eau de rave,2,oui,5,,65259
 eau de raze,4,oui,5,x,65259
 eau de résine,8,non,5,,65259
@@ -6876,7 +6861,6 @@ eau-forte huile de vitriol le dania,1,non,9c,,12938
 échouements et prises,2,oui,9b,x,38135
 éclisses de bois,6,non,6b,,36714
 écluses de fer,1,non,7,,12858
-écope,0,non,6b,x,36714
 écopes,50,non,6b,x,36714
 écopes de sapin,2,non,6b,x,36714
 écorce,65,non,2,x,142036
@@ -6977,7 +6961,7 @@ elegias,2,non,9c,,12938
 élixir purgatif,2,non,5,x,65259
 ellébore,7,non,2,x,142036
 ellébore blanc,1,non,2,x,142036
-émail,67,non,6k,x,24300
+émail,68,non,6k,x,24300
 émail brut,3,non,6k,x,24300
 émail en grabeau,1,non,2,,142036
 émail en pain,1,non,6k,,24300
@@ -7105,7 +7089,6 @@ equeurs,0,non,9c,,12938
 equine,2,non,9c,,12938
 ergots de bœuf,14,non,2,x,142036
 ergots de caret,1,non,2,x,142036
-érnail,1,non,6k,x,24300
 escabelles,2,non,8,x,76278
 escamitte,106,non,6g,x,17792
 escamotte,4,non,9c,,12938
@@ -7226,16 +7209,14 @@ esprit de coclearia,10,non,5,x,65259
 esprit de corne de cerf,3,non,5,x,65259
 esprit de coton,1,non,5,x,65259
 esprit de feuilles d'orange,1,non,5,,65259
-esprit de fil,1,non,5,x,65259
 esprit de fleurs d'oranger,9,non,5,,65259
 esprit de lavande,3,non,5,x,65259
 esprit de limon,4,non,5,x,65259
 esprit de miroly,1,non,5,,65259
-esprit de myrrhe,1,non,5,x,65259
-esprit de myrthe,1,non,5,,65259
+esprit de myrrhe,2,non,5,x,65259
 esprit de nitre,12,non,5,x,65259
 esprit de romarin,4,non,5,x,65259
-esprit de sel,13,non,5,x,65259
+esprit de sel,14,non,5,x,65259
 esprit de sel ammoniac,2,non,5,x,65259
 esprit de sel marin,1,non,5,x,65259
 esprit de soufre,11,non,5,x,65259
@@ -7367,7 +7348,6 @@ etalchasse,2,non,9c,,12938
 étamine d'Amiens,14,non,6e,x,20974
 étamine d'argent,2,non,6i,,10754
 étamine d'Auvergne,17,non,6i,,10754
-étamine de Acims,0,non,6i,x,10754
 étamine de belzamine,4,non,6i,x,10754
 étamine de laine,674,non,6e,x,20974
 étamine de laine d'Angleterre,2,non,6e,x,20974
@@ -7552,7 +7532,6 @@ etendelle,3,non,6e,x,20974
 étoffe de laine en croisé,1,non,6e,x,20974
 étoffe de laine en quart de soie,1,non,6f,,17364
 étoffe de laine en raze de castor,5,non,6e,x,20974
-étoffe de laine en sarain,1,non,6e,x,20974
 étoffe de laine et de fil,1,non,6i,x,10754
 étoffe de laine et de poil,33,non,6e,x,20974
 étoffe de laine et de soie,171,non,6f,x,17364
@@ -7980,7 +7959,7 @@ favelottes en gerbe,13,non,9c,,12938
 fayoles,13,oui,9c,,12938
 fayots,2,oui,9c,,12938
 fébrifuge,1,non,5,x,65259
-fen en bandes et en barres,4,non,6j,,54449
+fer en bandes et en barres,4,non,6j,,54449
 fenêtre de noyer,1,non,8,,76278
 fenouil,38,non,0a,x,134714
 fenouil de Florence,2,non,0a,,134714
@@ -8008,8 +7987,7 @@ fer brut,4,non,6j,x,54449
 fer brut de fonte,5,oui,6j,x,54449
 fer carré,16,non,6j,,54449
 fer caverges,4,non,6j,,54449
-fer coudé,2,non,6j,x,54449
-fer coulé,330,non,6j,x,54449
+fer coulé,332,330,non,6j,x,54449
 fer coulé en fonte,1,oui,6j,,54449
 fer coulé en gueuse,11,non,6j,,54449
 fer coulé et battu,1,non,6j,,54449
@@ -8153,7 +8131,7 @@ fer vieux ouvré,1,non,6j,,54449
 fer-blanc,1558,non,6j,x,54449
 fer-blanc brut,2,non,6j,,54449
 fer-blanc de 450 feuilles,4,non,6j,,54449
-Fer-blanc de 600 feuilles,1,non,6j,,54449
+fer-blanc de 600 feuilles,1,non,6j,,54449
 fer-blanc double,23,non,6j,,54449
 fer-blanc double de 450 feuilles,1,non,6j,,54449
 fer-blanc en bottes,1,non,6j,,54449
@@ -9099,8 +9077,7 @@ fromage national,1,non,0a,,134714
 fromage pour l'entrepôt de la Compagnie des Indes,1,non,0a,,134714
 froment,40,non,0a,,134714
 frottoir,1,non,6j,,54449
-fruits,915,non,0a,x,134714
-fruits ?,1,non,0a,,134714
+fruits,916,915,non,0a,x,134714
 fruits à dénommer,2,non,0a,,134714
 fruits à distiller,1,non,0a,,134714
 fruits à l'eau-de-vie,2,non,0a,,134714
@@ -9307,7 +9284,7 @@ galon de fleuret,37,non,6f,x,17364
 galon de laine,23,non,6e,x,20974
 galon de livrée,13,non,6i,x,10754
 galon de livrée de soie,1,non,6f,,17364
-galon de livrée du roi,1,non,6i,x,10754
+galon de livrée du Roi,1,non,6i,x,10754
 galon de peau,2,non,6a,x,25998
 galon de sistème,1,non,6i,x,10754
 galon de soie,53,non,6f,x,17364
@@ -9428,7 +9405,6 @@ gants parfumés,1,non,8,x,76278
 gants pour homme,2,non,8,,76278
 ganuers,1,non,9c,,12938
 ganvette à faire des ancres,1,non,9c,,12938
-garage,0,non,9c,,12938
 garance,1205,non,5,x,65259
 garance billons,36,non,9c,x,12938
 garance blanche,1,non,5,,65259
@@ -9776,8 +9752,7 @@ gomme de dragon,1,non,9c,,12938
 gomme de gaïac,69,non,2,x,142036
 gomme de galbanum,2,non,2,x,142036
 gomme de geda,5,non,2,x,142036
-gomme de giette,1,non,9c,,12938
-gomme de gutte,1,non,5,x,65259
+gomme de gutte,2,non,5,x,65259
 gomme de palme,1,non,2,x,142036
 gomme de palmier,1,non,2,,142036
 gomme de pays,6,non,2,,142036
@@ -9897,9 +9872,8 @@ graine commune,1,non,2,,142036
 graine d'abrus,1,non,2,,142036
 graine d'absinthe,1,non,2,,142036
 graine d'acacia,1,non,2,,142036
-graine d'alipiste,1,non,2,,142036
 graine d'alizari,6,non,2,x,142036
-graine d'alpiste,24,non,2,x,142036
+graine d'alpiste,25,non,2,x,142036
 graine d'ambrette,29,non,2,x,142036
 graine d'ameas,1,non,2,x,142036
 graine d'amome,3,non,2,,142036
@@ -9940,7 +9914,7 @@ graine de brion,1,non,2,,142036
 graine de brocoli,1,non,2,,142036
 graine de buisson,27,non,2,x,142036
 graine de caillou,1,non,2,x,142036
-graine de campêche,4,non,2,x,142036
+graine de Campêche,4,non,2,x,142036
 graine de canarico,2,non,2,x,142036
 graine de canaris,159,non,2,,142036
 graine de cardamome,4,non,0a,x,134714
@@ -10550,7 +10524,7 @@ herbes véroniques,1,non,2,,142036
 herbes vulnéraires,25,non,2,,142036
 hermine,37,non,0a,,134714
 herminettes,2,non,6j,,54449
-hermodatte,57,non,2,x,142036
+hermodacte,57,non,2,x,142036
 herse,1,non,6j,,54449
 hesses et hirondelles,1,non,0a,,134714
 hêtre en blocs,1,non,2,,142036
@@ -10645,7 +10619,7 @@ housses galonnées d'or et d'argent,1,non,8,,76278
 housses garnies d'or,2,non,8,,76278
 hubalingue,1,non,9c,,12938
 hubellimeus,1,non,9c,,12938
-huide de codde,1,non,9c,,12938
+huile de codde,1,non,9c,,12938
 huile,4787,non,4,x,22232
 huile à ???,1,non,4,x,22232
 huile à brûler,58,non,3,x,6537
@@ -10710,8 +10684,7 @@ huile de casse cède cédrin genièvre,2,non,5,,65259
 huile de castor,1,non,4,,22232
 huile de chanvre,12,non,4,x,22232
 huile de chien de mer,2,non,4,,22232
-huile de chimie,1,non,5,x,65259
-huile de chimie ?,1,non,5,,65259
+huile de chimie,2,1,non,5,x,65259
 huile de citron bergamote et orange,1,non,5,,65259
 huile de coco,1,non,4,,22232
 huile de colza,0,non,4,,22232
@@ -10779,8 +10752,7 @@ huile de maïs,1,non,4,x,22232
 huile de Majorque,1,non,4,,22232
 huile de marjolaine et sauge,1,non,4,,22232
 huile de menthe,1,non,4,,22232
-huile de morne,2,non,4,x,22232
-huile de morue,104,non,4,x,22232
+huile de morue,106,104,non,4,x,22232
 huile de morue de France,1,oui,4,,22232
 huile de morue étrangère,1,non,4,,22232
 huile de morue française,1,non,4,,22232
@@ -10985,8 +10957,7 @@ instruments pour les arts et les sciences,181,non,8,,76278
 instruments propres aux arts libéraux,10,non,8,x,76278
 instruments propres aux science,2,non,8,,76278
 ipécacuanha,314,non,2,x,142036
-iranis,1,non,9c,,12938
-iris,186,non,2,x,142036
+iris,187,186,non,2,x,142036
 iris de citron,1,non,2,x,142036
 iris de Florence,60,non,2,x,142036
 irtaine,1,oui,9c,x,12938
@@ -11206,9 +11177,8 @@ ladanum,1,non,5,,65259
 lagias,12,non,9c,,12938
 laimes,1,non,9c,,12938
 laimois,1,non,9c,,12938
-lain,1,non,2,x,142036
 lainage couvertures,53,oui,6e,,20974
-laine,1113,non,2,x,142036
+laine,1114,1113,non,2,x,142036
 laine à broder,19,non,2,x,142036
 laine à laver,1,non,2,,142036
 laine à lisières,2,non,2,,142036
@@ -11490,8 +11460,7 @@ lanternes de verre,8,non,8,x,76278
 lanternes de verre décoré,1,non,8,,76278
 lanternes magiques,1,non,8,x,76278
 lapereaux,1,non,0a,,134714
-lapines,1,non,0a,,134714
-lapins,21,non,0a,,134714
+lapins,22,21,non,0a,,134714
 lapis,2,non,5,,65259
 lapis lazuli,6,non,5,,65259
 laque,13,non,5,x,65259
@@ -11505,8 +11474,7 @@ laque fausse,1,non,5,x,65259
 laque fine,1,non,5,,65259
 laque naturelle,7,non,5,,65259
 laque pale,1,non,5,,65259
-laque plane,3,non,5,x,65259
-laque plate,164,non,5,x,65259
+laque plate,167,164,non,5,x,65259
 laque préparée,5,non,5,,65259
 laque ronde,7,non,5,x,65259
 laque rouge,2,non,5,x,65259
@@ -11601,7 +11569,6 @@ licols,3,non,7,,12858
 licols de cuirs,1,non,7,,12858
 licols en sangles,1,non,7,,12858
 licols et sangles,2,non,7,,12858
-licopodes,1,non,???,,7
 lie d'huile,3,non,5,,65259
 lie de bière,2,non,2,,142036
 lie de vin,124,non,5,x,65259
@@ -11923,7 +11890,7 @@ lustres vieux,1,non,8,,76278
 lustrine,17,non,6f,x,17364
 luth,5,non,8,,76278
 luzes,1,non,9c,,12938
-lycopodes,1,non,2,,142036
+lycopodes,2,non,2,,142036
 macaron,1,non,0a,,134714
 macaroni,1,non,0a,,134714
 macarons,5,non,0a,,134714
@@ -11968,7 +11935,7 @@ madriers de,1,non,9c,,12938
 madriers de bois,2,non,6b,x,36714
 madriers de bois à meubles,2,oui,6b,,36714
 madriers de bois d'acajou de 9 à 10 pieds,1,non,6b,,36714
-madriers de bois de cayenne,1,non,6b,,36714
+madriers de bois de Cayenne,1,non,6b,,36714
 madriers de bois de cèdre,1,non,6b,,36714
 madriers de bois de chêne,4,non,6b,,36714
 madriers de bois de Chypre,1,non,6b,,36714
@@ -12142,8 +12109,7 @@ marbre à marbrer couleurs,1,non,2,,142036
 marbre bâtard,0,non,2,,142036
 marbre bille,2,non,2,,142036
 marbre blanc,3,non,2,,142036
-marbre brun,12,non,2,x,142036
-marbre brut,256,non,2,x,142036
+marbre brut,268,256,non,2,x,142036
 marbre brut en morceaux,1,non,2,,142036
 marbre brut en pierres,47,non,2,,142036
 marbre brut équarri en marbre statuaire ébauché,7,non,6k,,24300
@@ -12187,7 +12153,7 @@ marchandises de Flandre,2,non,9b,,38135
 marchandises de foire,2,non,9b,,38135
 marchandises de fonte,1,non,6j,,54449
 marchandises de l'Inde,1,non,9b,,38135
-marchandises de la compagnie des Indes,1,non,9b,,38135
+marchandises de la Compagnie des Indes,1,non,9b,,38135
 marchandises de la Côte,2,non,9b,,38135
 marchandises de la foire de Beaucaire,85,non,9b,,38135
 marchandises de la foire de retour,2,non,9b,,38135
@@ -12383,6 +12349,7 @@ mâtereaux de 37 à 38 pieds,1,non,7,x,12858
 mâtereaux de 38 à 40 pieds,1,non,7,,12858
 mâtereaux de 38 pieds,6,non,7,x,12858
 mâtereaux de 39 à 45 pieds,1,non,7,,12858
+mâtereaux de 4 à 58 pieds,1,non,7,,12858
 mâtereaux de 40 à 44 pieds,1,non,7,x,12858
 mâtereaux de 40 à 45 pieds,2,non,7,x,12858
 mâtereaux de 40 à 48 pieds,1,non,7,,12858
@@ -12467,7 +12434,7 @@ mâts de 18 pieds,1,non,7,,12858
 mâts de 20 à 25 palmes,1,non,7,,12858
 mâts de 20 à 30 pieds,1,non,7,x,12858
 mâts de 20 pieds,1,non,7,,12858
-mâts de 24 a 30,1,non,7,,12858
+mâts de 24 à 30,1,non,7,,12858
 mâts de 24 pieds,1,non,7,,12858
 mâts de 25 palmes,1,non,7,,12858
 mâts de 25 pieds,1,non,7,,12858
@@ -13337,7 +13304,7 @@ morue verte,646,non,0a,x,134714
 morue verte avariée,1,non,0a,,134714
 morue verte cabillaud,1,non,0a,,134714
 morue verte cap et queues,6,non,0a,x,134714
-morue verte de Terre Neuve,30,non,0a,,134714
+morue verte de Terre-Neuve,30,non,0a,,134714
 morue verte des Îles,1,non,0a,x,134714
 morue verte en tonneaux,0,non,0a,,134714
 morue verte grande et moyenne,1,non,0a,,134714
@@ -13506,7 +13473,7 @@ mouchoirs imprimés et teints de chanvre et de lin,2,non,6h,,17346
 mouchoirs indienne,5,non,6g,x,17792
 mouchoirs Komel et Renis,1,non,6g,,17792
 mouchoirs linon,2,oui,6d,x,23845
-mouchoirs Masulipatan,38,non,6g,,17792
+mouchoirs masulipatan,38,non,6g,,17792
 mouchoirs mousseline et toile de coton,42,non,6g,,17792
 mouchoirs peints,91,non,6h,,17346
 mouchoirs peints de France,1,non,6h,x,17346
@@ -13704,9 +13671,8 @@ musique,21,non,8,x,76278
 musique gravée,8,non,8,,76278
 myrobolan,50,non,2,,142036
 myrrhe,126,non,2,x,142036
-myrrhe en grabeau,1,non,2,,142036
+myrrhe en grabeau,25,non,2,,142036
 myrrhe en larmes,1,non,2,,142036
-myrthe en grabeau,24,non,2,,142036
 nacelles,8,non,7,x,12858
 nacre,15,non,2,x,142036
 nacre de coquille,1,non,2,,142036
@@ -13758,7 +13724,7 @@ nattes de jonc et de paille et larges,68,non,6b,,36714
 nattes de jonc et paille et étroites,71,non,6b,,36714
 nattes de jonc large,3,non,6b,,36714
 nattes de jonc rondes pour les pieds,25,non,6b,,36714
-nattes de moscovie,4,non,6b,,36714
+nattes de Moscovie,4,non,6b,,36714
 nattes de paille,69,non,6b,,36714
 nattes de paille et de jonc,13,non,6b,,36714
 nattes de Russie,1,non,6b,,36714
@@ -13769,6 +13735,7 @@ nattes et tresse fines,3,non,6b,,36714
 nattes et tresse grossières,3,non,6b,,36714
 nattes fines,1,non,6b,,36714
 nattes moyennes,2,non,6b,,36714
+nattes petites,5,non,9c,,12938
 nattes pour grenier,3,non,6b,,36714
 nattes rondes,6,non,6b,,36714
 nature de baleine,5,non,2,x,142036
@@ -14505,8 +14472,7 @@ paillettes d' ???,1,oui,9a,,1641
 paillettes d'argent,1,non,9a,x,1641
 paillettes d'or,3,non,9a,,1641
 paillettes d'or fin et paillous d'or fin,2,non,9a,,1641
-pain,109,non,0a,x,134714
-pain ?,1,non,9c,,12938
+pain,110,109,non,0a,x,134714
 pain à cacheter,31,non,8,x,76278
 pain à castille,2,non,9c,,12938
 pain d'engrais,1,non,2,,142036
@@ -14989,8 +14955,7 @@ pâtés,6,non,0a,,134714
 pâtés de canard,1,non,0a,,134714
 pâtés de chèvre et autre,3,non,0a,,134714
 patine,2,non,5,,65259
-patins,9,non,8,,76278
-patins ?,1,non,8,,76278
+patins,10,9,non,8,,76278
 patins à glisser,2,non,8,x,76278
 patins de bois,6,non,8,,76278
 patins pour femme,2,non,8,,76278
@@ -15337,7 +15302,7 @@ peaux de levraut,1,non,6a,,25998
 peaux de liège,1,non,6a,,25998
 peaux de lièvre,496,non,6a,x,25998
 peaux de lièvre crues,1,non,6a,x,25998
-peaux de lièvre de moscovie,2,non,6a,,25998
+peaux de lièvre de Moscovie,2,non,6a,,25998
 peaux de lièvre en poil,11,non,6a,x,25998
 peaux de lièvre et de lapin,20,non,6a,x,25998
 peaux de lièvre et lapin,9,non,6a,x,25998
@@ -15824,7 +15789,7 @@ piastres et talaris par Strasbourg,1,non,9a,x,1641
 piastres fortes,1,non,9a,x,1641
 piastres gourdes,1,non,9a,x,1641
 piastres par approximation,2,non,9a,,1641
-piastres par le Havre,1,non,9a,x,1641
+piastres par Le Havre,1,non,9a,x,1641
 piastres par le Pont de Beauvoisin,2,non,9a,x,1641
 picotte,21,non,6e,x,20974
 picotte de laine,2,non,6e,x,20974
@@ -15905,8 +15870,7 @@ pierres à hamatilles,1,non,9c,,12938
 pierres à huile,15,non,2,x,142036
 pierres à manganèse,1,oui,2,x,142036
 pierres à meubles,3,non,2,x,142036
-pierres à meuler,1,non,2,x,142036
-pierres à meules,31,non,2,x,142036
+pierres à meules,32,31,non,2,x,142036
 pierres à mordre,1,non,2,x,142036
 pierres à mordre moutarde de 1 1/2 à 3 pieds,2,non,6k,x,24300
 pierres à mordre tabac,2,non,2,x,142036
@@ -15992,7 +15956,7 @@ pierres de fonte,1,non,9c,,12938
 pierres de four,41,non,2,x,142036
 pierres de fusils,3,non,2,x,142036
 pierres de grès,22,non,2,x,142036
-pierres de grés à paver,5,non,6k,,24300
+pierres de grès à paver,5,non,6k,,24300
 pierres de grison,42,non,2,x,142036
 pierres de jacinthe,1,non,2,,142036
 pierres de jais,5,non,6k,x,24300
@@ -17141,7 +17105,7 @@ poivre de Jamaïque,1,non,0b,,36643
 poivre de roussi,1,non,9c,,12938
 poivre des entrepôts,0,non,0b,,36643
 poivre des Indes,4,non,0b,x,36643
-poivre dit maniquette,2,non,0b,x,36643
+poivre dit maniguette,2,non,0b,x,36643
 poivre doux,1,non,0b,x,36643
 poivre en grabeau,51,non,0b,x,36643
 poivre en grains,13,non,0b,x,36643
@@ -17889,7 +17853,6 @@ ratine grise des prises,1,non,6e,,20974
 ratine petite,3,non,6e,,20974
 ratine teinte,8,non,6e,,20974
 rats de canons,1,non,9c,,12938
-rattes petites,5,non,9c,,12938
 rave,8,non,9c,x,12938
 rave à filer,1,non,9c,x,12938
 rave à pêche,1,non,2,,142036
@@ -18522,7 +18485,7 @@ satin brodé toilette,2,non,9b,,38135
 satin de Chine,1,non,6f,x,17364
 satin de Florence,1,non,6f,,17364
 satin de Florence et de Gênes,1,non,6f,x,17364
-satin de laine,4,non,6e,x,20974
+satin de laine,5,non,6e,x,20974
 satin de laine de Roubaix,2,non,6e,x,20974
 satin de laine et serge,1,non,6e,,20974
 satin de laine turc,18,non,6e,x,20974
@@ -18611,7 +18574,6 @@ schakos garnis,2,non,8,,76278
 schakos sans garniture,2,non,8,,76278
 scielle,1,non,9c,,12938
 scies,116,non,6j,,54449
-scies ?,0,non,6j,,54449
 scies à moulu,1,non,6j,,54449
 scies communes,4,non,6j,,54449
 scies de fer,23,non,6j,,54449
@@ -20121,8 +20083,7 @@ terraille noire,14,non,6k,,24300
 terraillon de grès,1,non,6k,,24300
 terraque,1,oui,9c,,12938
 terrasse,1,non,9c,x,12938
-terre,81,non,2,x,142036
-terre ?,4,non,2,x,142036
+terre,85,81,non,2,x,142036
 terre à bâtir,9,non,2,x,142036
 terre à brûler,1,non,2,,142036
 terre à ciment,20,non,2,x,142036
@@ -20169,7 +20130,7 @@ terre de marne et engrais,17,non,2,x,142036
 terre de mine,3,non,2,x,142036
 terre de monnaie,1,non,2,x,142036
 terre de mulardeau,4,non,2,x,142036
-terre de myrthe,1,non,2,x,142036
+terre de myrrhe,1,non,2,x,142036
 terre de pipes,28,non,2,x,142036
 terre de plomb,34,non,2,x,142036
 terre de poil,1,non,2,,142036
@@ -20189,8 +20150,7 @@ terre glaise,8,non,2,x,142036
 terre grasse,40,non,2,x,142036
 terre houille,187,non,2,x,142036
 terre jaune,37,non,2,x,142036
-terre maganaise,3,non,2,x,142036
-terre maganaize,1,non,2,x,142036
+terre maganaise,4,3,non,2,x,142036
 terre manganèse,14,non,2,x,142036
 terre noire,1,non,2,x,142036
 terre orianne ???,1,non,2,,142036
@@ -20373,7 +20333,7 @@ toile amant,3,oui,6h,,17346
 toile anascotes,2,non,6h,,17346
 toile anglaise,1,non,6h,,17346
 toile anglaise des prises,1,non,6h,,17346
-toile Antioche,6,non,6h,,17346
+toile antioche,6,non,6h,,17346
 toile apprêtée de chanvre et de lin écrue de 13 à 20 fils,2,non,6h,,17346
 toile apprêtée de chanvre et de lin écrue de 20 fils et au-dessus,2,non,6h,,17346
 toile apprêtée de chanvre et de lin écrue de 8 à 13 fils,2,non,6h,,17346
@@ -21020,8 +20980,7 @@ toile de lin Cambrai,1,non,6d,x,23845
 toile de lin cirée,1,non,6d,x,23845
 toile de lin claire,3,non,6d,x,23845
 toile de lin claire et gaze,2,non,6d,x,23845
-toile de lin coutel,1,non,6d,x,23845
-toile de lin coutil,6,non,6d,x,23845
+toile de lin coutil,7,6,non,6d,x,23845
 toile de lin crue,3,non,6d,x,23845
 toile de lin d'Abbeville,1,non,6d,x,23845
 toile de lin d'Alençon,2,non,6d,x,23845
@@ -21588,8 +21547,7 @@ tresse d'argent,2,non,8,x,76278
 tresse d'argent et d'or,9,non,8,,76278
 tresse d'or,5,non,8,x,76278
 tresse de fil,4,non,6i,x,10754
-tresse de fleures,1,non,8,,76278
-tresse de fleuret,6,non,6f,x,17364
+tresse de fleuret,7,6,non,6f,x,17364
 tresse de jonc,1,non,6b,,36714
 tresse de laine,3,non,6e,x,20974
 tresse de laine 30 lignes,1,non,6e,,20974
@@ -22105,27 +22063,27 @@ vin de Béziers,2,non,1,x,61139
 vin de Blaye,131,non,1,x,61139
 vin de Blaye et de Bourg,1,non,1,,61139
 vin de Blois,2,non,1,,61139
-vin de Bordeaux,1243,non,1,x,61139
-vin de Bordeaux au muid,20,non,1,x,61139
-vin de Bordeaux de Blaye,50,non,1,x,61139
-vin de Bordeaux de haut,260,non,1,x,61139
-vin de Bordeaux de retour,2,non,1,x,61139
-vin de Bordeaux de ville,302,non,1,x,61139
-vin de Bordeaux en bouteilles,4,non,1,x,61139
-vin de Bordeaux en muid,2,non,1,,61139
-vin de Bordeaux et de Guyenne,12,non,1,,61139
-vin de Bordeaux fin,13,non,1,x,61139
-vin de Bordeaux médiocre,1,non,1,,61139
-vin de Bordeaux ordinaire,41,non,1,x,61139
+vin de bordeaux,1243,non,1,x,61139
+vin de bordeaux au muid,20,non,1,x,61139
+vin de bordeaux de Blaye,50,non,1,x,61139
+vin de bordeaux de haut,260,non,1,x,61139
+vin de bordeaux de retour,2,non,1,x,61139
+vin de bordeaux de ville,302,non,1,x,61139
+vin de bordeaux en bouteilles,4,non,1,x,61139
+vin de bordeaux en muid,2,non,1,,61139
+vin de bordeaux et de Guyenne,12,non,1,,61139
+vin de bordeaux fin,13,non,1,x,61139
+vin de bordeaux médiocre,1,non,1,,61139
+vin de bordeaux ordinaire,41,non,1,x,61139
 vin de Bourbonne,1,non,1,x,61139
 vin de Bourg,53,non,1,x,61139
-vin de Bourgogne,674,non,1,x,61139
-vin de Bourgogne de grand,1,non,1,,61139
-vin de Bourgogne de Pommard,1,non,1,,61139
-vin de Bourgogne en bouteilles,19,non,1,x,61139
-vin de Bourgogne en muid,14,non,1,x,61139
-vin de Bourgogne et vin de Champagne,129,non,1,x,61139
-vin de Bourgogne Mâcon,2,non,1,x,61139
+vin de bourgogne,674,non,1,x,61139
+vin de bourgogne de grand,1,non,1,,61139
+vin de bourgogne de Pommard,1,non,1,,61139
+vin de bourgogne en bouteilles,19,non,1,x,61139
+vin de bourgogne en muid,14,non,1,x,61139
+vin de bourgogne et vin de champagne,129,non,1,x,61139
+vin de bourgogne Mâcon,2,non,1,x,61139
 vin de Bretagne,1,non,1,x,61139
 vin de Cabreton,5,non,1,x,61139
 vin de Cahors,21,non,1,x,61139
@@ -22140,10 +22098,10 @@ vin de Chablis,2,non,1,x,61139
 vin de Chagny,10,non,1,x,61139
 vin de Châlon,31,non,1,x,61139
 vin de Chalosse,3,non,1,x,61139
-vin de Champagne,681,non,1,x,61139
-vin de Champagne en bouteilles,13,non,1,x,61139
-vin de Champagne en muid,10,non,1,x,61139
-vin de Champagne et liqueurs,1,non,1,,61139
+vin de champagne,681,non,1,x,61139
+vin de champagne en bouteilles,13,non,1,x,61139
+vin de champagne en muid,10,non,1,x,61139
+vin de champagne et liqueurs,1,non,1,,61139
 vin de Charente,26,non,1,x,61139
 vin de Chaumont,2,non,1,x,61139
 vin de Chenôve,1,non,1,,61139
@@ -22179,7 +22137,7 @@ vin de Florence,3,non,1,x,61139
 vin de forêt,2,non,1,,61139
 vin de France,396,non,1,x,61139
 vin de France bouteilles,2,non,1,x,61139
-vin de France de Champagne,3,non,1,x,61139
+vin de France de champagne,3,non,1,x,61139
 vin de France de santé en bouteilles,1,non,1,x,61139
 vin de France de santé en muid,2,non,1,x,61139
 vin de France en bouteilles,9,non,1,x,61139
@@ -22315,7 +22273,7 @@ vin de Tonnerre,8,non,1,x,61139
 vin de Touraine,3,non,1,x,61139
 vin de Vienne,1,non,1,x,61139
 vin de ville,740,non,1,x,61139
-vin de ville de Bordeaux,2,non,1,x,61139
+vin de ville de bordeaux,2,non,1,x,61139
 vin de ville de renvoi,2,non,1,,61139
 vin de ville et de haut,5,non,1,x,61139
 vin de Vougeot,4,non,1,x,61139
@@ -22358,8 +22316,8 @@ vin en bouteille de Franche-Comté,1,non,1,,61139
 vin en bouteilles,68,non,1,x,61139
 vin en bouteilles autre que de la Gironde ordinaire,2,non,1,,61139
 vin en bouteilles d'Orléans,3,non,1,,61139
-vin en bouteilles de Bordeaux,4,non,1,,61139
-vin en bouteilles de Bordeaux fin,25,non,1,,61139
+vin en bouteilles de bordeaux,4,non,1,,61139
+vin en bouteilles de bordeaux fin,25,non,1,,61139
 vin en bouteilles de la Gironde,1,non,1,,61139
 vin en bouteilles de liqueurs,6,non,1,,61139
 vin en bouteilles de Malaga,3,non,1,,61139
@@ -22378,7 +22336,7 @@ vin et autres boissons bière,6,non,1,x,61139
 vin et autres boissons cidre,3,non,1,x,61139
 vin et autres boissons vin de liqueurs de différente espèce,6,non,1,x,61139
 vin et autres boissons vin divers,6,non,1,x,61139
-vin et autres boissons vin divers de Bordeaux,6,non,1,x,61139
+vin et autres boissons vin divers de bordeaux,6,non,1,x,61139
 vin et eau-de-vie,9,non,1,x,61139
 vin et eau-de-vie de vin,9,non,1,x,61139
 vin et fer,3,non,9b,x,38135
@@ -22503,7 +22461,6 @@ voile du Maroc,1,non,7,,12858
 voile neuve,6,non,7,,12858
 voile poil et soie,1,non,8,,76278
 voilures,1,non,7,x,12858
-vois de pinceaux planches,1,non,9c,,12938
 voitures,162,non,7,x,12858
 voitures à échelles,2,non,7,,12858
 voitures à ressorts,1,non,7,,12858

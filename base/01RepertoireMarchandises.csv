@@ -280,6 +280,7 @@ Savary, volume 1, 1748 : « Espèce de poix, ou résine, qui sert à calfater 
 1,brandilles (bois),"brindilles, ou bourdilles? "
 1,branle,Hamac
 1,bras de soie ,"(précédente remarque) indécidable: bas de soie, mais le ""bras"" de soie existe comme mesure à parme "
+0,"braudans, braudons","Variantes graphiques de « brandans » (confusion an/au fréquente dans les sources du XVIIIe siècle), fusionnées dans la clé « brandans » le 06/12/2026 : Braudans 0 flux, Braudons 1 flux, contre 9 flux pour Brandan et Brandans. Produit non identifié, voir « brandan »."
 1,braulambis,Ecriture difficile à déchiffrer (Source : La Rochelle – 41 ETP 271 – 1738) 1
 0,braule,"Larousse : Très petite mouche aveugle et sans ailes, roussâtre, qui vit accrochée aux poils des abeilles. (Nom usuel pou des abeilles.) Sans doute pas cela…"
 1,braux,"La retranscription semble tout à faire correcte (source : Bayonne -- 1779 -- Exports – AD64_2_ETP_1_105.pdf, page 2). Peut-être est-ce le pluriel de « brail » (piège à oiseaux, selon le Littré) ? "
@@ -450,7 +451,7 @@ Savary, volume 1, 1748 : « Petite étoffe faite de coton, ou de grosse soie, 
 1,caroots,Peut être « carots » ?  
 1,carots,"« carots » ou « carols » ? Une occurrence chacun dans la base de données, tous deux inconnus des dictionnaires. "
 1,carotte d'enfant,Peut être « carriole » d’enfants (une petite voiture) ? 
-1,carou,"Une seule occurrence dans la BDD (Source : Bayonne -- 1761 -- Exports – AD64_2_ETP_1_104.pdf, page 2) ; le terme est incconu. "
+0,carou,"Hypothèse : « carou » serait une graphie de « caroube » (Littré, article « CAROUBE » : « Fruit du caroubier ; gousse longue et plate, contenant une pulpe très douce au goût. On dit aussi carouge S. f. »). Cette identification est mise en œuvre à l'étape de simplification : fusion de la clé « carou » (une occurrence, Source : Bayonne -- 1761 -- Exports – AD64_2_ETP_1_104.pdf, page 2) dans « caroube » le 06/12/2026, comme « carouge ». Elle n'est pas appliquée à l'étape orthographique : la graphie « carou » y est conservée telle quelle. "
 1,"carouben, caruby, carubis, carouge, carroubis, carroube, carrouge","""Carouge"", aujourd'hui caroube, fruit du caroubier, Encyclopédie ARTFL"
 0,carpette,"Savary, volume 2, 1748 : « Gros dras rayé » "
 1,carrabe,"Deux occurrences provenant de la même source (1789 - Importations - Direction de Montpellier – AN_F12_1667.pdf, page 10, difficile à lire) ; inconnu des dictionnaires "
@@ -609,11 +610,11 @@ suron"
 0,cocullus,"Absent de la BDD centrale ; provient d’une source belge. Selon Wikipédia, le cocullus le nom scientifique d’une plante  nommée Coq du Levant, utilisée en homéopathie. Ceci fait sens étant donné que « cocullus » est présenté comme une variation de drogue dans la source belge. "
 1,coddes blancs,"Provient aussi d’une source belge. Le terme est absent de la BDD centrale, et sa traduction est inconnue. Apparemment une sorte de drap aussi appelée « pawens »"
 0,codearia,Semble être le mot espagnol pour la plante « cochlearia » 
-0,coëtif,"Sociétés des sciences, lettres et arts de Bayonne : bulletin : « Parmi les produits manufacturés, les textiles tiennent la première place : […] toiles grossières, coetifs » "
+0,coëtif,"Sociétés des sciences, lettres et arts de Bayonne : bulletin : « Parmi les produits manufacturés, les textiles tiennent la première place : […] toiles grossières, coetifs » + réflexion du 6/12/2026 : la clé coëtif du fichier orthographique regroupe 5 graphies sources (13 flux) : Coctif (1), Coëti (2), Coetif (2), Coëtif (5), Coëtil (3) ; la graphie Coëtil, très proche de couëtil/coutil, rend l'hypothèse coutil plausible, mais l'attestation bayonnaise (toiles grossières) et l'entrée groupée pointent plutôt coati (Savary vol. 3) : identification non tranchée, aucune fusion opérée, la valeur de simplification coëtif reste autonome (à côté de coati, 1 flux)"
 0,coignée,sorte de hache (http://www.cnrtl.fr/definition/cogn%C3%A9e)
 1,coins,"Selon le Littré, un « coin » peut désigner de nombreuses choses, dont entre autres : un fauteuil, un outil pour fendre le bois, un vêtement, etc. "
 1,coïtif,"Marchandise inconnue des dictionnaires, alors que sa retranscription a l’air correcte (Source : http://charente-maritime.fr/archinoe/visu_affiche.php?PHPSID=k2i67avr4lq83ek156hogie4l6&param=visu&page=1, page 3). Peut être faut il lui reprocher le terme « coctif », vu plus haut et non identifié ? "
-1,"coity, conty, coitif, coïtif, coëtif, coctif, corty, couëtis","coati en grande partie mais il existe des toiles de coity, savary vol. 3; et attention également à couty, coutil"
+1,"coity, conty, coitif, coïtif, coëtif, coctif, coëtil, corty, couëtis","coati en grande partie mais il existe des toiles de coity, savary vol. 3; et attention également à couty, coutil ; coëtil ajouté le 6/12/2026 : graphie source (3 flux) rattachée à la clé coëtif du fichier orthographique, très proche de couëtil, voir l'entrée coëtif"
 1,çoka,
 0,colette,Sorte de toiles qu'on tire de Hollande ou de Hambourg pour les Canaries où les Anglais en portent beaucoup (Savary) 
 0,colle de poisson,List de Wallis : Isinglass is a substance obtained from the dried swim bladders of fish. It is a form of collagen used mainly for the clarification or fining of wine and beer. It can also be cooked into a paste for specialized gluing purposes. 
@@ -1168,7 +1169,8 @@ Savary, volume 2, 1748 : « C'est encore le nom que les brasseurs donnent en q
 0,herbe gaude,Herbe à jaunir utilisée en teinture 
 0,herbe vaude,"D’après le Littré, « vaude » est un des noms donnés à gaude, qui est, toujours d’après le Littré, un « terme de botanique. Espèce de réséda croissant naturellement dans les lieux incultes, employée pour la teinture en jaune, reseda luteola, L. (résédacées). »"
 0,herminette,"Savary, volume 3, 1748 : « Outil qui sert aux charpentiers » "
-0,hermodatte,"Nom donné, dans le commerce de la droguerie, à des tubercules qui sont apportés du Levant par Marseille, et que beaucoup pensent provenir d'une espèce de colchique. "
+0,hermodacte,"Littré, article « HERMODACTE ou HERMODATTE » : « Nom donné, dans le commerce de la droguerie, à des tubercules qui sont apportés du Levant par Marseille, et que beaucoup pensent provenir d'une espèce de colchique. » Académie française, 5e édition (1798), article « HERMODACTE » : « Plante dont la fleur est assez semblable à celle de l'Iris. Sa racine est bulbeuse, et purge doucement la pituite. » Identification moderne : l'hermodactyle, Iris tuberosa L. (syn. Hermodactylus tuberosus, Iridaceae), iris tubéreux méditerranéen dont les tubercules étaient employés comme purgatif. "
+0,hermodatte,"Ancienne graphie de « hermodacte » (le Littré donne « hermodacte ou hermodatte » comme doublet), clé orthographique remplacée par « hermodacte » le 06/12/2026. Voir « hermodacte ». "
 1,hipouditte,
 1,histoire naturelle,Livre ?  Impossible de décider sans plus de détails.
 1,hôpitaux,"S’il s’agit de « hopitaux de cuivre », voir ci dessous. Seul, le terme « hopitaux » ne semble faire référence à rien d’autre qu’au pluriel d’hopital… C’est pourquoi il s’agit probablement d’une erreur en faveur de la première possibilité. "
@@ -1202,7 +1204,7 @@ Savary, volume 2, 1748 : « C'est encore le nom que les brasseurs donnent en q
 0,indes fine,"Inde : C'est encore une drogue propre à la teinture, qui est faite à partir des feuilles d'un arbrisseau nommé Indigo ou Anil. (Savary) "
 1,injubes,
 0,ipécacuana,"Savary, volume 2, 1748 : IPECACUANHA « Racine qui vienne du Brésil, et qui est un souverain spécifique pour guérir les dysenteries. » "
-1,iranis,
+0,iranis,"Graphie probable de « iris » : dans le commerce des drogues, l'iris désigne la racine d'iris (dite aussi orris), employée en teinture et en parfumerie (Littré, article « IRIS »). La graphie « iranis » est fusionnée dans « iris » le 06/12/2026. "
 1,isaris,"La retranscription ne semble pas en cause (Source : Objet Général -- 1758 -- BMRouen_Ms_Montbret_155-2 (B&W).pdf, page 73). Le Dicolatin parle des isaris comme de peuples de l’Inde (http://www.dicolatin.fr/FR/LAK/0/ISARIS/index.htm). Il n’y a que deux occurrences dans la BDD, (même source à un an d’intervale)"
 0,isatis, « genre de plantes de la famille des Brassicaceae notamment utilisée pour la teinture » (wikipedia) 
 1,issarions,
@@ -1496,6 +1498,7 @@ Savary, volume 2, 1748 : « C'est encore le nom que les brasseurs donnent en q
 0,orpiment,Cf. P.H.Wallis :mineral used for dyingalso medical? Check. Diez suggest used as pigument. Is trisulphide of arsenic 
 0,orpiment,"Savary, volume 3, 1748 : « Minéral qui se trouve le plus ordinairement dans les mines de cuivre. » "
 0,orpin,Plante médicinale 
+0,orpin rouge,"Dans le contexte marchand des drogues pour la peinture et la teinture, « orpin » désigne l'orpiment : Littré, article « ORPIN » : « L'arsenic sulfuré jaune du commerce vient du Levant ; il est employé dans la peinture sous le nom d'orpin ». L'« orpin rouge » est alors le sulfure rouge d'arsenic, dit réalgar : Littré, article « ORPIMENT » : « Sulfure jaune d'arsenic, naturel ou artificiel, employé en peinture, différent du sulfure rouge qui contient moins de soufre et qu'on nomme réalgar » ; article « RÉALGAR » : « Nom vulgaire du sulfure rouge d'arsenic ». Le Littré cite au XVIe siècle « Orpiment rouge ou citrin » (Paré, XI, 20). Ne pas confondre avec « orpin rouge », nom vernaculaire moderne de la crassulacée Sedum rubens L., peu plausible ici. Graphies sources : « Orpis ; rouge » et « Drogues orpin rouge », 2 flux au total. "
 1,ortite de menuisier,"1 occurrence dans la BDD, la retranscription semble bonne même si le début du mot n'est pas visible. Rien dans les dictionnaire pour le terme « ortite », mais « orthite » oui : « orthite , subst. fém.Silicate hydraté naturel d'aluminium, de fer et de calcium, cristallisé en prismes droits. L'orthite, trouvée au Groenland, est un silicate d'alumine (Le Radium, oct. 1904, p.109). », Le trésor de la Langue Française Informatisé (TLFI), article “Orthite”. (voir Objet -- 1750 -- I?les Franc?aises – SB_8MS84.pdf Page 41)."
 0,orviétan,"L’orviétan est un faux antidote des xviie et xviiie siècles. Médicament de rencontre resté fameux dans les fastes du charlatanisme médical, l’orviétan était dû, dit-on, à l’imagination d’un certain Jérôme Ferrante, natif d’Orvieto "
 1,outes ?,
@@ -2028,6 +2031,7 @@ simarouba, a.k.a. marupa, Xycol.
 0,toile de bleue,"Savary,Volume 3, 1748 ; «Il y a encore des toiles de coton bleues à carreaux qui n'ont que trois aunes trois huitièmes de long , fur deux tiers à trois quarts de large , aussi mesure de Paris. Ces dernieres se tirent toutes de Surate.” 1 occurrence. Bonne retranscription. (Voir  http://charente-maritime.fr/archinoe/visu_affiche.php?PHPSID=vtruk9la2ma0irdq6mf15o1i63&param=visu&page=1)  "
 1,toile de caladrie,Bonne retranscription.  Rien trouvé sur « Caladrie ». 1 occurrence dans la BDD (Voir http://charente-maritime.fr/archinoe/visu_affiche.php?PHPSID=vtruk9la2ma0irdq6mf15o1i63&param=visu&page=1)  
 0,toile de capiton,"Savary, volume 2, 1748 : «  Espèce de bourre de soie, qu'on tire de dessus le cocon après qu'on en a dévidé la véritable soie. »on les appelle à cause de la ressemblance qu’ils ont avec celle des plantes ».  "
+0,"toile de Grenade, toile grenade, toile grenade de lin, toile grenade lin, toile guingans de Grenade","On suppose qu'il s'agit de toiles de Grenade-sur-Garonne, appelée aussi Grenade."
 0,toile de Langenau ? Languenan ? Landguenaud ?,"Il y a bien un « Languenan » en Bretagne. Sinon, Languenau en Bohème avec fabrique de toire"
 0,toile de lisson,"Toile de Clisson.  Semble mal orthographié. Savary, Volume 3, 1748 : «On fait encore dans la même Province une espece de toile de lin blanche appellée Clisson du lieu où elle se fabrique, dont on se sert à faire des chemises & autres sortes de lingeries. Voyez Clisson.”(Voir 41 ETP 271/9465,Local/La Rochelle/41 ETP 271/La Rochelle - Sorties - 1718-1780.csv,Local,1738,Exports,La Rochelle,,8)  "
 0,toile de Lyon,1 occurrence dans la BDD. Indique la provenance de la toile de Lyon.  
