@@ -1,5 +1,5 @@
 orthographic,nbr_occurences_ortho,simplification,nbr_occurences_simpl
-,0,,60
+,1,,61
 ???,3235,???,3236
 ??? blanc,2,??? blanc,2
 ??? brun,2,??? brun,2
@@ -371,9 +371,9 @@ antale,3,antale,3
 antenelle,1,antenelle,1
 antennes,2,antennes,2
 antennes et mâts de bateaux,1,antennes et mâts de bateaux,1
-antimoine,261,antimoine,294
+antimoine,261,antimoine,293
 antimoine cru,27,antimoine cru,29
-antimoine cru et préparé,4,antimoine,294
+antimoine cru et préparé,4,antimoine,293
 antimoine préparé,2,antimoine préparé,2
 antimoine sulfuré et métallique,2,antimoine métallique et sulfuré,2
 antimoine vert,1,antimoine vert,1
@@ -947,6 +947,7 @@ barils à saler sardines,1,barils pour saler sardines,1
 barils à sardines,1,barils vides pour sardines,3
 barils ancres,1,barils ancres,1
 barils de chêne,1,barils de chêne,1
+barils de retour,1,barils de retour,1
 barils de sapin,1,barils de sapin,1
 barils de vin de ???,3,barils de vin de ???,4
 barils en bottes,1,barils en bottes,1
@@ -957,7 +958,6 @@ barils vides de sardines,2,barils vides pour sardines,3
 barils vides neufs,2,barils neufs,3
 barils vieux,1,barils vieux,1
 barils vin de ???,1,barils de vin de ???,4
-barils de retour,1,barils de retour,1
 barois,8,barois,8
 baromètre,5,baromètre,5
 baromètres et lunettes,1,,61
@@ -1387,7 +1387,7 @@ bestiaux en brebis,1,brebis,29
 bestiaux en chevaux,3,chevaux,700
 bestiaux en chèvre,7,chèvre,184
 bestiaux en cochons de lait,1,cochons de lait,1
-bestiaux en génisses,3,génisses,64
+bestiaux en génisses,4,génisses,64
 bestiaux en mouton,11,mouton,428
 bestiaux en mouton et brebis,1,brebis et mouton,14
 bestiaux en porcelets,2,porcelets,87
@@ -3692,7 +3692,6 @@ busquière or et argent,1,busquière d'or et busquière d'argent,1
 bustes de marbre,3,bustes de marbre,3
 buvie,1,buvie,1
 buzes,1,buzes,1
-café entré par Bordeaux et Le Havre,1,café entré par Bordeaux et Le Havre,1
 cabans ou capotes,3,cabans ou capotes,6
 cabarets,20,cabarets,20
 cabarets à café,10,cabarets pour café,11
@@ -3833,6 +3832,7 @@ café divers,6,café,5913
 café du Levant,120,café du Levant,121
 café en Bourbon,1,café de Bourbon,271
 café en parchemin,20,café en parchemin,20
+café entré par Bordeaux et Le Havre,1,café entré par Bordeaux et Le Havre,1
 café et cacao,43,café et cacao,43
 café et provisions,15,café et provisions,15
 café ordinaire,14,café commun,14
@@ -6142,11 +6142,11 @@ cordes pour violons,2,cordes pour violons,175
 cordes vieilles,5,cordes vieilles,5
 cordes violons,2,cordes pour violons,175
 cordesllerie,3,cordage,948
-cordonnet pour cannes,1,cordonnet pour cannes,1
 cordonnet,3,cordonnet,4
 cordonnet de fil,4,cordonnet de fil,4
 cordonnet de poil,2,cordonnet de poil,2
 cordonnet de soie,1,cordonnet de soie,1
+cordonnet pour cannes,1,cordonnet pour cannes,1
 cordons,9,cordons,9
 cordons d'argent,3,cordons d'argent,3
 cordons d'or,8,cordons d'or,8
@@ -6683,7 +6683,6 @@ crayons fins pastel laque fine lack-lack des Indes,6,crayons fins de pastel et l
 crayons noirs,10,crayons noirs,10
 crayons rouges,2,almagro ou crayons rouges,2
 crayons simples en pierre,5,crayons simples de pierre,5
-cresse,1,cresse,1
 crème,2,crème,2
 crème de tartre,556,crème de tartre,610
 crêpe,10,crêpe,10
@@ -6701,6 +6700,7 @@ crépon,7,crépon,10
 crêpon,3,crépon,10
 crépon de laine,3,crépon de laine,6
 crêpure de filoselle,1,crêpure de filoselle,1
+cresse,1,cresse,1
 creusets,173,creusets,174
 creusets d'Allemagne,1,creusets d'Allemagne,1
 creusets d'orfèvre,4,creusets d'orfèvre,4
@@ -8383,7 +8383,7 @@ droguerie mêlée,8,drogues,2954
 droguerie mêlée diverse,3,drogues,2954
 droguerie mêlée en gomme commune,1,gomme commune,107
 droguerie métallique diverse,1,drogues métalliques,8
-droguerie métallique et chimique antimoine,2,antimoine,294
+droguerie métallique et chimique antimoine,2,antimoine,293
 droguerie métallique et chimique argent vif,4,mercure,727
 droguerie métallique et chimique diverse,3,drogues métalliques et chimiques,3
 droguerie métallique et chimique odorante encens,1,encens,673
@@ -8472,7 +8472,7 @@ drogues à peindre,1,drogues à peindre,1
 drogues à teindre,10,drogues à teindre,21
 drogues alquifoux,1,alquifoux,519
 drogues alun,1,alun,2534
-drogues antimoine,1,antimoine,294
+drogues antimoine,1,antimoine,293
 drogues azur,1,azur,776
 drogues baie de laurier,2,baie de laurier,28
 drogues benjoin,2,benjoin,165
@@ -8498,7 +8498,7 @@ drogues chimiques esprit de vin,1,esprit-de-vin,157
 drogues chimiques et métaliques,1,drogues chimiques et métalliques,22
 drogues chimiques et métalliques,18,drogues chimiques et métalliques,22
 drogues chimiques et métalliques ammoniac,6,ammoniac,7
-drogues chimiques et métalliques antimoine,1,antimoine,294
+drogues chimiques et métalliques antimoine,1,antimoine,293
 drogues chimiques et métalliques antimoine cru,2,antimoine cru,29
 drogues chimiques et métalliques argent vif,2,mercure,727
 drogues chimiques et métalliques arsenic,1,arsenic,496
@@ -8642,7 +8642,7 @@ drogues gomme adragant,5,gomme adragant,361
 drogues gomme ammoniac,1,gomme ammoniac,114
 drogues gomme arabique,14,gomme arabique,661
 drogues gomme commune,6,gomme commune,107
-drogues gomme copale,2,gomme copale,223
+drogues gomme copale,3,gomme copale,223
 drogues gomme couperose,1,gomme couperose,1
 drogues gomme de Barbarie,5,gomme de Barbarie,88
 drogues gomme diverse,7,gomme,716
@@ -8669,8 +8669,8 @@ drogues huile de vitriol,8,huile de vitriol,409
 drogues indigo,7,indigo,6632
 drogues indigo des Îles françaises,1,indigo des Îles françaises,1
 drogues jus de réglisse,2,jus de réglisse,865
-drogues lycopodes,1,lycopodes,2
 drogues litharge,3,litharge,626
+drogues lycopodes,1,lycopodes,2
 drogues manne,1,manne,1026
 drogues mastic,2,mastic,136
 drogues mauris,1,mauris,1
@@ -8681,7 +8681,7 @@ drogues médicinales agaric gros,1,agaric gros,2
 drogues médicinales aloès,1,aloès,263
 drogues médicinales aloès cabalin,1,aloès cabalin,5
 drogues médicinales alquifoux,1,alquifoux,519
-drogues médicinales antimoine,1,antimoine,294
+drogues médicinales antimoine,1,antimoine,293
 drogues médicinales apprêtées,1,médicaments composés,89
 drogues médicinales asa fœtida,2,asa fœtida,129
 drogues médicinales baume,3,baume,151
@@ -8909,7 +8909,7 @@ drogues mêlées pour la médecine,1,drogues médicinales,300
 drogues métalliques,2,drogues métalliques,8
 drogues métalliques ???,8,drogues métalliques ???,8
 drogues métalliques alquifoux,2,alquifoux,519
-drogues métalliques antimoine,8,antimoine,294
+drogues métalliques antimoine,7,antimoine,293
 drogues métalliques argent,1,argent,12
 drogues métalliques argent vif,15,mercure,727
 drogues métalliques arsenic,4,arsenic,496
@@ -8917,7 +8917,7 @@ drogues métalliques auchinoise,2,auchinoise,2
 drogues métalliques diverses,5,drogues métalliques,8
 drogues métalliques en argent vif,2,mercure,727
 drogues métalliques en arsenic,1,arsenic,496
-drogues métalliques et chimiques antimoine,2,antimoine,294
+drogues métalliques et chimiques antimoine,2,antimoine,293
 drogues métalliques et chimiques argent,3,argent,12
 drogues métalliques et chimiques arsenic,3,arsenic,496
 drogues métalliques et chimiques diverses,3,divers,9700
@@ -9195,7 +9195,6 @@ drogues pour peintures blanc de plomb,1,blanc de plomb,53
 drogues pour peintures céruse,1,céruse,944
 drogues pour peintures cochenille,2,cochenille,1255
 drogues pour peintures et teintes diverses,16,drogues pour peintures et teinture,230
-drogues pour peintures et teinture vitriol,1,vitriol,558
 drogues pour peintures et teinture,39,drogues pour peintures et teinture,230
 drogues pour peintures et teinture ???,3,drogues pour peintures et teinture ???,3
 drogues pour peintures et teinture alizari,5,alizari,31
@@ -9304,6 +9303,7 @@ drogues pour peintures et teinture vernis,1,vernis,199
 drogues pour peintures et teinture vert,1,vert,5
 drogues pour peintures et teinture vert-de-gris,6,verdet,2181
 drogues pour peintures et teinture vert-de-gris cristallisée,1,verdet cristallisé,6
+drogues pour peintures et teinture vitriol,1,vitriol,558
 drogues pour peintures et teinture vitriol bleu,1,vitriol bleu,4
 drogues pour peintures et teinture vitriol de Chypre,1,vitriol de Chypre,119
 drogues pour peintures garance,2,garance,1205
@@ -11362,9 +11362,9 @@ farine pâte et gruau,23,farine et gruau et pâte,23
 farine pâte et vermicelle,42,farine et pâte et vermicelle,42
 farine pâte gruau et biscuit,14,biscuit et farine et gruau et pâte,14
 farme ???,0,farme ???,0
+fascines d'orme,1,fascines d'orme,1
 fascines de bois,2,fascines de bois,2
 fasoche,0,fasoche,0
-fascines d'orme,1,fascines d'orme,1
 faucilles,48,faucilles,49
 faucilles et tous autres instruments aratoires,1,faucilles et autres instruments aratoires,1
 faude de cuirs,1,faude de cuir,1
@@ -11957,7 +11957,7 @@ feuilles de laurier,4,feuilles de laurier,4
 feuilles de redon,3,sumac des corroyeurs,45
 feuilles de séné,27,feuilles de séné,27
 feuilles de séné entières ou en grabeau,25,feuilles de séné entières ou en grabeau,25
-feuilles de tabac,1,feuilles de tabac,889
+feuilles de tabac,1,feuilles de tabac,890
 feuilles et autres ouvrages de fer,1,ouvrages de fer,1160
 feuilles et herbes à teindre,19,feuilles et herbes à teindre,19
 feuilles et noix muscades,112,muscades feuilles et noix,112
@@ -13905,7 +13905,7 @@ grabeau de galipot,1,galipot en grabeau,1
 grabeau de gomme,19,gomme en grabeau,20
 grabeau de jalap,1,jalap en grabeau,1
 grabeau de mioche,1,mioche en grabeau,1
-grabeau de myrrhe,24,myrrhe en grabeau,24
+grabeau de myrrhe,24,myrrhe en grabeau,25
 grabeau de poivre,37,poivre en grabeau,51
 grabeau de quinquina,3,quinquina de grabeau,3
 grabeau de rhubarbe,1,rhubarbe en grabeau,1
@@ -14714,8 +14714,8 @@ herbes Véronique,1,herbes véroniques,1
 herbes vulnéraires,25,herbes vulnéraires,25
 hermine,37,hermine,37
 herminettes,2,herminettes,2
-hermodate,2,hermodacte,57
 hermodacte,55,hermodacte,57
+hermodate,2,hermodacte,57
 herse,1,herse,1
 hesses et hirondelles,1,hesses et hirondelles,1
 hipocide,3,hipocide,4
@@ -16107,7 +16107,6 @@ lichens tinctoriaux,6,lichens tinctoriaux,6
 licols,3,licols,3
 licols de cuirs,1,licols de cuirs,1
 licols en sangles,1,licols en sangles,1
-lycopodes,1,lycopodes,2
 lie d'huile,1,lie d'huile,3
 lie de bière,2,lie de bière,2
 lie de huile,2,lie d'huile,3
@@ -16512,6 +16511,7 @@ lustres vieux,1,lustres vieux,1
 lustrine,16,lustrine,17
 luth,3,luth,5
 luzes,1,luzes,1
+lycopodes,1,lycopodes,2
 macaron,1,macaron,1
 macaroni,1,macaroni,1
 macarons,5,macarons,5
@@ -18053,7 +18053,7 @@ millet gros,84,grains millet,441
 millet ordinaire,1,grains millet ordinaire,1
 mine,3,mine,3
 mine d'alphatte,1,mine d'asphalte,1
-mine d'antimoine,1,antimoine,294
+mine d'antimoine,1,antimoine,293
 mine de borde,1,mine de borde,1
 mine de cuivre,4,mine de cuivre,4
 mine de cuivre rouge,2,mine de cuivre rouge,2
@@ -19085,13 +19085,13 @@ oliban,5,encens,673
 oliban ou encens,1,encens,673
 olive,1074,olives,1079
 olive câpre anchois etc,1,anchois câpres olives,1
+olive câpres et anchois,1,anchois et câpres et olives,1
 olive d'Espagne,1,olives d'Espagne,1
 olive et câpres,1,câpres et olives,1
 olive fraîche et arachis,1,arachis olives fraîches,1
 olive marinée,6,olives marinées,6
 olivettes,1,olivettes,1
 olivier,2,olivier,2
-olive câpres et anchois,1,anchois et câpres et olives,1
 onerie de Dieppe,1,osserie de Dieppe,19
 onetes de coton,0,onetes de coton,0
 ongle de cahouanne,2,écaille de cahouanne,47
@@ -19635,7 +19635,7 @@ ouvrages de modes fleurs artificielles,87,fleurs artificielles,746
 ouvrages de modes masques,1,masques,117
 ouvrages de paille et de jonc,2,ouvrages de jonc et de paille,2
 ouvrages de palme,3,ouvrages de palme,4
-ouvrages de passementerie,108,passementerie,297
+ouvrages de passementerie,112,passementerie,297
 ouvrages de passementerie de fil en filoselle,3,passementerie de fil en filoselle,3
 ouvrages de passementerie diverse,3,passementerie,297
 ouvrages de passementerie en argent de soie,1,passementerie d'argent et de soie,1
@@ -20854,7 +20854,7 @@ peaux de lièvre et lapin en poil sèches,2,peaux sèches en poil de lièvre et 
 peaux de lièvre et lapin sans apprêt,120,peaux crues de lièvre et lapin,120
 peaux de lièvre non apprêtées,1,peaux de lièvre crues,1
 peaux de lièvre sans poil,43,peaux de lièvre sans poil,43
-peaux de loup,20,peaux de loup,271
+peaux de loup,20,peaux de loup,272
 peaux de loup apprêtée,1,peaux apprêtées de loup,2
 peaux de loup apprêtées,1,peaux apprêtées de loup,2
 peaux de loup cervier,253,peaux de loup cervier,261
@@ -20864,18 +20864,18 @@ peaux de loup d'ours de tigre,86,peaux de loup et d'ours et de tigre,86
 peaux de loup d'ours de tigre apprêtées,53,peaux apprêtées de loup et d'ours et de tigre,53
 peaux de loup d'ours de tigre de chien de mer etc.,1,peaux de loup d'ours de tigre de chien de mer etc.,1
 peaux de loup d'ours de tigre de chien de mer etc. apprêtées,16,peaux,260
-peaux de loup de bois,241,peaux de loup,271
+peaux de loup de bois,241,peaux de loup,272
 peaux de loup de cervier,2,peaux de loup cervier,261
 peaux de loup de Moscovie,1,peaux de loup de Moscovie,1
-peaux de loup des bois,20,peaux de loup des bois,21
+peaux de loup des bois,20,peaux de loup des bois,20
 peaux de loup du Canada,1,peaux de loup du Canada,1
-peaux de loup en poil,3,peaux de loup,271
+peaux de loup en poil,3,peaux de loup,272
 peaux de loup marin,73,peaux de loup marin,73
 peaux de loup marin écrues,1,peaux crues de loup marin,2
-peaux de loup non apprêtées,1,peaux de loup,271
+peaux de loup non apprêtées,1,peaux de loup,272
 peaux de loutre,39,peaux de loutre,46
 peaux de loutres en poil,1,peaux de loutre en poil,1
-peaux de louve,2,peaux de loup,271
+peaux de louve,2,peaux de loup,272
 peaux de marmotte,7,peaux de marmotte,8
 peaux de marmotte apprêtées,1,peaux apprêtées de marmotte,1
 peaux de marmotte non apprêtées,1,peaux crues de marmotte,1
@@ -21211,7 +21211,7 @@ peaux pelleterie apprêtée diverse,4,pelleterie apprêtée,776
 peaux pelleterie apprêtées,309,pelleterie apprêtée,776
 peaux pelleterie apprêtées diverses,1,pelleterie apprêtée,776
 peaux pelleterie apprêtées fine,2,pelleterie apprêtée fine,2
-peaux pelleterie commune,1,pelleterie commune,141
+peaux pelleterie commune,1,pelleterie commune,142
 peaux pelleterie commune à apprêtée,1,pelleterie apprêtée commune,27
 peaux pelleterie crue,156,pelleterie crue,279
 peaux pelleterie crues,12,pelleterie crue,279
@@ -21240,8 +21240,8 @@ peaux pelleterie en peaux de fouine,1,peaux de fouine,49
 peaux pelleterie en peaux de lièvre et lapin,10,peaux de lièvre et de lapin,20
 peaux pelleterie en peaux de lièvre et lapins,10,peaux de lièvre et de lapin,20
 peaux pelleterie en peaux de loup cervier,2,peaux de loup cervier,261
-peaux pelleterie en peaux de loup de bois,3,peaux de loup,271
-peaux pelleterie en peaux de loup des bois,2,peaux de loup,271
+peaux pelleterie en peaux de loup de bois,3,peaux de loup,272
+peaux pelleterie en peaux de loup des bois,2,peaux de loup,272
 peaux pelleterie en peaux de loutre,3,peaux de loutre,46
 peaux pelleterie en peaux de marmotte,1,peaux de marmotte,8
 peaux pelleterie en peaux de martre,4,peaux de martre,417
@@ -21416,7 +21416,7 @@ pelleterie blanche,28,pelleterie blanche,28
 pelleterie blanche et teinte,1,pelleterie blanche et teinte,1
 pelleterie brute d'agneau et de chevreau,1,pelleterie brute d'agneau et de chevreau,1
 pelleterie brute de lapin et de lièvre,1,pelleterie brute de lapin et de lièvre,1
-pelleterie commune,137,pelleterie commune,141
+pelleterie commune,138,pelleterie commune,142
 pelleterie commune apprêtée,24,pelleterie apprêtée commune,27
 pelleterie commune crue,21,pelleterie commune crue,22
 pelleterie commune du Canada,15,pelleterie commune du Canada,15
@@ -21449,7 +21449,7 @@ pelleterie manchons d'angora chèvre,1,manchons de chèvre angora,1
 pelleterie mêlée,9,pelleterie,562
 pelleterie morceaux cousus de marte et petit-gris,1,pelleterie morceaux cousus de marte et petit gris,1
 pelleterie non apprêtée,14,pelleterie crue,279
-pelleterie ordinaire,3,pelleterie commune,141
+pelleterie ordinaire,3,pelleterie commune,142
 pelleterie ouvrée,2,pelleterie ouvrée,36
 pelleterie peaux à chèvre,1,peaux de chèvre,248
 pelleterie peaux brutes d'agneau ordinaires,1,peaux crues d'agneau ordinaires,1
@@ -26234,7 +26234,7 @@ tabac en carotte par Bayonne,1,tabac en carotte par Bayonne,1
 tabac en cordes,17,tabac en cordes,17
 tabac en coren ???,0,tabac en coren ???,0
 tabac en côtes,83,tabac en côtes,83
-tabac en feuilles,889,feuilles de tabac,889
+tabac en feuilles,889,feuilles de tabac,890
 tabac en feuilles carotte et côtes,1,tabac en carotte et en feuilles et en côtes,2
 tabac en feuilles d'Espagne,1,tabac d'Espagne en feuilles,1
 tabac en feuilles de la Louisiane,1,tabac en feuilles de la Louisiane,1
@@ -28707,7 +28707,7 @@ toile nationale de toutes sortes,3,toile nationale,5
 toile navale,10,toile navale,16
 toile neganepeau,16,neganepeau,192
 toile neganepeau imitant celle des Indes,1,neganepeau imitant celles des Indes,1
-toile nicaneas,33,nicanéas,227
+toile nicaneas,34,nicanéas,227
 toile nicaneas petite,1,nicanéas petite,1
 toile noire,1,toile noire,1
 toile non battue,29,toile non battue,29
@@ -29488,7 +29488,7 @@ vers moulu,1,vert moulu,1
 verses d'osier,2,verses d'osier,2
 vert,4,vert,5
 vert d'ambre,1,vert d'ambre,1
-vert d'antimoine,13,antimoine,294
+vert d'antimoine,13,antimoine,293
 vert d'eau,1,vert d'eau,1
 vert d'Espagne,104,vert d'Espagne,104
 vert de grès,2,vert de grès,2
