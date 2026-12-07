@@ -18,6 +18,18 @@ cd "$dir"
 
 
 
+if "`c(username)'"=="guillaumedaudin" | "`c(username)'"=="Tirindelli" {
+	foreach file in "$dir_git/foreign_sources/Belgique/RG_base" "$dir_git/foreign_sources/Belgique/RG_1774" ///
+				"$dir_git/foreign_sources/Sound/BDD_SUND_FR"  {
+		import delimited "`file'.csv", encoding(UTF-8) clear varname(1) stringcols(_all) asdouble
+		save  "`file'.dta", replace
+	}
+}
+
+
+
+
+
 ********* Procédure pour les nouveaux fichiers ************
 *******************************
 
@@ -424,9 +436,8 @@ bys product : keep if _n==1
 replace sourceFR=1 if _merge!=1
 keep product orthographic sourceFR sourceFR_nbr note
 
-
-
-merge 1:m product using "$dir/Données Stata/Belgique/RG_base.dta"
+merge 1:m product using "$dir_git/foreign_sources/Belgique/RG_base.dta"
+erase "$dir_git/foreign_sources/Belgique/RG_base.dta"
 generate sourceBEL=0
 generate sourceBEL_nbr1=0
 bys product : replace sourceBEL_nbr1=_N
@@ -435,7 +446,8 @@ bys product : keep if _n==1
 replace sourceBEL=1 if _merge!=1
 keep product  orthographic sourceFR sourceFR_nbr sourceBEL sourceBEL_nbr1 note
 
-merge 1:m product using "$dir/Données Stata/Belgique/RG_1774.dta"
+merge 1:m product using "$dir_git/foreign_sources/Belgique/RG_1774.dta"
+erase "$dir_git/foreign_sources/Belgique/RG_1774.dta"
 generate sourceBEL_nbr2=0
 bys product : replace sourceBEL_nbr2=_N
 replace sourceBEL_nbr2=0 if _merge==1
@@ -444,7 +456,8 @@ replace sourceBEL=1 if _merge!=1
 generate sourceBEL_nbr=sourceBEL_nbr1+sourceBEL_nbr2
 keep product orthographic sourceFR sourceFR_nbr sourceBEL  sourceBEL_nbr note
 
-merge 1:m product using "$dir/Données Stata/Sound/BDD_SUND_FR.dta"
+merge 1:m product using "$dir_git/foreign_sources/Sound/BDD_SUND_FR.dta"
+erase "$dir_git/foreign_sources/Sound/BDD_SUND_FR.dta"
 generate sourceSUND=0
 generate sourceSUND_nbr=0
 bys product : replace sourceSUND_nbr=_N
