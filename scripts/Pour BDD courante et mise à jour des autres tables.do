@@ -56,6 +56,7 @@ foreach file in classification_partner_orthographic classification_partner_simpl
 		capture	replace `variable'  =usubinstr(`variable',"…","...",.)
 		capture replace `variable'  =usubinstr(`variable',"u","œ",.) 
 		capture replace `variable'  =usubinstr(`variable'," "," ",.)/*Pour espace insécable*/
+		capture replace `variable'  =usubinstr(`variable',uchar(8239)," ",.)/*Pour espace fine insécable U+202F*/
 		capture replace `variable'  =usubinstr(`variable',"’","'",.)
 		capture	replace `variable'  =ustrtrim(`variable')
 	}
@@ -70,8 +71,30 @@ foreach file in classification_partner_orthographic classification_partner_simpl
 
 if "`c(username)'"=="guillaumedaudin" | "`c(username)'"=="Tirindelli" {
 
-	foreach file in "$dir/Données Stata/Belgique/RG_base.dta" "$dir/Données Stata/Belgique/RG_1774.dta" ///
-				"$dir/Données Stata/Sound/BDD_SUND_FR.dta" "$dir_git/traitements_marchandises/Marchandises Navigocorpus et Portic/Navigo.dta" {
+	foreach file in "$dir_git/foreign_sources/Belgique/RG_base" "$dir_git/foreign_sources/Belgique/RG_1774" ///
+				"$dir_git/foreign_sources/Sound/BDD_SUND_FR"  {
+		
+		import delimited "`file'.csv", encoding(UTF-8) clear varname(1) stringcols(_all) asdouble
+		foreach variable of var * {
+			capture	replace `variable'  =usubinstr(`variable',"  "," ",.)
+			capture	replace `variable'  =usubinstr(`variable',"  "," ",.)
+			capture	replace `variable'  =usubinstr(`variable',"  "," ",.)
+			capture	replace `variable'  =usubinstr(`variable',"…","...",.)
+			capture replace `variable'  =usubinstr(`variable',"u","œ",.) 
+			capture replace `variable'  =usubinstr(`variable'," "," ",.)/*Pour espace insécable*/
+			capture replace `variable'  =usubinstr(`variable',uchar(8239)," ",.)/*Pour espace fine insécable U+202F*/
+			capture replace `variable'  =usubinstr(`variable',"’","'",.)
+			capture	replace `variable'  =ustrtrim(`variable')
+		}
+		replace product = ustrupper(usubstr(product,1,1),"fr")+usubstr(product,2,.)
+		export delimited "`file'.csv", replace
+	}
+}
+
+
+if "`c(username)'"=="guillaumedaudin" | "`c(username)'"=="Tirindelli" {
+
+	foreach file in "$dir_git/traitements_marchandises/Marchandises Navigocorpus et Portic/Navigo.dta" {
 		
 		use "`file'", clear
 		foreach variable of var * {
@@ -81,6 +104,7 @@ if "`c(username)'"=="guillaumedaudin" | "`c(username)'"=="Tirindelli" {
 			capture	replace `variable'  =usubinstr(`variable',"…","...",.)
 			capture replace `variable'  =usubinstr(`variable',"u","œ",.) 
 			capture replace `variable'  =usubinstr(`variable'," "," ",.)/*Pour espace insécable*/
+			capture replace `variable'  =usubinstr(`variable',uchar(8239)," ",.)/*Pour espace fine insécable U+202F*/
 			capture replace `variable'  =usubinstr(`variable',"’","'",.)
 			capture	replace `variable'  =ustrtrim(`variable')
 		}
@@ -88,6 +112,9 @@ if "`c(username)'"=="guillaumedaudin" | "`c(username)'"=="Tirindelli" {
 		save "`file'", replace
 	}
 }
+
+
+
 
 /* 
 use "Données Stata/Units_N1.dta", clear
@@ -174,6 +201,7 @@ foreach variable of var product partner quantity_unit  {
 	replace `variable'  =usubinstr(`variable',"…","...",.)
 	replace `variable'  =usubinstr(`variable',"u","œ",.)
 	replace `variable'  =usubinstr(`variable'," "," ",.)/*Pour espace insécable*/
+	replace `variable'  =usubinstr(`variable',uchar(8239)," ",.)/*Pour espace fine insécable U+202F*/
 	replace `variable'  =usubinstr(`variable',"’","'",.)
 	replace `variable'  =ustrtrim(`variable')
 }
@@ -186,6 +214,7 @@ foreach variable of var quantity value value_per_unit value_minus_unit_val_x_qty
 	replace `variable'  =usubinstr(`variable',",",".",.)
 	replace `variable'  =usubinstr(`variable'," ","",.)
 	replace `variable'  =usubinstr(`variable'," ","",.)
+	replace `variable'  =usubinstr(`variable',uchar(8239),"",.)/*Pour espace fine insécable U+202F*/
 	replace `variable'  =usubinstr(`variable',"’","'",.)
 	replace `variable'  =usubinstr(`variable',"u","œ",.)
 	capture replace `variable'  =usubinstr(`variable'," "," ",.)/*Pour espace insécable*/

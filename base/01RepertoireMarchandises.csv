@@ -60,7 +60,7 @@ Inconnu,marchandises,definition
 0,antofle de girofle,"Clou de girofle pour les droguistes, article ""GIROFLE (clou de)"", Encyclopédie ARTFL. "
 0,apier,"rucher, article ""APIER"", CNRTL/TLFI. "
 0,"apios, appios","""espèce de tithymale qui pousse plusieurs petites tiges basses [...] purge avec violence"", article ""APIOS"", Encyclopédie ARTFL. "
-0,apparaux,"""Matériel fixe servant à effectuer, sur un navire, les manœuvres et les opérations de manutention"", article ""APPARAUX"", CNRTL/TLFI. "
+0,apparaux,"""Matériel fixe servant à effectuer, sur un navire, les manœuvres et les opérations de manutention"", article ""APPARAUX"", CNRTL/TLFI. Dans la classification revolutionempire, la catégorie Bâtiments de mer et apparaux regroupe aussi les agrès (mâts et mâtereaux) : les mâts importés n'apparaissent comme article distinct dans aucune table de valeurs post-1795 (An V à 1821 ; seule exception : Tableau des quantités 1819, où les mâts de 40 centimètres de diamètre et au-dessus sont comptés parmi le bois à construire) ; ils sont donc présumés agrégés dans l'article Bâtiments de mer et apparaux des tables de valeurs. Arbitrage de Guillaume Daudin, 9/12/2026. "
 0,arains,"""Armoisins, ou taffetas rayés & à carreaux, qui viennent des Indes"", Savary, Dictionnaire 1741 1, article ""ARAINS""."
 0,arcanette,"""Nom vulgaire donné en Lorraine à la sarcelle indigène"", CNRTL/TLFI, article ""ARCANETTE"".. "
 0,arcanson,"""Résine jaunâtre, encore appelée galipot, brai sec ou colophane"", CNRTL/TLFI, article ""ARCANSON""."
@@ -280,6 +280,7 @@ Savary, volume 1, 1748 : « Espèce de poix, ou résine, qui sert à calfater 
 1,brandilles (bois),"brindilles, ou bourdilles? "
 1,branle,Hamac
 1,bras de soie ,"(précédente remarque) indécidable: bas de soie, mais le ""bras"" de soie existe comme mesure à parme "
+0,"braudans, braudons","Variantes graphiques de « brandans » (confusion an/au fréquente dans les sources du XVIIIe siècle), fusionnées dans la clé « brandans » le 06/12/2026 : Braudans 0 flux, Braudons 1 flux, contre 9 flux pour Brandan et Brandans. Produit non identifié, voir « brandan »."
 1,braulambis,Ecriture difficile à déchiffrer (Source : La Rochelle – 41 ETP 271 – 1738) 1
 0,braule,"Larousse : Très petite mouche aveugle et sans ailes, roussâtre, qui vit accrochée aux poils des abeilles. (Nom usuel pou des abeilles.) Sans doute pas cela…"
 1,braux,"La retranscription semble tout à faire correcte (source : Bayonne -- 1779 -- Exports – AD64_2_ETP_1_105.pdf, page 2). Peut-être est-ce le pluriel de « brail » (piège à oiseaux, selon le Littré) ? "
@@ -450,7 +451,7 @@ Savary, volume 1, 1748 : « Petite étoffe faite de coton, ou de grosse soie, 
 1,caroots,Peut être « carots » ?  
 1,carots,"« carots » ou « carols » ? Une occurrence chacun dans la base de données, tous deux inconnus des dictionnaires. "
 1,carotte d'enfant,Peut être « carriole » d’enfants (une petite voiture) ? 
-1,carou,"Une seule occurrence dans la BDD (Source : Bayonne -- 1761 -- Exports – AD64_2_ETP_1_104.pdf, page 2) ; le terme est incconu. "
+0,carou,"Hypothèse : « carou » serait une graphie de « caroube » (Littré, article « CAROUBE » : « Fruit du caroubier ; gousse longue et plate, contenant une pulpe très douce au goût. On dit aussi carouge S. f. »). Cette identification est mise en œuvre à l'étape de simplification : fusion de la clé « carou » (une occurrence, Source : Bayonne -- 1761 -- Exports – AD64_2_ETP_1_104.pdf, page 2) dans « caroube » le 06/12/2026, comme « carouge ». Elle n'est pas appliquée à l'étape orthographique : la graphie « carou » y est conservée telle quelle. "
 1,"carouben, caruby, carubis, carouge, carroubis, carroube, carrouge","""Carouge"", aujourd'hui caroube, fruit du caroubier, Encyclopédie ARTFL"
 0,carpette,"Savary, volume 2, 1748 : « Gros dras rayé » "
 1,carrabe,"Deux occurrences provenant de la même source (1789 - Importations - Direction de Montpellier – AN_F12_1667.pdf, page 10, difficile à lire) ; inconnu des dictionnaires "
@@ -609,11 +610,11 @@ suron"
 0,cocullus,"Absent de la BDD centrale ; provient d’une source belge. Selon Wikipédia, le cocullus le nom scientifique d’une plante  nommée Coq du Levant, utilisée en homéopathie. Ceci fait sens étant donné que « cocullus » est présenté comme une variation de drogue dans la source belge. "
 1,coddes blancs,"Provient aussi d’une source belge. Le terme est absent de la BDD centrale, et sa traduction est inconnue. Apparemment une sorte de drap aussi appelée « pawens »"
 0,codearia,Semble être le mot espagnol pour la plante « cochlearia » 
-0,coëtif,"Sociétés des sciences, lettres et arts de Bayonne : bulletin : « Parmi les produits manufacturés, les textiles tiennent la première place : […] toiles grossières, coetifs » "
+0,coëtif,"Sociétés des sciences, lettres et arts de Bayonne : bulletin : « Parmi les produits manufacturés, les textiles tiennent la première place : […] toiles grossières, coetifs » + réflexion du 6/12/2026 : la clé coëtif du fichier orthographique regroupe 5 graphies sources (13 flux) : Coctif (1), Coëti (2), Coetif (2), Coëtif (5), Coëtil (3) ; la graphie Coëtil, très proche de couëtil/coutil, rend l'hypothèse coutil plausible, mais l'attestation bayonnaise (toiles grossières) et l'entrée groupée pointent plutôt coati (Savary vol. 3) : identification non tranchée, aucune fusion opérée, la valeur de simplification coëtif reste autonome (à côté de coati, 1 flux)"
 0,coignée,sorte de hache (http://www.cnrtl.fr/definition/cogn%C3%A9e)
 1,coins,"Selon le Littré, un « coin » peut désigner de nombreuses choses, dont entre autres : un fauteuil, un outil pour fendre le bois, un vêtement, etc. "
 1,coïtif,"Marchandise inconnue des dictionnaires, alors que sa retranscription a l’air correcte (Source : http://charente-maritime.fr/archinoe/visu_affiche.php?PHPSID=k2i67avr4lq83ek156hogie4l6&param=visu&page=1, page 3). Peut être faut il lui reprocher le terme « coctif », vu plus haut et non identifié ? "
-1,"coity, conty, coitif, coïtif, coëtif, coctif, corty, couëtis","coati en grande partie mais il existe des toiles de coity, savary vol. 3; et attention également à couty, coutil"
+1,"coity, conty, coitif, coïtif, coëtif, coctif, coëtil, corty, couëtis","coati en grande partie mais il existe des toiles de coity, savary vol. 3; et attention également à couty, coutil ; coëtil ajouté le 6/12/2026 : graphie source (3 flux) rattachée à la clé coëtif du fichier orthographique, très proche de couëtil, voir l'entrée coëtif"
 1,çoka,
 0,colette,Sorte de toiles qu'on tire de Hollande ou de Hambourg pour les Canaries où les Anglais en portent beaucoup (Savary) 
 0,colle de poisson,List de Wallis : Isinglass is a substance obtained from the dried swim bladders of fish. It is a form of collagen used mainly for the clarification or fining of wine and beer. It can also be cooked into a paste for specialized gluing purposes. 
@@ -811,6 +812,7 @@ Savary, volume 2, 1748 : « C'est encore le nom que les brasseurs donnent en q
 ,"eau de ras, de raze","Classé dans « Bray, Goudron, etc. » dans les exportations de Marseille Port Franc 1790. C’est de la térébentine https://fr.wikipedia.org/wiki/Essence_de_t%C3%A9r%C3%A9benthine"
 0,eau de seltz,eau gazeuse 
 0,eau forte,Wallis : in 1725 rate book noted as 'for Dyers Use' 
+0,eau magistrale,Eau médicamenteuse ; remède dont le médecin garde la formule secrète (Encyclopédie ; article MAGISTRAL ; remède). La plus connue est l'« eau magistrale de Candale » : alcoolat de plus de soixante composants ; remède souverain composé par François de Foix-Candale (1512-1594) ; évêque d'Aire ; formule longtemps tenue secrète puis exploitée commercialement à partir de 1716 (Société d'Histoire de la Pharmacie ; article « Eau de Candale ou Eau magistrale de Candale »). La BDD contient 1 flux « eau magistrale » (graphie source « Eau magistrale ») ; produit pharmaceutique apparenté aux eaux médicinales.
 0,eau médicinale d'arquebusan,Arquebusade ?//www.cnrtl.fr [ci-après CNRTFL] 
 0,eau médicinale de cannelle,ou CINAMONE 
 1,eau médicinale des carmes,L’encyclopédie de Diderot et d’Alembert renvoie à « mélisse » quand on cherche « eau des carme » : la mélisse est un « genre de plante à fleur [...] d’un grand usage en médecine » 
@@ -850,6 +852,7 @@ Savary, volume 2, 1748 : « C'est encore le nom que les brasseurs donnent en q
 0,émeri,roche 
 1,en pain,"Ce n’est certainement pas une marchandise à identifier ici mais plutôt une manière de la qualifier. Selon le Littré, « certaines substances mises en masse, et dont la forme est comparée à celle d'un pain. Pain de sucre, pain de bougie, pain de vieux oing, pain de savon, etc. se disent de ces matières préparées sous la forme dans laquelle on les vend. EN PAIN de sucre, en forme de cône. "
 1,encrin,
+0,enté,"""Enté"" : au sens propre, qui a reçu une ente, greffé. Sens attesté pour les cannes : ""Canne entée, canne composée de plusieurs pièces emboîtées les unes dans les autres"" (sens 3), Émile Littré, Dictionnaire de la langue française, 1873-1874, article ""ENTÉ"", https://www.cnrtl.fr/definition/littre/ent%C3%A9 [ci-après Littré/CNRTL]. Dans toflit18, ""enté"" n'apparaît que dans ""joncs entés"" (17 occurrences, toutes de sources françaises, graphies diverses : ""Jongs entés"", ""Joncs antés"", ""Joncs esté"") : cannes assemblées de plusieurs pièces de jonc, le jonc désignant ici le rotin des Indes orientales employé notamment pour les cannes (cf. Encyclopédie, article ""ROTIN"", https://fr.wikisource.org/wiki/L%E2%80%99Encyclop%C3%A9die/1re_%C3%A9dition/ROTIN). "
 0,entenolle,Définition trouvée dans le dictionnaire « Trésor du langage des galères » (https://books.google.fr/books?id=LYXmA38GXg8C&pg=PA224&lpg=PA224&dq=entenolle&source=bl&ots=456Fp0_A5M&sig=3mmEbJcEb6icFnzSCfaGiAFpCrY&hl=fr&sa=X&ved=0ahUKEwjO7a6OtrvMAhWiJcAKHQPqD2sQ6AEIHTAA#v=onepage&q=entenolle&f=false) : petite antenne servant à établir la voile de cape. 
 0,"épars, épar","Encyclopédie, article ""Eparts"", ""sont des morceaux de bois plat, de l'épaisseur d'un bon pouce, long environ de cinq piés"". "
 0,épart,"pièce horizontale (ébénisterie, charpente)[Classe] "
@@ -891,6 +894,7 @@ Savary, volume 2, 1748 : « C'est encore le nom que les brasseurs donnent en q
 0,"estagnon, estagon","Estagnon: Les Estagnons, on les appelle ainsi, car ils étaient très souvent étamés à l’intérieur. (Estanh = étain en Occitan). Ce nom est devenu générique pour nommer tous les bidons contenant les essences aromatiques, huiles d’olive, bidons aluminium pour produits cosmétiques, etc.; source: https://distillation.bio/collection-destagnons-bidons/, Wikitionary : « Récipient cylindrique en étain »  ,  Wiktionnaire Récipient cylindrique en étain, en cuivre ou fer étamé, souvent clissé, utilisé dans le Midi pour contenir les huiles, les essences aromatiques. "
 0,estame,"fil de laine, plus tors qu'à l'ordinaire, article ""Estame"", Encyclopédie. "
 0,estrasse,"bourre de soie, article ""estrasse"", Encyclopédie. "
+0,estoc,"«Estoc» : épée longue, droite et pointue, qui ne frappe que de la pointe («frapper d'estoc et de taille») ; par métonymie, lame d'épée (CNRTL/TLFI, article ""ESTOC1"", https://www.cnrtl.fr/definition/estoc). Ce n'est pas une pique : «estoc» nomme une épée de pointe («C'étoit autrefois une épée longue & étroite qui ne servoit qu'à percer», Académie française, 3e édition, 1740, https://www.dictionnaire-academie.fr/article/A3E1129), et la pique est une «arme d'estoc» au sens d'arme frappant de la pointe («Armes d'estoc, armes qui agissent spécialement par la pointe», Littré, https://www.littre.org/definition/estoc). Dans toflit18, toutes les graphies de la famille («Estocs de fer», «Etocs de fer», «Etocs De fer», «Etocq», «Etocs», «Fer en étoc*», etc.) désignent le même produit, des lames : «Estocs de fer», 18 douzaines exportées de Marseille vers l'Italie en 1751 (60 lt la douzaine) ; «Etocs De fer», 40 douzaines importées de Gênes par Marseille en 1759 (40 lt la douzaine) ; «Fer ; en étocs» de Gênes (1600) dans l'Objet général de 1759 (fonds Montbret, BM de Rouen), qui assimile ainsi le «fer en étoc» aux «estocs de fer». Le «fer en étoc» importé de Hollande à La Rochelle, Nantes et Rennes (1750-1780, flux de 34 à 3 576 livres-poids) et réexporté vers les îles françaises d'Amérique (La Rochelle 1750 et 1752, Nantes 1769), souvent vendu au poids (La Rochelle 1771 : 0,20 lt la livre), est donc rattaché aux lames, bien que la vente au poids ait d'abord suggéré une autre identification (cf. «etoc»). Le produit est toutefois semi-fini : vendu brut, sans monture, il est classé avec les ouvrages métalliques comme les clous ou les ciseaux (sitc 6j «Métaux, produits métalliques et outils», REV «Ouvrages métalliques»), et non comme arme finie."
 0,et lances piquets,A fait l’objet d’une normalisation orthographique   lances et piquets sont deux termes désignant des armes
 0,étain de j ???,"Trop peu d’informations pour conclure… Ainsi écrite, on ne peut repérer la marchandise problématique dans la BDD.  "
 1,etalchasse,"Deux occurrences dans la BDD, dont une mauvaise retranscription ne semble pas en cause. A rapprocher de « etatchasse », étant donné les similitudes orthographiques et les destinations commerciales (Hollande ou Flandres à chaque fois) ; il s’agit peut être d’un mot en langue étrangère. "
@@ -903,7 +907,7 @@ Savary, volume 2, 1748 : « C'est encore le nom que les brasseurs donnent en q
 1,etaya,"Doutes sur la retranscription (Source : Objet Général -- 1767 -- IIHS_122A (B&W).pdf, page 37) ; peut être etaye ? voir ci dessus "
 0,etendelle,"Littré : « Sac de crin dans lequel on renferme les graines oléagineuses broyées, pour les soumettre à la presse. » "
 0,éternelle,"E. Hardouin-Fugier, B. Berthod et M. Chavent-Fusaro, Les étoffes. Dictionnaire historique, Les Editions de l’Amateur, 1994, article ""Eternel"". "
-0,etoc,wikitionary : « Crête de rochers n'apparaissant qu'à marée basse dans la mer» 
+0,etoc,"«Étoc» : graphie sans accent d'«estoc». Une hypothèse aujourd'hui abandonnée rapprochait le «fer en étoc» de l'allemand ""Stock"" (bâton, billot, souche) et du néerlandais ""stok"" : les dictionnaires français n'attestent «estoc» qu'aux sens d'épée, de bâton ferré ou de souche (terme d'eaux et forêts), sans aucun sens commercial (le Wiktionnaire n'atteste «étoc» qu'au sens de «crête de rochers n'apparaissant qu'à marée basse»). Elle s'appuyait sur les données de toflit18 : le «fer en étoc» (graphies «Fer en etoc», «Fer en étocks», «Fer ; en étocs», «Etocq», «Etocs», «Etocs de fer», etc.) est importé de Hollande à La Rochelle, Nantes et Rennes (1750-1780, flux de 34 à 3 576 livres-poids ; La Rochelle 1771 : 0,20 lt la livre, entre «fer en barres» à 0,16 lt et «fer ouvré» à 0,25 lt) et réexporté vers les îles françaises d'Amérique (La Rochelle 1750 et 1752, Nantes 1769) ; ce contexte (origine hollandaise, vente au poids, prix comparable au fer marchand) suggérait du fer demi-ouvré en pièces ou tiges, intermédiaire entre le fer en barres et le fer ouvré, cf. l'allemand ""Stockeisen"" : pièces de fer équarries dont les forgerons font fers de charrue (Agricola-Becher, Bergwerckbuch, cité dans le Deutsches Wörterbuch de Jacob et Wilhelm Grimm, article ""Stockeisen"", https://www.dwds.de/wb/dwb/stockeisen). Hypothèse abandonnée : le mot n'a pas d'attestation lexicale solide, et surtout l'Objet général de 1759 (fonds Montbret, BM de Rouen) enregistre côte à côte le «Fer ; en étocs» de Hollande (164) et celui de Gênes (1600), valeur qui correspond au flux des «estocs de fer» marseillais de la même année (40 douzaines à 40 lt la douzaine = 1600 lt) : Montbret assimile donc le «fer en étoc» aux «estocs de fer», c'est-à-dire à des lames. Elle bute aussi sur la graphie : l's de «estoc» est muet en français depuis le xvie siècle, de sorte que «étoc» et «etoc» notent simplement le mot courant prononcé («étoffe», «état» ont suivi la même évolution), alors qu'un emprunt du néerlandais «stok» aurait gardé l'attaque st- comme «stockfish» dans les mêmes registres. Toute la famille est rattachée aux lames (cf. «estoc»)."
 0,étoffe de soie en dorure,etoffes de soye et en dorures fine 
 1,étoffes riches,"On considère que les étoffes riches sont mélangées de soie, d’or et d’argent. Puisque (Savary 1748, article Estoffes) : Les Réglemens pour les Manufactures de France distribuent toutes les Estoffes comme en deux classes : l'une contient toutes les Estoffes, où entrent  l'or , l'argent ,& la soie ; & l'autre toutes celles qui ne sont que de laine, de poil, de coton,& de fil"
 0,étrielle,"« Instrument formé de petites lames de fer dentelées, qui sert pour le pansage des chevaux. » (Larousse)"
@@ -1127,6 +1131,7 @@ Savary, volume 2, 1748 : « C'est encore le nom que les brasseurs donnent en q
 0,graine verte,Teinture 
 0,graine(s) de verre ,"Il s’agit en fait de « Graine de vers à soye ». D’après le Savary (éd. 1748 (Veuve Estienne et fils, T. II, p. 1513), « Ce sont les œufs de ces insectes  "
 0,graisse d'ours,Adeps Ursi 
+0,granille de cochenille,"Hypothèse : il s'agirait de la qualité de la cochenille de la troisième récolte. On racle les feuilles de nopal pour enlever les petits insectes nouveaux nés, qu'il ne serait guère possible de recueillir avec le pinceau à cause de leur petit volume ; les raclures des plantes sont donc mêlées de cochenille de différente grosseur, les mères se trouvant avec les nouveaux nés. « C'est pourquoi les Espagnols donnent à cette cochenille le nom de granilla » (Encyclopédie, 1re éd., art. Cochenille). La graphie « grenaille de cochenille » désignerait la même chose."
 ,granon,blé d’après Navigocorpus
 0,"gravelée, cendre gravelée","type de ""potasse impure"" formée de cendres de lie de vin, Nicolas de Lemery, Simon Morelot, Nouveau dictionnaire général des drogues simples et composées, Paris "
 0,gravelle,"Savary, volume 2, 1748 : « Espèce de tartre » "
@@ -1166,7 +1171,8 @@ Savary, volume 2, 1748 : « C'est encore le nom que les brasseurs donnent en q
 0,herbe gaude,Herbe à jaunir utilisée en teinture 
 0,herbe vaude,"D’après le Littré, « vaude » est un des noms donnés à gaude, qui est, toujours d’après le Littré, un « terme de botanique. Espèce de réséda croissant naturellement dans les lieux incultes, employée pour la teinture en jaune, reseda luteola, L. (résédacées). »"
 0,herminette,"Savary, volume 3, 1748 : « Outil qui sert aux charpentiers » "
-0,hermodatte,"Nom donné, dans le commerce de la droguerie, à des tubercules qui sont apportés du Levant par Marseille, et que beaucoup pensent provenir d'une espèce de colchique. "
+0,hermodacte,"Littré, article « HERMODACTE ou HERMODATTE » : « Nom donné, dans le commerce de la droguerie, à des tubercules qui sont apportés du Levant par Marseille, et que beaucoup pensent provenir d'une espèce de colchique. » Académie française, 5e édition (1798), article « HERMODACTE » : « Plante dont la fleur est assez semblable à celle de l'Iris. Sa racine est bulbeuse, et purge doucement la pituite. » Identification moderne : l'hermodactyle, Iris tuberosa L. (syn. Hermodactylus tuberosus, Iridaceae), iris tubéreux méditerranéen dont les tubercules étaient employés comme purgatif. "
+0,hermodatte,"Ancienne graphie de « hermodacte » (le Littré donne « hermodacte ou hermodatte » comme doublet), clé orthographique remplacée par « hermodacte » le 06/12/2026. Voir « hermodacte ». "
 1,hipouditte,
 1,histoire naturelle,Livre ?  Impossible de décider sans plus de détails.
 1,hôpitaux,"S’il s’agit de « hopitaux de cuivre », voir ci dessous. Seul, le terme « hopitaux » ne semble faire référence à rien d’autre qu’au pluriel d’hopital… C’est pourquoi il s’agit probablement d’une erreur en faveur de la première possibilité. "
@@ -1200,7 +1206,7 @@ Savary, volume 2, 1748 : « C'est encore le nom que les brasseurs donnent en q
 0,indes fine,"Inde : C'est encore une drogue propre à la teinture, qui est faite à partir des feuilles d'un arbrisseau nommé Indigo ou Anil. (Savary) "
 1,injubes,
 0,ipécacuana,"Savary, volume 2, 1748 : IPECACUANHA « Racine qui vienne du Brésil, et qui est un souverain spécifique pour guérir les dysenteries. » "
-1,iranis,
+0,iranis,"Graphie probable de « iris » : dans le commerce des drogues, l'iris désigne la racine d'iris (dite aussi orris), employée en teinture et en parfumerie (Littré, article « IRIS »). La graphie « iranis » est fusionnée dans « iris » le 06/12/2026. "
 1,isaris,"La retranscription ne semble pas en cause (Source : Objet Général -- 1758 -- BMRouen_Ms_Montbret_155-2 (B&W).pdf, page 73). Le Dicolatin parle des isaris comme de peuples de l’Inde (http://www.dicolatin.fr/FR/LAK/0/ISARIS/index.htm). Il n’y a que deux occurrences dans la BDD, (même source à un an d’intervale)"
 0,isatis, « genre de plantes de la famille des Brassicaceae notamment utilisée pour la teinture » (wikipedia) 
 1,issarions,
@@ -1320,6 +1326,7 @@ Savary, volume 2, 1748 : « C'est encore le nom que les brasseurs donnent en q
 1,malmoll,
 1,malreaux,
 0,manade,"La 9ème édition  du Dictionnaire de l'Académie française, article “Manade” : “ XIXe siècle. Emprunté du provençal manado. En Provence, et notamment en Camargue, troupeau de taureaux et de chevaux vivant en plein air et que conduisent des gardians.”"
+0,mandrier,"Variante de « mandelier » (picard) : ouvrier vannier qui travaille l'osier. La mandrerie désigne « tous les ouvrages pleins en osier, sans lattes ou cerceaux » (Littré, d'après le Dictionnaire des arts et métiers, art. Van.) ; l'Encyclopédie (article « Vannier », 1751) : « la mandrerie, dont les maîtres sont appelés vanniers-mandriers, comprend tous les ouvrages d'osier blanc et d'osier verd qui ne sont point à claire-voie, à la réserve des vans à vanner les grains et des hottes à vin ». Dans la base : traduction de « vlechtwerk in hazelaar (mandriers) » (vannerie en noisetier) de la statistique belge RG ; valeur renommée « ouvrages de mandriers en coudre » le 8/12/2026 (le coudre = le noisetier). NB : le noisetier (Corylus avellana) est un autre arbuste tressable que l'osier au sens strict (pousses de saules, Salix) ; le terme mandrier désigne ici le métier de la vannerie, indépendamment du matériau."
 0,maneque,« Nom que les Hollandais donnent à une espèce de muscade... » (aussi écrit MANNEKEN) (Savary)
 1,maneque,"anse, d'après Wikipedia basé sur Frédéric Godefroy, Dictionnaire de l’ancienne langue française et de tous ses dialectes du IXe au XVe siècle, F. Vieweg, Paris, 1881-1902"
 1,mangarbine,
@@ -1371,7 +1378,7 @@ Savary, volume 2, 1748 : « C'est encore le nom que les brasseurs donnent en q
 1,matocaux,"La retranscription est très litigieuse (Source : http://charente-maritime.fr/archinoe/visu_affiche.php?PHPSID=sfqr0fqrefn0f3t46ngst3h4c4&param=visu&page=1, page 2). C’est là seule occurrence de la BDD."
 0,"matraux, materaux","Mâtereau, ""Mât de faible hauteur et de petit diamètre ou portion de mât de faibles dimensions"", article ""Mât"", CNRTL. "
 1,matre,"On trouve « matre » et « peaux de matre » dans la BDD, à plusieurs reprises et dans diverses sources. Ainsi, les retranscriptions ne semblent pas en cause (Exemple de source : http://charente-maritime.fr/archinoe/visu_affiche.php?PHPSID=sfqr0fqrefn0f3t46ngst3h4c4&param=visu&page=1, page 5). Ce mot n’a pourtant aucune définition connue. En revanche, le « martre » existe, et là est sûrement l’erreur des différents copistes, puiqu’il s’agit « d’une des espèces de petits quadrupèdes carnassiers au pelage fin et recherché, appartenant à la famille des mustélidés. Peau, queue, fourrure de martre. Les zibelines sont les plus belles des martres. Fourrure de cet animal. » (wikipédia), ce qui colle parfaitement avec le contexte. Je crée une nouvelle entrée dans la normalisation orthographique."
-1,maugrebine,"Féminin de Maugrebin, ie maghrebain ? https://fr.wiktionary.org/wiki/Maugrebine "
+1,maugrebine,"Féminin de Maugrebin, ie maghrebain ? https://fr.wiktionary.org/wiki/Maugrebine Bien non identifié ; la seule indication matérielle est la graphie « Maugrebine pierres » (une occurrence dans la BDD), qui suggère des pierres de Barbarie ; aucun dictionnaire ancien consulté (Savary, Trévoux, Académie) ne définit cette marchandise ; classé « Produits inconnus » dans revolutionempire. La graphie « Maugrebine pierres » provient du registre Archives de la CCI de Marseille I 31, Marseille Imports 1765 (flux Marseille, Imports, Levant, 1765, transcrit par Pascal Fontaine). Prix unitaire faible : 558 pièces « en nombre » à 4 livres tournois pièce (2 232 lt au total), à comparer dans le même registre aux pierres carrées à bâtir (3 lt pièce) et bien en dessous du marbre brut en pierres (10 lt pièce). "
 0,maune,« poids dont on se sert dans les Etats du Mogol. Ils pèsent 55 livres d’Angleterre ou 50 livres de Paris 1/20. » (Savary)
 1,maur,Introuvable dans la BDD centrale. Est-il accompagné d’un autre terme ?
 ,"MAURELLE, subst. fém.","BOT. Variété de croton des garrigues méditerranéennes, de la famille des Euphorbiacées, utilisée comme plante tinctoriale. (Ds Littré). Synon. tournesol* des teinturiers."
@@ -1494,6 +1501,7 @@ Savary, volume 2, 1748 : « C'est encore le nom que les brasseurs donnent en q
 0,orpiment,Cf. P.H.Wallis :mineral used for dyingalso medical? Check. Diez suggest used as pigument. Is trisulphide of arsenic 
 0,orpiment,"Savary, volume 3, 1748 : « Minéral qui se trouve le plus ordinairement dans les mines de cuivre. » "
 0,orpin,Plante médicinale 
+0,orpin rouge,"Dans le contexte marchand des drogues pour la peinture et la teinture, « orpin » désigne l'orpiment : Littré, article « ORPIN » : « L'arsenic sulfuré jaune du commerce vient du Levant ; il est employé dans la peinture sous le nom d'orpin ». L'« orpin rouge » est alors le sulfure rouge d'arsenic, dit réalgar : Littré, article « ORPIMENT » : « Sulfure jaune d'arsenic, naturel ou artificiel, employé en peinture, différent du sulfure rouge qui contient moins de soufre et qu'on nomme réalgar » ; article « RÉALGAR » : « Nom vulgaire du sulfure rouge d'arsenic ». Le Littré cite au XVIe siècle « Orpiment rouge ou citrin » (Paré, XI, 20). Ne pas confondre avec « orpin rouge », nom vernaculaire moderne de la crassulacée Sedum rubens L., peu plausible ici. Graphies sources : « Orpis ; rouge » et « Drogues orpin rouge », 2 flux au total. "
 1,ortite de menuisier,"1 occurrence dans la BDD, la retranscription semble bonne même si le début du mot n'est pas visible. Rien dans les dictionnaire pour le terme « ortite », mais « orthite » oui : « orthite , subst. fém.Silicate hydraté naturel d'aluminium, de fer et de calcium, cristallisé en prismes droits. L'orthite, trouvée au Groenland, est un silicate d'alumine (Le Radium, oct. 1904, p.109). », Le trésor de la Langue Française Informatisé (TLFI), article “Orthite”. (voir Objet -- 1750 -- I?les Franc?aises – SB_8MS84.pdf Page 41)."
 0,orviétan,"L’orviétan est un faux antidote des xviie et xviiie siècles. Médicament de rencontre resté fameux dans les fastes du charlatanisme médical, l’orviétan était dû, dit-on, à l’imagination d’un certain Jérôme Ferrante, natif d’Orvieto "
 1,outes ?,
@@ -1704,7 +1712,7 @@ Savary, volume 2, 1748 : « C'est encore le nom que les brasseurs donnent en q
 0,réglisse,"Savary, volume 3, 1748 : ou GLICYRRHIZZA ou LIQUIRITIA ou RADIX DULCIS « Vertu douce et rafraîchissante. Il n'y a guère de racine qui soit plus connue en France. » Utilisée dans diverses remèdes "
 1,remontrances (armes),Provient d’une source belge. 
 1,reuche,"Ne semble pas être écrit « Reuche » sur le scan, mais écriture peu lisible. Voir http://charente-maritime.fr/archinoe/visu_affiche.php?PHPSID=qbgbbteh33rlqknkvbjfvhnqi1&param=visu&page=1"
-1,revêche,
+1,revêche,"Étoffe de laine grossière, non croisée et peu serrée, au poil long, frisée d'un côté ou non ; se fabrique en blanc puis se teint ; sert à doubler des habits, des jupons d'hiver, des glaces de miroirs et l'intérieur des coffres. Proche de la bayette et de la flanelle. Encyclopédie, article ""Revêche"". "
 0,rez (eau-de-vie),"eau-de-vie de l'île de Ré, l'île de Ré s'écrit Rez au 17e et 18e siècle, par ex. Atlas Encyclopédique, Bonne et Desmarets, Padoue, 1739, p. 63. "
 1,ricanias,
 1,ricter (bois dit),Provient d’une source belge. Probablement un type de bois. Terme inconnu des dictionnaires français.  
@@ -1826,7 +1834,6 @@ Arbre (Caesalpinia sappan) qui pousse en Asie du Sud-Est. Du malais sapang, dans
 0,seamanée,Utilisé dans de nombreux remède 
 0,sébeste, « fruit du sébestier » (wikipédia) 
 0,sebestes,"Savary, volume 3, 1748 : «Ce sont des fruits […] qui ressemblent assez aux petites prunes de damas » "
-1,sege de Saint-Louis,
 0,segrin,poisson
 0,seilles (de bois),récipient
 0,sel amoniac,"Savary, volume 1, 1748 : OU ARMONIAC « L'usage de ce sel en France est fort considérable, soit pour la médecine, pour laquelle on en tire quantité de préparations, soit pour de nombreux ouvriers. » "
@@ -1859,6 +1866,7 @@ simarouba, a.k.a. marupa, Xycol.
 0,senobre,terre minérale
 1,séraphine,
 1,sercliers,
+1,serge de Saint-Louis,
 0,serge d'écarlatine,"Savary, volume 3, 1748 : « Serge : Etoffe de laine croisée » "
 1,serin,Peut-être est-ce l'oiseau (très probable s'il est importé d'Espagne). 
 0,serin à peigner le lin,Serans ou Serains : peigne de fer à longues dents qui sert à peigner le lin 
@@ -1993,6 +2001,7 @@ simarouba, a.k.a. marupa, Xycol.
 1,theloc,Semble plutôt s'écrire « Theloe ». Pour autant définition introuvable. (Voir http://charente-maritime.fr/archinoe/visu_affiche.php?PHPSID=vtruk9la2ma0irdq6mf15o1i63&param=visu&page=1)  
 1,thénique,
 0,thepays,sorte de mousseline de coton et de soie
+0,thérèse,Coiffure de femme : grand morceau d'étoffe posé sur la tête ; cachant presque toute la figure et descendant jusque sur la taille tout autour du corps ; serré autour du cou par une coulisse ; porté par temps de froid et de pluie parce que l'usage du parapluie n'était pas encore connu. (« Quand il faisait froid ; les dames portaient non pas des mantes ; mais des thérèses. Figurez-vous un grand morceau de cotonnade qu'on vous poserait sur la tête ; cachant presque toute votre figure et descendant jusque sur votre taille ; tout autour du corps ; et cette thérèse était serrée autour du cou par une coulisse. » Vitalie Rimbaud ; lettre à sa fille Isabelle ; Charleville ; 9 juin 1899). En Normandie : espèce de capuchon de deuil ; grand voile noir (G. Dubosc ; Les Coiffes normandes ; 1924). Cf. CNRTL ; article « THÉRÈSE » ; définitions du Wiktionnaire et citations. La BDD contient « thérèse de taffetas » (1 flux ; graphie source « Théreses de taffetas ») : l'identification avec cette coiffure est probable mais non certaine ; les attestations lexicographiques sont des XIXe-XXe siècles.
 0,thériaque,"Savary, volume 3, 1748 : « C'est une composition de diverses drogues choisies, préparées, pulvérisées, et réduites en opiat ou électuaire liquide par le moyen du miel. Comme la plupart des drogues qui servent à composer la thériaque sont extrêm  "
 0,thuille,Éventuellement « Tuiles » dans ce cas 6  
 0,tierçon,"« Anciennement, mesure de liquides, du tiers d'une mesure entière. Tierçon de Champagne, dit aussi caque, contenant 90 litres. Le demi-tierçon de Champagne, dit aussi la demi-caque, contenant 50 litres. Caisse de bois de sapin pour le savon. Tonneaux de forme oblongue, en bois blanc et du poids de 300 kil. dans lesquels arrive le riz de la Caroline. » (Littré)"
@@ -2026,6 +2035,7 @@ simarouba, a.k.a. marupa, Xycol.
 0,toile de bleue,"Savary,Volume 3, 1748 ; «Il y a encore des toiles de coton bleues à carreaux qui n'ont que trois aunes trois huitièmes de long , fur deux tiers à trois quarts de large , aussi mesure de Paris. Ces dernieres se tirent toutes de Surate.” 1 occurrence. Bonne retranscription. (Voir  http://charente-maritime.fr/archinoe/visu_affiche.php?PHPSID=vtruk9la2ma0irdq6mf15o1i63&param=visu&page=1)  "
 1,toile de caladrie,Bonne retranscription.  Rien trouvé sur « Caladrie ». 1 occurrence dans la BDD (Voir http://charente-maritime.fr/archinoe/visu_affiche.php?PHPSID=vtruk9la2ma0irdq6mf15o1i63&param=visu&page=1)  
 0,toile de capiton,"Savary, volume 2, 1748 : «  Espèce de bourre de soie, qu'on tire de dessus le cocon après qu'on en a dévidé la véritable soie. »on les appelle à cause de la ressemblance qu’ils ont avec celle des plantes ».  "
+0,"toile de Grenade, toile grenade, toile grenade de lin, toile grenade lin, toile guingans de Grenade","On suppose qu'il s'agit de toiles de Grenade-sur-Garonne, appelée aussi Grenade."
 0,toile de Langenau ? Languenan ? Landguenaud ?,"Il y a bien un « Languenan » en Bretagne. Sinon, Languenau en Bohème avec fabrique de toire"
 0,toile de lisson,"Toile de Clisson.  Semble mal orthographié. Savary, Volume 3, 1748 : «On fait encore dans la même Province une espece de toile de lin blanche appellée Clisson du lieu où elle se fabrique, dont on se sert à faire des chemises & autres sortes de lingeries. Voyez Clisson.”(Voir 41 ETP 271/9465,Local/La Rochelle/41 ETP 271/La Rochelle - Sorties - 1718-1780.csv,Local,1738,Exports,La Rochelle,,8)  "
 0,toile de Lyon,1 occurrence dans la BDD. Indique la provenance de la toile de Lyon.  
